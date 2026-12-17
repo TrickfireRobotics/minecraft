@@ -1,0 +1,182 @@
+<img src="https://github.com/TrickfireRobotics/minecraft/blob/main/public/icon.png?raw=true" alt="Modpack icon" width="20%" align="right">
+
+# trickfirecraft
+
+[![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268-f16436)](https://neoforged.net/) [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green?logo=minecraft)](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-1) [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/TrickfireRobotics/minecraft)
+
+The **NeoForge** modpack for the TrickFire Robotics Minecraft server. It is built around **Create** and most of its addon ecosystem, with `cc-tweaked` for anyone who would rather program their machines than build them, plus the usual performance and quality-of-life mods so it still runs on a laptop.
+
+This modpack is built and managed by [**Azalea**](https://github.com/matejstastny/azalea), a `CLI` modpack manager tool.
+
+## `Install`
+
+#### [Prism Launcher](https://prismlauncher.org/)
+
+1. Grab the latest `trickfirecraft-<version>-mc1.21.1.mrpack` from [Releases](https://github.com/TrickfireRobotics/minecraft/releases)
+2. Click _Add Instance_ in the top left corner
+3. Pick **Import** in the left sidebar and select the `.mrpack`
+
+#### [Modrinth App](https://modrinth.com/app)
+
+1. Download the same `.mrpack` from [Releases](https://github.com/TrickfireRobotics/minecraft/releases)
+2. Open the app, then _Create new instance_ → **From file**
+
+Each release ships two packs: the full one above, and `-client`, which leaves out the server-only mods. Either works for joining the server, the full one is only needed if you also want to host.
+
+## `Contents`
+
+This is the list of content with links and versions. Most of it comes from `Modrinth`, but some from `Vanilla Tweaks` or other places.
+
+<details>
+<summary><b>Modrinth content</b></summary>
+
+| Name | Type | Side | Version |
+|------|------|------|---------|
+| [3dskinlayers](https://modrinth.com/project/3dskinlayers) | mod | client | 1.12.0 |
+| [accelerated-decay](https://modrinth.com/project/accelerated-decay) | mod | both | 21.1.1 |
+| [another-furniture](https://modrinth.com/project/another-furniture) | mod | both | 4.0.3 |
+| [appleskin](https://modrinth.com/project/appleskin) | mod | both | 3.0.9+mc1.21 |
+| [architectury-api](https://modrinth.com/project/architectury-api) | mod | both | 13.0.12+neoforge |
+| [athena-ctm](https://modrinth.com/project/athena-ctm) | mod | client | 4.0.6 |
+| [badoptimizations](https://modrinth.com/project/badoptimizations) | mod | client | 3.0.1 |
+| [balm](https://modrinth.com/project/balm) | mod | both | 21.0.68+neoforge-1.21.1 |
+| [beautify](https://modrinth.com/project/beautify) | mod | both | 2.0.2 |
+| [better-block-entities](https://modrinth.com/project/better-block-entities) | mod | client | 1.3.4+mc1.21.1 |
+| [better-modlist](https://modrinth.com/project/better-modlist) | mod | client | 21.1.5 |
+| [better-stats](https://modrinth.com/project/better-stats) | mod | both | 3.13.9+neoforge-1.21.1-rev.1 |
+| [c2me-neoforge](https://modrinth.com/project/c2me-neoforge) | mod | both | 0.4.0-alpha.0.124+1.21.1 |
+| [cc-tweaked](https://modrinth.com/project/cc-tweaked) | mod | both | 1.122.0 |
+| [chat-heads](https://modrinth.com/project/chat-heads) | mod | client | 0.15.7 |
+| [chatanimation](https://modrinth.com/project/chatanimation) | mod | client | 1.3.6+neoforge-1.21 |
+| [cherished-worlds](https://modrinth.com/project/cherished-worlds) | mod | client | 10.1.1+1.21.1 |
+| [chipped](https://modrinth.com/project/chipped) | mod | both | 4.0.2 |
+| [chunky-offline](https://modrinth.com/project/chunky-offline) | mod | both | v1.1.0+mod |
+| [chunky](https://modrinth.com/project/chunky) | mod | both | 1.4.23 |
+| [cloth-config](https://modrinth.com/project/cloth-config) | mod | both | 15.0.166+neoforge |
+| [comforts](https://modrinth.com/project/comforts) | mod | both | 9.0.5+1.21.1 |
+| [complementary-reimagined](https://modrinth.com/project/complementary-reimagined) | shader | client | r5.10.1 |
+| [connector](https://modrinth.com/project/connector) | mod | both | 2.0.0-beta.17+1.21.1 |
+| [continents](https://modrinth.com/project/continents) | mod | both | 1.1.14 |
+| [continuity](https://modrinth.com/project/continuity) | mod | client | 3.0.0+1.21.neoforge |
+| [controlling](https://modrinth.com/project/controlling) | mod | client | 19.0.7 |
+| [copycats](https://modrinth.com/project/copycats) | mod | both | 3.0.11+mc.1.21.1-neoforge |
+| [coroutil](https://modrinth.com/project/coroutil) | mod | both | 1.21.0-1.3.8 |
+| [create-aeronautics](https://modrinth.com/project/create-aeronautics) | mod | both | 1.3.3+mc1.21.1 |
+| [create-ballast](https://modrinth.com/project/create-ballast) | mod | both | 0.1.1 |
+| [create-big-cannons](https://modrinth.com/project/create-big-cannons) | mod | both | 5.11.7 |
+| [create-cafe](https://modrinth.com/project/create-cafe) | mod | server | 1.4.3 |
+| [create-connected](https://modrinth.com/project/create-connected) | mod | both | 1.3.4-mc1.21.1 |
+| [create-darkmode](https://modrinth.com/project/create-darkmode) | resourcepack | client | 1 |
+| [create-deco](https://modrinth.com/project/create-deco) | mod | both | 2.1.3 |
+| [create-design-n-decor](https://modrinth.com/project/create-design-n-decor) | mod | both | 2.2b |
+| [create-diesel-generators](https://modrinth.com/project/create-diesel-generators) | mod | both | 1.21.1-1.3.16 |
+| [create-dragons-plus](https://modrinth.com/project/create-dragons-plus) | mod | both | 1.11.9 |
+| [create-encased](https://modrinth.com/project/create-encased) | mod | both | 1.21.1-1.10.1-fix1 |
+| [create-enchantment-industry](https://modrinth.com/project/create-enchantment-industry) | mod | both | 2.5.4b |
+| [create-estrogen](https://modrinth.com/project/create-estrogen) | mod | both | 2.0.0+1.21.1-neoforge |
+| [create-fast-schematic-cannon](https://modrinth.com/project/create-fast-schematic-cannon) | mod | both | 1.21.1-2.6.3-neoforge |
+| [create-framed](https://modrinth.com/project/create-framed) | mod | both | 1.8.2+1.21.1 |
+| [create-goggles](https://modrinth.com/project/create-goggles) | mod | both | 6.1.1 |
+| [create-power-loader](https://modrinth.com/project/create-power-loader) | mod | both | 2.0.5-mc1.21.1 |
+| [create-radars](https://modrinth.com/project/create-radars) | mod | both | 5.1.3-1.21.1 |
+| [create-railways-navigator](https://modrinth.com/project/create-railways-navigator) | mod | both | 0.10.1-beta+1.21.1-neoforge |
+| [create-sophisticated-backpacks-compat](https://modrinth.com/project/create-sophisticated-backpacks-compat) | mod | both | 1.0 |
+| [create-steam-n-rails-1.21.1](https://modrinth.com/project/create-steam-n-rails-1.21.1) | mod | both | 0.3.0-beta.2+neoforge-mc1.21.1 |
+| [create-threaded-trains](https://modrinth.com/project/create-threaded-trains) | mod | server | 1.21.1-1.0.0 |
+| [create-totem-factory](https://modrinth.com/project/create-totem-factory) | mod | both | 1.1.2+mc1.21.1-NeoForge |
+| [create-train-parts](https://modrinth.com/project/create-train-parts) | mod | both | 0.7.0 |
+| [create-trimmed](https://modrinth.com/project/create-trimmed) | mod | both | 1.0.1 |
+| [create-waystones-recipes](https://modrinth.com/project/create-waystones-recipes) | mod | both | 3.0.1.b |
+| [create](https://modrinth.com/project/create) | mod | both | 6.0.10+mc1.21.1 |
+| [createaddition](https://modrinth.com/project/createaddition) | mod | both | neoforge-1.21.1-1.7.2 |
+| [curios](https://modrinth.com/project/curios) | mod | both | 9.6.1+1.21.1 |
+| [cynosure](https://modrinth.com/project/cynosure) | mod | both | 1.0.7-neoforge |
+| [default-dark-mode](https://modrinth.com/project/default-dark-mode) | resourcepack | client | 2026.12.0-1.21.2 |
+| [dragonlib](https://modrinth.com/project/dragonlib) | mod | both | 3.1.0-beta.3+1.21.1-neoforge |
+| [dynamic-fps](https://modrinth.com/project/dynamic-fps) | mod | client | 3.11.4 |
+| [entityculling](https://modrinth.com/project/entityculling) | mod | client | 1.12.3 |
+| [escalated](https://modrinth.com/project/escalated) | mod | both | 1.3.2 |
+| [estrogen](https://modrinth.com/project/estrogen) | mod | both | 6.0.13+1.21.1-neoforge |
+| [euphoria-patches](https://modrinth.com/project/euphoria-patches) | mod | client | 1.11.7-r5.10.1-neoforge |
+| [fancy-crops](https://modrinth.com/project/fancy-crops) | resourcepack | client | 1.3 |
+| [fancy-entity-renderer](https://modrinth.com/project/fancy-entity-renderer) | mod | client | 0.4.9 |
+| [fancymenu](https://modrinth.com/project/fancymenu) | mod | both | 3.11.2-1.21.1-neoforge |
+| [farmers-delight](https://modrinth.com/project/farmers-delight) | mod | both | 1.21.1-1.3.4 |
+| [fast-better-grass](https://modrinth.com/project/fast-better-grass) | resourcepack | client | 26.2 |
+| [ferrite-core](https://modrinth.com/project/ferrite-core) | mod | both | 7.0.3-neoforge |
+| [forgified-fabric-api](https://modrinth.com/project/forgified-fabric-api) | mod | both | 0.116.15+2.3.6+1.21.1 |
+| [freecam](https://modrinth.com/project/freecam) | mod | client | 1.3.0+mc1.21.1 |
+| [fzzy-config](https://modrinth.com/project/fzzy-config) | mod | both | 0.7.7+fix1+1.21+neoforge |
+| [handcrafted](https://modrinth.com/project/handcrafted) | mod | both | 4.0.3 |
+| [hypertube](https://modrinth.com/project/hypertube) | mod | both | 0.6.1 |
+| [immediatelyfast](https://modrinth.com/project/immediatelyfast) | mod | client | 1.6.15+1.21.1-neoforge |
+| [interiors](https://modrinth.com/project/interiors) | mod | both | 0.6.1 |
+| [inventory-profiles-next](https://modrinth.com/project/inventory-profiles-next) | mod | client | neoforge-1.21.1-2.2.5 |
+| [iris](https://modrinth.com/project/iris) | mod | client | 1.8.14-beta.1+1.21.1-neoforge |
+| [jade](https://modrinth.com/project/jade) | mod | both | 15.11.0+neoforge |
+| [jamlib](https://modrinth.com/project/jamlib) | mod | both | 1.3.6+1.21.1 |
+| [konkrete](https://modrinth.com/project/konkrete) | mod | both | 1.9.9-1.21-neoforge |
+| [kotlin-for-forge](https://modrinth.com/project/kotlin-for-forge) | mod | both | 5.13.0 |
+| [lambdynamiclights](https://modrinth.com/project/lambdynamiclights) | mod | client | 4.8.12+1.21.1 |
+| [libipn](https://modrinth.com/project/libipn) | mod | client | neoforge-1.21.1-6.6.3 |
+| [lithium](https://modrinth.com/project/lithium) | mod | both | mc1.21.1-0.15.4-neoforge |
+| [lithostitched](https://modrinth.com/project/lithostitched) | mod | server | 1.8.1-neoforge-21.1 |
+| [lootr](https://modrinth.com/project/lootr) | mod | both | 1.21.1-1.11.38.127 |
+| [macaws-fences-and-walls](https://modrinth.com/project/macaws-fences-and-walls) | mod | both | 1.2.1 |
+| [macaws-windows](https://modrinth.com/project/macaws-windows) | mod | both | 2.4.2 |
+| [melody](https://modrinth.com/project/melody) | mod | both | 1.0.10-1.21-neoforge |
+| [modelfix](https://modrinth.com/project/modelfix) | mod | client | 1.21-1.10 |
+| [modernfix](https://modrinth.com/project/modernfix) | mod | both | 5.28.0+mc1.21.1 |
+| [moonlight](https://modrinth.com/project/moonlight) | mod | both | 1.21.1-3.9.6 |
+| [mpalladium](https://modrinth.com/project/mpalladium) | mod | both | 1.1.8-1.21-1.21.1-neo |
+| [natures-compass](https://modrinth.com/project/natures-compass) | mod | both | 1.21.1-3.4.0-neoforge |
+| [new-glowing-ores](https://modrinth.com/project/new-glowing-ores) | resourcepack | client | 2.0-1.21-border |
+| [notenoughcrashes](https://modrinth.com/project/notenoughcrashes) | mod | both | 4.4.9+1.21.1-neoforge |
+| [obe](https://modrinth.com/project/obe) | mod | client | 1.2.16-patch.1 |
+| [particle-core](https://modrinth.com/project/particle-core) | mod | client | 0.3.3+1.21+neoforge |
+| [polymorph](https://modrinth.com/project/polymorph) | mod | both | 1.2.0+1.21.1 |
+| [power-grid](https://modrinth.com/project/power-grid) | mod | both | 0.6.2 |
+| [ramadan-delight](https://modrinth.com/project/ramadan-delight) | mod | both | 1.7 |
+| [reeses-sodium-options](https://modrinth.com/project/reeses-sodium-options) | mod | client | mc1.21.1-2.2.9+neoforge |
+| [rei](https://modrinth.com/project/rei) | mod | both | 16.0.799+neoforge |
+| [resourceful-lib](https://modrinth.com/project/resourceful-lib) | mod | both | 3.0.12 |
+| [rightclickharvest](https://modrinth.com/project/rightclickharvest) | mod | server | 4.7.2+1.21.1 |
+| [rpl](https://modrinth.com/project/rpl) | mod | both | 2.1.2 |
+| [sable](https://modrinth.com/project/sable) | mod | both | 2.0.6+mc1.21.1 |
+| [searchables](https://modrinth.com/project/searchables) | mod | client | 1.0.2 |
+| [servercore](https://modrinth.com/project/servercore) | mod | server | 1.5.19+1.21.1 |
+| [showyouridentity](https://modrinth.com/project/showyouridentity) | mod | both | 1.21.1-1.1.0-neoforge |
+| [shulkerboxtooltip](https://modrinth.com/project/shulkerboxtooltip) | mod | both | 5.1.9+1.21.1-neoforge |
+| [slice-and-dice](https://modrinth.com/project/slice-and-dice) | mod | both | 4.3.4 |
+| [sodium-extra](https://modrinth.com/project/sodium-extra) | mod | client | mc1.21.1-0.9.7+neoforge |
+| [sodium](https://modrinth.com/project/sodium) | mod | client | mc1.21.1-0.8.15-neoforge |
+| [sophisticated-backpacks](https://modrinth.com/project/sophisticated-backpacks) | mod | both | 1.21.1-3.26.27.2292 |
+| [sophisticated-core](https://modrinth.com/project/sophisticated-core) | mod | both | 1.21.1-1.5.49.2524 |
+| [srdp](https://modrinth.com/project/srdp) | mod | client | 88.0.1 |
+| [supplementaries](https://modrinth.com/project/supplementaries) | mod | both | 1.21.1-4.1.7 |
+| [tcdcommons](https://modrinth.com/project/tcdcommons) | mod | both | 3.12.8+neoforge-1.21.1-rev.1 |
+| [terralith](https://modrinth.com/project/terralith) | mod | both | 2.6.2 |
+| [the-pond-panorama](https://modrinth.com/project/the-pond-panorama) | resourcepack | client | 1.0 |
+| [toadlib](https://modrinth.com/project/toadlib) | mod | both | 1.3.2-1.21-1.21.1-neo |
+| [veil](https://modrinth.com/project/veil) | mod | both | 4.6.0 |
+| [waystones](https://modrinth.com/project/waystones) | mod | both | 21.1.48+neoforge-1.21.1 |
+| [what-are-they-up-to](https://modrinth.com/project/what-are-they-up-to) | mod | both | 1.21.0-1.2.7 |
+| [xaeroplus](https://modrinth.com/project/xaeroplus) | mod | client | 2.37.4+neoforge-1.21.1 |
+| [xaeros-minimap](https://modrinth.com/project/xaeros-minimap) | mod | both | neoforge-1.21.1-26.6.0 |
+| [xaeros-world-map](https://modrinth.com/project/xaeros-world-map) | mod | both | neoforge-1.21.1-1.47.0 |
+| [yacl](https://modrinth.com/project/yacl) | mod | both | 3.8.2+1.21.1-neoforge |
+| [yungs-api](https://modrinth.com/project/yungs-api) | mod | both | 1.21.1-NeoForge-5.1.9 |
+| [yungs-better-end-island](https://modrinth.com/project/yungs-better-end-island) | mod | server | 1.21.1-NeoForge-3.1.2 |
+| [yungs-better-nether-fortresses](https://modrinth.com/project/yungs-better-nether-fortresses) | mod | server | 1.21.1-NeoForge-3.1.5 |
+| [yungs-bridges](https://modrinth.com/project/yungs-bridges) | mod | server | 1.21.1-NeoForge-5.1.1 |
+
+</details>
+
+<details>
+<summary><b>External content</b></summary>
+
+| Name          | Type         | Side   | Version        |
+| ------------- | ------------ | ------ | -------------- |
+| [Vanilla Tweaks](https://vanillatweaks.net/picker/resource-packs/) | resourcepack | client | r472969 |
+
+</details>

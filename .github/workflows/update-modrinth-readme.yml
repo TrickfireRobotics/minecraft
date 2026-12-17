@@ -1,0 +1,53 @@
+name: Update Modrinth README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+
+  # the modlist job commits README.md with the default token, which does not
+  # trigger the push event above
+  workflow_run:
+    workflows: ["Update modlist"]
+    types: [completed]
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+
+    # skipped until the pack has a Modrinth project: create one, then set the
+    # MODRINTH_ID repo variable and the MODRINTH_TOKEN secret to enable it
+    if: >-
+      vars.MODRINTH_ID != '' &&
+      (github.event_name == 'push' || github.event.workflow_run.conclusion == 'success')
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Clean README
+        run: python .github/scripts/modrinth_readme.py
+
+      - name: Upload cleaned README to Modrinth
+        env:
+          MODRINTH_ID: ${{ vars.MODRINTH_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: |
+          if [[ -z "$MODRINTH_TOKEN" ]]; then
+            echo "MODRINTH_TOKEN is not set, skipping"
+            exit 0
+          fi
+          jq -n --arg body "$(cat public/README-modrinth.md)" '{body: $body}' > payload.json
+          curl --fail-with-body -sS -X PATCH \
+            "https://api.modrinth.com/v2/project/$MODRINTH_ID" \
+            -H "Authorization: Bearer $MODRINTH_TOKEN" \
+            -H "Content-Type: application/json" \
+            -H "User-Agent: ${{ github.repository }} (release CI)" \
+            -d @payload.json

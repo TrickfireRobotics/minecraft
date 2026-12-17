@@ -1,0 +1,60 @@
+name: Update modlist
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-modlist:
+    runs-on: ubuntu-latest
+
+    steps:
+      # the README lives on the default branch, a tag push would leave us
+      # detached and unable to push the result back
+      - name: Checkout repo
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install Azalea
+        uses: threeal/pipx-install-action@v1.0.0
+        with:
+          packages: git+https://github.com/matejstastny/azalea.git
+
+      - name: Update modlist
+        run: azalea readme
+
+      - name: Update README badges
+        env:
+          MODRINTH_ID: ${{ vars.MODRINTH_ID }}
+        run: python .github/scripts/update_badges.py
+
+      - name: Format README
+        run: npx --yes prettier@3 --write README.md
+
+      - name: Commit changes
+        run: |
+          if [[ -z $(git status --porcelain README.md) ]]; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update modlist"
+          git push origin HEAD:${{ github.event.repository.default_branch }}

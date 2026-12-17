@@ -1,0 +1,101 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to release (e.g. v0.2.0+1.21.1)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  MODRINTH_ID: ${{ vars.MODRINTH_ID }}
+  MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Install Azalea
+        uses: threeal/pipx-install-action@v1.0.0
+        with:
+          packages: git+https://github.com/matejstastny/azalea.git
+
+      - name: Validate release versions
+        id: validate
+        env:
+          RELEASE_TAG: ${{ github.event.inputs.tag || github.ref_name }}
+        run: python .github/scripts/validate_release.py
+
+      - name: Resolve release tag
+        id: release_tag
+        env:
+          RELEASE_TAG: ${{ github.event.inputs.tag || github.ref_name }}
+        run: echo "tag=$RELEASE_TAG" >> $GITHUB_OUTPUT
+
+      - name: Extract changelog
+        id: changelog
+        env:
+          VERSION: ${{ steps.validate.outputs.version }}
+        run: |
+          NOTES=$(awk -v ver="$VERSION" '
+            /^## \[/ { if (flag) exit; if (index($0, "## [" ver "]") == 1) flag=1; next }
+            flag { print }
+          ' CHANGELOG.md)
+          echo "notes<<EOF" >> $GITHUB_OUTPUT
+          printf '%s\n' "$NOTES" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Build dist
+        run: |
+          azalea export
+          azalea export -c
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ steps.release_tag.outputs.tag }}
+          name: ${{ steps.validate.outputs.name }} ${{ steps.validate.outputs.version }} for MC ${{ steps.validate.outputs.minecraft }} (${{ steps.validate.outputs.loader_display }})
+          body: ${{ steps.changelog.outputs.notes }}
+          fail_on_unmatched_files: false
+          # the .zip only exists once overrides/presets/ has presets in it
+          files: |
+            dist/*.mrpack
+            dist/*.zip
+
+      # skipped until the pack has a Modrinth project: create one, then set the
+      # MODRINTH_ID repo variable and the MODRINTH_TOKEN secret to enable it
+      - name: Publish to Modrinth
+        if: env.MODRINTH_ID != '' && env.MODRINTH_TOKEN != ''
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          modrinth-id: ${{ vars.MODRINTH_ID }}
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          files: dist/*.mrpack
+
+          name: ${{ steps.validate.outputs.name }} ${{ steps.validate.outputs.version }} for MC ${{ steps.validate.outputs.minecraft }} (${{ steps.validate.outputs.loader_display }})
+          version: ${{ steps.release_tag.outputs.tag }}
+          version-type: release
+          changelog: ${{ steps.changelog.outputs.notes }}
+
+          loaders: ${{ steps.validate.outputs.loader }}
+          game-versions: ${{ steps.validate.outputs.minecraft }}
+          game-version-filter: none
+          fail-mode: fail
