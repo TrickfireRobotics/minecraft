@@ -1,0 +1,19 @@
+{
+  "project_id": "Wq5SjeWM",
+  "slug": "fancymenu",
+  "version_id": "5tFSgsvL",
+  "version_number": "3.11.2-1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+    "filename": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+    "sha512": "f4ad974bbe681c64af221e8f59e8390ba509315af4cb2d6b558cc6d1452879f8214baa9e9b8d3e8d33a31da19d1777c07bd77d5b0c273c9b68554999c0671c72",
+    "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb",
+    "size": 37876692
+  },
+  "explicit": true,
+  "dependencies": [
+    "J81TRJWm",
+    "CVT4pFB2"
+  ]
+}

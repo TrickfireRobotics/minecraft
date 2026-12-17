@@ -1,0 +1,16 @@
+{
+  "project_id": "sbIsGaOV",
+  "slug": "dragonlib",
+  "version_id": "afL4RKxC",
+  "version_number": "3.1.0-beta.3+1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/afL4RKxC/dragonlib-3.1.0-beta.3%2Bmc1.21.1-neoforge.jar",
+    "filename": "dragonlib-3.1.0-beta.3+mc1.21.1-neoforge.jar",
+    "sha512": "9b264dbd2c436b2f0698a096c62d911bdedd5e7c0899546a2b87d2800fd30dd753629a2102565abe72b79a1397447d13deadeac52b8931beb199ac228a29231c",
+    "sha1": "743bb59133c0b127549deca550ebae38d49ae08d",
+    "size": 3008143
+  },
+  "explicit": true,
+  "dependencies": []
+}

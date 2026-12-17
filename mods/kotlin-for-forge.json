@@ -1,0 +1,16 @@
+{
+  "project_id": "ordsPcFz",
+  "slug": "kotlin-for-forge",
+  "version_id": "9ZlVvei8",
+  "version_number": "5.13.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+    "filename": "kotlinforforge-5.13.0-all.jar",
+    "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+    "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+    "size": 7364729
+  },
+  "explicit": false,
+  "dependencies": []
+}

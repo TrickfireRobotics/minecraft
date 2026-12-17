@@ -1,0 +1,16 @@
+{
+  "project_id": "4WWQxlQP",
+  "slug": "servercore",
+  "version_id": "6N9hXiRa",
+  "version_number": "1.5.19+1.21.1",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/6N9hXiRa/servercore-neoforge-1.5.19%2B1.21.1.jar",
+    "filename": "servercore-neoforge-1.5.19+1.21.1.jar",
+    "sha512": "55b97df4cc46f52db85b96487188d73c62d511229d98859991c115414c5f1ab37f2f40a0f2edb5692220aa94d6c48b392b0a2d8593b3c3381b1fcbde2a728c8f",
+    "sha1": "62ce692654e09271b5c55cbb3a1ef7606d067132",
+    "size": 1462674
+  },
+  "explicit": true,
+  "dependencies": []
+}

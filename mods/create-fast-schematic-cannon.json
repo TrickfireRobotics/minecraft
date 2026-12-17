@@ -1,0 +1,18 @@
+{
+  "project_id": "DebMSCVn",
+  "slug": "create-fast-schematic-cannon",
+  "version_id": "tzDRdHwO",
+  "version_number": "1.21.1-2.6.3-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/DebMSCVn/versions/tzDRdHwO/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+    "filename": "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+    "sha512": "29ec5ac1ff930dc1a90822668baf13a0afdfbad569e76f3df32138d64297da918663c1f6e0d6d3abd4a6eeebc5178b1c7f1c39b0c80d3a1c942e84d27a6ee0b2",
+    "sha1": "3ce89f90d1733c4a93044ef875b3f57534556ab2",
+    "size": 80568
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "Dq3STxps",
+  "slug": "create-railways-navigator",
+  "version_id": "yutkbx5l",
+  "version_number": "0.10.1-beta+1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/yutkbx5l/createrailwaysnavigator-0.10.1-beta%2Bmc1.21.1-neoforge.jar",
+    "filename": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+    "sha512": "a8382196254eb9ec60c2eaacdd7519c715e925222c4f938db0ebad18644a1e7e798b02605c81a19d3daff2ec5c63c0f0d018362002cd948f90f47c07e7a46ee5",
+    "sha1": "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5",
+    "size": 4677603
+  },
+  "explicit": true,
+  "dependencies": []
+}

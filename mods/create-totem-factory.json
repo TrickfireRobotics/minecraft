@@ -1,0 +1,18 @@
+{
+  "project_id": "ae2lDuIP",
+  "slug": "create-totem-factory",
+  "version_id": "YsRIzAhz",
+  "version_number": "1.1.2+mc1.21.1-NeoForge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ae2lDuIP/versions/YsRIzAhz/TotemFactory-1.1.2%2Bmc1.21.1-NeoForge.jar",
+    "filename": "TotemFactory-1.1.2+mc1.21.1-NeoForge.jar",
+    "sha512": "61016f2105abffea09f57a9ad047e192d67c8ac9faea62f6d2d6af3228edabc353dba5638704eafb638375b72b51c98790de7d2d89e4629ce403c36b82187598",
+    "sha1": "0a79d87477f50a2db17589fb7720c24bb1dff1a8",
+    "size": 281151
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "project_id": "GmjmRQ0A",
+  "slug": "slice-and-dice",
+  "version_id": "D6mQaFRW",
+  "version_number": "4.3.4",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+    "filename": "sliceanddice-4.3.4-neoforge.jar",
+    "sha512": "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3",
+    "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
+    "size": 1356389
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc",
+    "ordsPcFz"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "project_id": "JWGBpFUP",
+  "slug": "create-enchantment-industry",
+  "version_id": "L6VSDdC4",
+  "version_number": "2.5.4b",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar",
+    "filename": "create-enchantment-industry-2.5.4b.jar",
+    "sha512": "c3d8511f5eec5a4ec7240f69cf6952038d72d4e32b48a0ace7b10d729a4073c1181e6dbcb2f1a1841480e5fc7bc7da3833b8ed4793dd0c3cc057eb8ac488eb3d",
+    "sha1": "48be078caf6be2b3e43787418625618dc39b7ae1",
+    "size": 1607432
+  },
+  "explicit": true,
+  "dependencies": [
+    "dzb1a5WV",
+    "LNytGWDc"
+  ]
+}

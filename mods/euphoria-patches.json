@@ -1,0 +1,16 @@
+{
+  "project_id": "4H6sumDB",
+  "slug": "euphoria-patches",
+  "version_id": "f3XBhmT4",
+  "version_number": "1.11.7-r5.10.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+    "filename": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+    "sha512": "1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208",
+    "sha1": "3fba01a41d084248dd77c7f38a01804000b389b1",
+    "size": 4077885
+  },
+  "explicit": true,
+  "dependencies": []
+}

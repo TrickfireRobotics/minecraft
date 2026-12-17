@@ -1,0 +1,19 @@
+{
+  "project_id": "BAEkFrvn",
+  "slug": "create-sophisticated-backpacks-compat",
+  "version_id": "MGpIgh9e",
+  "version_number": "1.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/BAEkFrvn/versions/MGpIgh9e/create_sophback_compat-1.0.jar",
+    "filename": "create_sophback_compat-1.0.jar",
+    "sha512": "93f18ab387f7c889e9e16d9df6089ec54a1db8e1be8a3404ddeb825dc8f6ccbc736e920a1a5f854951d0f6a7eaf105b936629d6b20d976d6160d3a1e22dae09d",
+    "sha1": "401e8b83ab79c13bf71ba6209f4c8c487c001b38",
+    "size": 679850
+  },
+  "explicit": true,
+  "dependencies": [
+    "TyCTlI4b",
+    "LNytGWDc"
+  ]
+}

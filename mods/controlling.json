@@ -1,0 +1,18 @@
+{
+  "project_id": "xv94TkTM",
+  "slug": "controlling",
+  "version_id": "oxEkNE0l",
+  "version_number": "19.0.7",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "filename": "Controlling-neoforge-1.21.1-19.0.7.jar",
+    "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
+    "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
+    "size": 77540
+  },
+  "explicit": true,
+  "dependencies": [
+    "fuuu3xnx"
+  ]
+}

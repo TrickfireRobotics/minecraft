@@ -1,0 +1,16 @@
+{
+  "project_id": "9s6osm5g",
+  "slug": "cloth-config",
+  "version_id": "hKRoaPL6",
+  "version_number": "15.0.166+neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+    "filename": "cloth-config-15.0.166-neoforge.jar",
+    "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+    "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+    "size": 1164704
+  },
+  "explicit": true,
+  "dependencies": []
+}

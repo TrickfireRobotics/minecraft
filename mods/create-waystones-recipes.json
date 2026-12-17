@@ -1,0 +1,19 @@
+{
+  "project_id": "wQpKGqNJ",
+  "slug": "create-waystones-recipes",
+  "version_id": "KZ8x4j1W",
+  "version_number": "3.0.1.b",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/wQpKGqNJ/versions/KZ8x4j1W/create_waystones_recipes-3.0.1.b.jar",
+    "filename": "create_waystones_recipes-3.0.1.b.jar",
+    "sha512": "514c6991b18138d3f39073c107504c6918cf59ccb0144cc777f127a3aec19f1ba44691d3bcd7ca31d6b3abf29e725e2d055616de1c7ac3b907e0ea5b48f4e84a",
+    "sha1": "9f5aaac9552f4a2b2a80caf17555396ca472a72c",
+    "size": 149344
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc",
+    "LOpKHB2A"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "LQ3K71Q1",
+  "slug": "dynamic-fps",
+  "version_id": "T238FZpQ",
+  "version_number": "3.11.4",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+    "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "sha512": "8eb18a280b265e598540306275b51a165836f4b14c6c703b6ced11fcac50bfab439e4deb69e222f62614a9f15fa0ef58e5bd84e20e37ae57755d9c2f8b134057",
+    "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+    "size": 220193
+  },
+  "explicit": true,
+  "dependencies": []
+}

@@ -1,0 +1,18 @@
+{
+  "project_id": "ZM3tt6p1",
+  "slug": "create-diesel-generators",
+  "version_id": "yzsE99E2",
+  "version_number": "1.21.1-1.3.16",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar",
+    "filename": "createdieselgenerators-1.21.1-1.3.16.jar",
+    "sha512": "af43bdbceb4b3443833ee8e97ff7b516516c3bd785efb7e4fd6befb436f65964e53ead3bec77a45ef86ebb2d8057f9cd6c85fda2eff87707c2c7becd0e3c85fb",
+    "sha1": "93e12d7febbe8b032b8609a5994db90a928cf556",
+    "size": 3155795
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

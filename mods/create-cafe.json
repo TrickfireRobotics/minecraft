@@ -1,0 +1,18 @@
+{
+  "project_id": "O3hKBfwC",
+  "slug": "create-cafe",
+  "version_id": "5CZzXBed",
+  "version_number": "1.4.3",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/O3hKBfwC/versions/5CZzXBed/createcafe-1.4.3.jar",
+    "filename": "createcafe-1.4.3.jar",
+    "sha512": "8f3d8d2cb9613f52e173b8df65c32bd86eb31f801bc47ad3e5ec6d4e08217b2035bb440d7031f3b1e50a00aa54318f5c73d8232e862b6bb7487147cf7e8b157d",
+    "sha1": "2a9fe857d415bacae3635b19b01e0f5897d15bc7",
+    "size": 390889
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

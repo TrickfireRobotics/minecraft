@@ -1,0 +1,18 @@
+{
+  "project_id": "hYykXjDp",
+  "slug": "fzzy-config",
+  "version_id": "jRuOkBAG",
+  "version_number": "0.7.7+fix1+1.21+neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+    "filename": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+    "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c",
+    "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+    "size": 2392720
+  },
+  "explicit": false,
+  "dependencies": [
+    "ordsPcFz"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "project_id": "h0bu4oDk",
+  "slug": "create-train-parts",
+  "version_id": "KSmAPzBl",
+  "version_number": "0.7.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/h0bu4oDk/versions/KSmAPzBl/create_train_parts-0.7.0-1.21.1-6.0.10-281.jar",
+    "filename": "create_train_parts-0.7.0-1.21.1-6.0.10-281.jar",
+    "sha512": "9284b4fbd94af348e390a20cc1723b218535961980440889be91c25986048761a425038e5d6979921152c655e585f77044c9a5d58c32847c0bb2d140420e146d",
+    "sha1": "369292fd77f4078ebc15c0a8f1d2e4a5eac9326b",
+    "size": 1630977
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

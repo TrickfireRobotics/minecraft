@@ -1,0 +1,16 @@
+{
+  "project_id": "Aqlf1Shp",
+  "slug": "forgified-fabric-api",
+  "version_id": "C4eskNuR",
+  "version_number": "0.116.15+2.3.6+1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+    "filename": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+    "sha512": "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d",
+    "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
+    "size": 5612888
+  },
+  "explicit": false,
+  "dependencies": []
+}

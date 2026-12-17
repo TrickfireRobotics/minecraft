@@ -1,0 +1,18 @@
+{
+  "project_id": "4JVfdODB",
+  "slug": "cynosure",
+  "version_id": "SHD3lzIo",
+  "version_number": "1.0.7-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4JVfdODB/versions/SHD3lzIo/cynosure-1.0.7-neoforge-1.21.1.jar",
+    "filename": "cynosure-1.0.7-neoforge-1.21.1.jar",
+    "sha512": "d817440e199f6a928e9a17b753e80a44215c0078cd6c4ff3d4730082fb962d55d70937ef3c860a9a17dea6c00cd7e3b414f8c1e7f7ee4f223fa5ec3b09088580",
+    "sha1": "958028a17f6eec23e64aaa3c8b425ef53cd5affe",
+    "size": 2738438
+  },
+  "explicit": false,
+  "dependencies": [
+    "ordsPcFz"
+  ]
+}

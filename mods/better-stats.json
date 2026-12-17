@@ -1,0 +1,18 @@
+{
+  "project_id": "n6PXGAoM",
+  "slug": "better-stats",
+  "version_id": "L2K41Cw5",
+  "version_number": "3.13.9+neoforge-1.21.1-rev.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/L2K41Cw5/betterstats-3.13.9%2Bneoforge-1.21.1-rev.1.jar",
+    "filename": "betterstats-3.13.9+neoforge-1.21.1-rev.1.jar",
+    "sha512": "1cd361f217dc22d1b27efcb806ff323c32ba15a249dc9e378c7792265299e8761c96734c885727e9fbda0ed14ce5d86dc75a19c1450004795c3ed84045c70f5c",
+    "sha1": "64e72552383ab58a36f081e22ed9f56672333307",
+    "size": 445675
+  },
+  "explicit": true,
+  "dependencies": [
+    "Eldc1g37"
+  ]
+}
