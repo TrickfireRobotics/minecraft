@@ -1,0 +1,16 @@
+{
+  "project_id": "NcUtCpym",
+  "slug": "xaeros-world-map",
+  "version_id": "SnQ4SoDe",
+  "version_number": "neoforge-1.21.1-1.47.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
+    "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+    "size": 1427078
+  },
+  "explicit": false,
+  "dependencies": []
+}

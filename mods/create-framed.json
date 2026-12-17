@@ -1,0 +1,18 @@
+{
+  "project_id": "15fFZ3f4",
+  "slug": "create-framed",
+  "version_id": "yioQUGiO",
+  "version_number": "1.8.2+1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/yioQUGiO/createframed-1.21.1-1.8.2.jar",
+    "filename": "createframed-1.21.1-1.8.2.jar",
+    "sha512": "38a3ad408a563543ebee89da2e3dd624188864d42d2d208ac695f2fc2240f6a3c26746ec516aa4b1e0ff45ced8de97317328dbae594bb18f914003680bceaf00",
+    "sha1": "222c998ffc62cd734e1318134c7f182c68f2b527",
+    "size": 2871366
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "yM94ont6",
+  "slug": "notenoughcrashes",
+  "version_id": "alR8L7vF",
+  "version_number": "4.4.9+1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/yM94ont6/versions/alR8L7vF/notenoughcrashes-neoforge-4.4.9%2B1.21.1.jar",
+    "filename": "notenoughcrashes-neoforge-4.4.9+1.21.1.jar",
+    "sha512": "912c31c6e806e457a501742d668b82b70f03d5cdbb722f09da27ba19f3408f236b1704ccf9ed4a2bee82cc272ba78671bfe1fd8b46baefef1ac4ee56d703f04f",
+    "sha1": "4108c653e3e0d54a6df3c5354a752ea0ea801ffe",
+    "size": 598916
+  },
+  "explicit": true,
+  "dependencies": []
+}

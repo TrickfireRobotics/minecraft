@@ -1,0 +1,18 @@
+{
+  "project_id": "IXLCwOQd",
+  "slug": "showyouridentity",
+  "version_id": "4oD7aeIN",
+  "version_number": "1.21.1-1.1.0-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/IXLCwOQd/versions/4oD7aeIN/showyouridentity-neoforge-1.21.1-1.1.0.jar",
+    "filename": "showyouridentity-neoforge-1.21.1-1.1.0.jar",
+    "sha512": "5e033fa2abb1f101d021b2c360c2270c0197963726f737752c20cfed986e666b7c3b49e844da51ad3ef584ac0e68883d53b3badf521d0de033fcef42745ef055",
+    "sha1": "98e36d4009b71cfed266f793c68b690d6bcc41dd",
+    "size": 357628
+  },
+  "explicit": true,
+  "dependencies": [
+    "lhGA9TYQ"
+  ]
+}

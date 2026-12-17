@@ -1,0 +1,18 @@
+{
+  "project_id": "AtB5mHky",
+  "slug": "what-are-they-up-to",
+  "version_id": "uWr2aTW9",
+  "version_number": "1.21.0-1.2.7",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar",
+    "filename": "watut-neoforge-1.21.0-1.2.7.jar",
+    "sha512": "b96bd6146344a86e4ad45fd4c274a15f0e146bcc13747940f8b9f0ea21c8ea8bca4d005444f2bf8082f29ec7ad1ce03507764ddfbdda64ac9284d8ac400b44c5",
+    "sha1": "07cfb8fb1269f1eae1056492912e3544be979f62",
+    "size": 432269
+  },
+  "explicit": true,
+  "dependencies": [
+    "rLLJ1OZM"
+  ]
+}

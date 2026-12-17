@@ -1,0 +1,19 @@
+{
+  "project_id": "BLu2Yqfq",
+  "slug": "create-radars",
+  "version_id": "ayKJWhGv",
+  "version_number": "5.1.3-1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar",
+    "filename": "create_radar-5.1.3-1.21.1.jar",
+    "sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a",
+    "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
+    "size": 5736688
+  },
+  "explicit": true,
+  "dependencies": [
+    "GWp4jCJj",
+    "LNytGWDc"
+  ]
+}

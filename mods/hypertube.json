@@ -1,0 +1,18 @@
+{
+  "project_id": "ATDdrG1y",
+  "slug": "hypertube",
+  "version_id": "j9cqY9tG",
+  "version_number": "0.6.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ATDdrG1y/versions/j9cqY9tG/create_hypertube-0.6.1-NEOFORGE.jar",
+    "filename": "create_hypertube-0.6.1-NEOFORGE.jar",
+    "sha512": "9f7798a20a520707704eb09d1463041ebdbb418dd14fff540c062b7abe1611861e322455ee6f612e4e76b416774f22c610be6bfc66caa856f66ae26a9c864e88",
+    "sha1": "c62fb925810ab0b59488d0c43d35fc7301ffc51e",
+    "size": 551681
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

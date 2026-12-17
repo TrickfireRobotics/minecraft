@@ -1,0 +1,16 @@
+{
+  "project_id": "XdtLqgmY",
+  "slug": "ramadan-delight",
+  "version_id": "oVuZhBYj",
+  "version_number": "1.7",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/XdtLqgmY/versions/oVuZhBYj/RamadanDelight-1.21.1-1.7.jar",
+    "filename": "RamadanDelight-1.21.1-1.7.jar",
+    "sha512": "c5ae73ecba78d254cc6ed0b0bc23ff2d2754cf7c479466629d432407f1d8b54efca3dd729c8a54c8abcaec785dd5e430c711617cff7b28dfcdd40d00bf041519",
+    "sha1": "07a3e7389e1c64d854761d9c10769255c778ae3f",
+    "size": 510110
+  },
+  "explicit": true,
+  "dependencies": []
+}

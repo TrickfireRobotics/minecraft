@@ -1,0 +1,18 @@
+{
+  "project_id": "x49wilh8",
+  "slug": "create-design-n-decor",
+  "version_id": "uQsIRky8",
+  "version_number": "2.2b",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+    "filename": "Design-n-Decor-1.21.1-2.2b.jar",
+    "sha512": "d888553c8a254c3654f8da2ae2cae0bb642594546c71988739c93bf6b18668145e0ce5b1c20ae0544b9b6019f17e4da944bd5bc17e4c6b73e7f1374cfa2c9db9",
+    "sha1": "ff5f0411a3d82e15d69b65617128f6d54e818e1b",
+    "size": 6329899
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "UGEVQ6t9",
+  "slug": "fancy-crops",
+  "version_id": "ZJEBZjg6",
+  "version_number": "1.3",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+    "filename": "Fancy Crops v1.3.zip",
+    "sha512": "ce8e34ce76f5368169722f9949edf372af5d9e1d3c262395006a5a1561ed7bae1259b9d69e4838914d637817f611283bfaf8be07c7b45b317fd2bdb22f32b7e3",
+    "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
+    "size": 92779
+  },
+  "explicit": true,
+  "dependencies": []
+}

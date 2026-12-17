@@ -1,0 +1,16 @@
+{
+  "project_id": "9BPuv4vL",
+  "slug": "beautify",
+  "version_id": "xVfv1ket",
+  "version_number": "2.0.2",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/9BPuv4vL/versions/xVfv1ket/beautify-neoforge-1.21.1-2.0.2.jar",
+    "filename": "beautify-neoforge-1.21.1-2.0.2.jar",
+    "sha512": "e48161fc0c3a7ef916154a9885fcae7f6666a4aa14e75b874e3f0d1b3afef6a298413a51f25ec7c63c3692ffb15ad4885b210e26f9f1a7d4b701e6f912495c09",
+    "sha1": "936dc981f243c4606376ba7d6f03798e0b5a6871",
+    "size": 932199
+  },
+  "explicit": true,
+  "dependencies": []
+}

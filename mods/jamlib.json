@@ -1,0 +1,18 @@
+{
+  "project_id": "IYY9Siz8",
+  "slug": "jamlib",
+  "version_id": "n6UM6TcS",
+  "version_number": "1.3.6+1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/n6UM6TcS/jamlib-neoforge-1.3.6%2B1.21.1.jar",
+    "filename": "jamlib-neoforge-1.3.6+1.21.1.jar",
+    "sha512": "c544322a31b5f3fe045cf80eb39e6bd59f91f209a0e510731daa0a6403a273f582769bb26277ef767b4c1ca6438316959d31a6a08e5aa4b1b5a9184a370e5135",
+    "sha1": "0e422dd29b3f82eaf2a450a0370ace82b8d00f82",
+    "size": 188553
+  },
+  "explicit": false,
+  "dependencies": [
+    "lhGA9TYQ"
+  ]
+}

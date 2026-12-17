@@ -1,0 +1,19 @@
+{
+  "project_id": "Cnejf5xM",
+  "slug": "rightclickharvest",
+  "version_id": "HyE2GtVg",
+  "version_number": "4.7.2+1.21.1",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+    "filename": "rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+    "sha512": "3179d1677baef40328ad3c46be047b6e00a0b3f8cb0a2ea3fd398642ad37d58b985b58463a5ef9cb90a26c76a1ac4dcf2707e05ac55baa1f332a208fa29ca632",
+    "sha1": "e3a13ebe2468dd0cfd8485a57287ee8b1db725eb",
+    "size": 288106
+  },
+  "explicit": true,
+  "dependencies": [
+    "lhGA9TYQ",
+    "IYY9Siz8"
+  ]
+}

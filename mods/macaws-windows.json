@@ -1,0 +1,16 @@
+{
+  "project_id": "C7I0BCni",
+  "slug": "macaws-windows",
+  "version_id": "rQUE4LCz",
+  "version_number": "2.4.2",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+    "filename": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+    "sha512": "7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f",
+    "sha1": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+    "size": 1261268
+  },
+  "explicit": true,
+  "dependencies": []
+}
