@@ -1,0 +1,19 @@
+{
+  "project_id": "SCAopByd",
+  "slug": "srdp",
+  "version_id": "ggKPQKwC",
+  "version_number": "88.0.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/SCAopByd/versions/ggKPQKwC/SimpleDiscordRichPresence-neoforge-88.0.1-build.54%2Bmc1.21.1.jar",
+    "filename": "SimpleDiscordRichPresence-neoforge-88.0.1-build.54+mc1.21.1.jar",
+    "sha512": "ea7c4757fc74085b06ce0293f02fd6d6ff47616244987feec3a5fc2fadd491c13d47e55e344ac4602db00aafb3071370ddfadd08333925be1cff2b6a26111dd8",
+    "sha1": "3bcccf27fb2f954a81a3984bcb1ee8ea636d7247",
+    "size": 79869
+  },
+  "explicit": true,
+  "dependencies": [
+    "9s6osm5g",
+    "lhGA9TYQ"
+  ]
+}
