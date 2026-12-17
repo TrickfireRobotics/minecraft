@@ -1,0 +1,16 @@
+{
+  "project_id": "bQ5TJA1E",
+  "slug": "continents",
+  "version_id": "126B5RKL",
+  "version_number": "1.1.14",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/bQ5TJA1E/versions/126B5RKL/Continents_v1.1.14.zip",
+    "filename": "Continents_v1.1.14.zip",
+    "sha512": "d2480efbf5d358d9ba9c50ab9f80e40d01c2f87f4e5c6584d9aa6d3102f9df1308d1c7f1b5716236f4b69472055de6524bdef634f581079b3f477857b317f633",
+    "sha1": "72ac18d443041eff2642f8b453045b02ae676d9c",
+    "size": 57727
+  },
+  "explicit": true,
+  "dependencies": []
+}

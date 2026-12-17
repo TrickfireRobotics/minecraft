@@ -1,0 +1,16 @@
+{
+  "project_id": "laX5CckD",
+  "slug": "accelerated-decay",
+  "version_id": "47HjDoAx",
+  "version_number": "21.1.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/laX5CckD/versions/47HjDoAx/accelerated-decay-neoforge-21.1.1.jar",
+    "filename": "accelerated-decay-neoforge-21.1.1.jar",
+    "sha512": "f8b58694f2b647f6efa3b0f2805988a6ceaacb543ea6a60ef92cdbbaa46a2de06d471ed356a20b8cc79c27ad6bff1f478145dfb1f569dbbb929a677eef8b9aed",
+    "sha1": "5562587dd0788ce24f29624afcd7181069c35571",
+    "size": 8383
+  },
+  "explicit": true,
+  "dependencies": []
+}

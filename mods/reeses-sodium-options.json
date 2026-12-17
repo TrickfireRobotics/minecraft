@@ -1,0 +1,18 @@
+{
+  "project_id": "Bh37bMuy",
+  "slug": "reeses-sodium-options",
+  "version_id": "j25gmOs5",
+  "version_number": "mc1.21.1-2.2.9+neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
+    "filename": "reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+    "sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4",
+    "sha1": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90",
+    "size": 266884
+  },
+  "explicit": true,
+  "dependencies": [
+    "AANobbMI"
+  ]
+}

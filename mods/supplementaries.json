@@ -1,15 +1,15 @@
 {
   "project_id": "fFEIiSDQ",
   "slug": "supplementaries",
-  "version_id": "VhF1pW23",
-  "version_number": "1.21.1-4.1.6",
+  "version_id": "GwU2U74d",
+  "version_number": "1.21.1-4.1.7",
   "side": "both",
   "file": {
-    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/VhF1pW23/supplementaries-1.21.1-4.1.6-neoforge.jar",
-    "filename": "supplementaries-1.21.1-4.1.6-neoforge.jar",
-    "sha512": "0e9e3a13e6e244f93fd8c991d0123d45c9a8054a37ce943878e4a5a2681e267ce863331f080f20072de1f97c079b3111f3f6701f11c2f0a75272b6a7a98920a5",
-    "sha1": "be89c538c4509a03ec82989119dd0109094a0f04",
-    "size": 13947761
+    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/GwU2U74d/supplementaries-1.21.1-4.1.7-neoforge.jar",
+    "filename": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+    "sha512": "71f8ff9daaa5f7e260802999b6463c47fb34d024ebd2be4052e1fc0af82b989ebec3c2b92d14cf3f50cdeb1e1f75e2621840db2c6f64373455af8058faf789f2",
+    "sha1": "d83da9f46b2125f6ebb9a9161db25e674b29e54c",
+    "size": 13947648
   },
   "explicit": true,
   "dependencies": [

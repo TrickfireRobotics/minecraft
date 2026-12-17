@@ -1,0 +1,16 @@
+{
+  "project_id": "AtOSAunf",
+  "slug": "obe",
+  "version_id": "5jQSPDqm",
+  "version_number": "1.2.16-patch.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/5jQSPDqm/obe%2B1.21.1-neoforge-1.2.16-patch.1.jar",
+    "filename": "obe+1.21.1-neoforge-1.2.16-patch.1.jar",
+    "sha512": "dcba6b7975c3532bc968cd291ef86eacb291d3ee46f9d60fe4a1d5e8019ad51d644185dfaa2fab2f6f7092347b193555b010fa07a18e736eba6da71d824c0268",
+    "sha1": "7a41d4de2b0f335c158f9e08cf756dec00d0cb6a",
+    "size": 283860
+  },
+  "explicit": true,
+  "dependencies": []
+}
