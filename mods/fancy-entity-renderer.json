@@ -1,0 +1,16 @@
+{
+  "project_id": "RQ6INv2n",
+  "slug": "fancy-entity-renderer",
+  "version_id": "rxYHELTJ",
+  "version_number": "0.4.9",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/RQ6INv2n/versions/rxYHELTJ/fancy-entity-renderer-neoforge-1.21-0.4.9.jar",
+    "filename": "fancy-entity-renderer-neoforge-1.21-0.4.9.jar",
+    "sha512": "a823f155f7e103bab3cf7952e9b63b118e23ddfeb6abf4ff57ece8b737f5bcf123d52808d0d6c466dfaad4832699530ba389d6e8cbddb319579508338bc68b5f",
+    "sha1": "427df4a943f0b52430235cd610688e589870de2f",
+    "size": 410875
+  },
+  "explicit": true,
+  "dependencies": []
+}

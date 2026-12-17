@@ -1,0 +1,16 @@
+{
+  "project_id": "T5MKRrbD",
+  "slug": "the-pond-panorama",
+  "version_id": "E66o1ath",
+  "version_number": "1.0",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/T5MKRrbD/versions/E66o1ath/The%20Pond%20Panorama.zip",
+    "filename": "The Pond Panorama.zip",
+    "sha512": "4e3e1e745b0bcdf4bcd9c0496f19898cf87581e3b2d5c16c0694b08ef0d859b3f0741fec20869ed1fd10cc59b32e5c3d297f6cd56a693260dc0af666e71fd0ec",
+    "sha1": "678c987704224a55621de866965ebcce782a04bc",
+    "size": 9685007
+  },
+  "explicit": true,
+  "dependencies": []
+}
