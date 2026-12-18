@@ -2,10 +2,13 @@
 
 ## [Current]
 
-- updating the pack no longer wipes your settings (Config Manager)
-- keybinds, video settings, HUD, minimap and EMI config are now yours to keep
-- dropped personal leftovers that were shipping with the pack
-- cleaned out configs for mods the pack no longer has
+## [1.3.0] - 2026-12-18
+
+- updating the pack no longer wipes your settings
+- added util
+- added companion for easier pets
+- added more integrations
+- added back xaeros (why was it gone)
 
 ## [1.2.0] - 2026-12-18
 

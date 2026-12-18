@@ -1,7 +1,7 @@
 {
     "name": "trickfirecraft",
     "author": "TrickFire Robotics",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "license": "MIT",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
