@@ -1,0 +1,16 @@
+{
+  "project_id": "gbJLUhZP",
+  "slug": "distraction-free-recipes",
+  "version_id": "291Nvkmw",
+  "version_number": "2.0.0+1.21.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/291Nvkmw/distraction_free_recipes-2.0.0%2B1.21.1-neoforge.jar",
+    "filename": "distraction_free_recipes-2.0.0+1.21.1-neoforge.jar",
+    "sha512": "0931645670f914b93256cf61c39941fb3096e5a6e9cd03c3192bbccf11d045f092603a3e592b50f1aa14d413a40268fb535ad1470e0c65fa70fd22354b449f29",
+    "sha1": "cac9e37cbc625de9e622618c9e637aa9acd8c7b2",
+    "size": 53238
+  },
+  "explicit": true,
+  "dependencies": []
+}

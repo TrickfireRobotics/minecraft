@@ -100,6 +100,16 @@ CLIENT=(
 	"yacl.json5"
 )
 
+# options.txt lines the pack always ships, whatever the dev instance has set.
+# these are the vanilla bindings and people expect them out of the box, so
+# pulling from a left-handed instance with sneak on Z shouldn't inflict that on
+# everyone. Create's shift and ctrl modifiers assume sneak and sprint sit here too
+FORCE_OPTIONS=(
+	'mainHand:"right"'
+	"key_key.sneak:key.keyboard.left.shift"
+	"key_key.sprint:key.keyboard.left.control"
+)
+
 matches() {
 	local rel="$1"
 	shift
@@ -109,6 +119,18 @@ matches() {
 		[[ "$rel" == $pattern ]] && return 0
 	done
 	return 1
+}
+
+force_options() {
+	local file="$1"
+	printf '%s\n' "${FORCE_OPTIONS[@]}" |
+		awk -F: '
+			NR == FNR { forced[$1] = $0; next }
+			$1 in forced { print forced[$1]; delete forced[$1]; next }
+			{ print }
+			END { for (key in forced) print forced[key] }
+		' - "$file" >"$file.tmp"
+	mv "$file.tmp" "$file"
 }
 
 PRISM_CANDIDATES=(
@@ -166,6 +188,7 @@ rm -rf "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
 mkdir -p "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
 
 cp "$INSTANCE_MC_DIR/options.txt" "$DEFAULTS_DEST/options.txt"
+force_options "$DEFAULTS_DEST/options.txt"
 
 N_CLIENT=0
 N_SHARED=0

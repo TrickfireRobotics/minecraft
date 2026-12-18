@@ -1,0 +1,16 @@
+{
+  "project_id": "dv57xmf9",
+  "slug": "cerulean-advancements",
+  "version_id": "Ovz073HV",
+  "version_number": "2.0.0+1.21.1-neoforge",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/dv57xmf9/versions/Ovz073HV/cerulean-2.0.0%2B1.21.1-neoforge.jar",
+    "filename": "cerulean-2.0.0+1.21.1-neoforge.jar",
+    "sha512": "d5a34321e23d7ac7628a54c7a7886d2b0cee65b95ee85b423e37eaf49ac037ceed3c9e638452bd82c7c890704e044707656161e0bdc4a3a0b774209359740755",
+    "sha1": "18ceec916881240033b2d07094f3bbdca66d4059",
+    "size": 54454
+  },
+  "explicit": true,
+  "dependencies": []
+}

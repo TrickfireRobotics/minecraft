@@ -1,0 +1,19 @@
+{
+  "project_id": "qbbO7Jns",
+  "slug": "emi-loot",
+  "version_id": "kOwbrV11",
+  "version_number": "0.7.10+1.21+neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/qbbO7Jns/versions/kOwbrV11/emi_loot-0.7.10%2B1.21%2Bneoforge.jar",
+    "filename": "emi_loot-0.7.10+1.21+neoforge.jar",
+    "sha512": "9672e9a052a3999524f7b4a432eca8461f892b8f239616bdae1326bf153f67479269b14b385e69656d948639c704d7bca1dbe7a3431fc0255dd501062ff20e95",
+    "sha1": "cbf4d9c414835fcb9b33b41bcac2044a14d41372",
+    "size": 466654
+  },
+  "explicit": true,
+  "dependencies": [
+    "hYykXjDp",
+    "fRiHVvU7"
+  ]
+}

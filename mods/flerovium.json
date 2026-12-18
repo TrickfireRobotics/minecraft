@@ -1,0 +1,16 @@
+{
+  "project_id": "4Rh1Mobu",
+  "slug": "flerovium",
+  "version_id": "Qb7RuLp3",
+  "version_number": "1.2.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/Qb7RuLp3/flerovium-neoforge-1.21.1-1.2.1-all.jar",
+    "filename": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
+    "sha512": "b9528b75ee30b589c8955426e45370486865a213dd68ad8d97464e77a80f41a2bddec2c24f3e21a873b84a6f5da78062b45c044e65b3f2cf7c5523170963b365",
+    "sha1": "d2b939556fec04a6da6e517a5e857e6dabe9e364",
+    "size": 194063
+  },
+  "explicit": true,
+  "dependencies": []
+}

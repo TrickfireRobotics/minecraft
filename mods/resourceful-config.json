@@ -1,0 +1,16 @@
+{
+  "project_id": "M1953qlQ",
+  "slug": "resourceful-config",
+  "version_id": "lSbyRD6v",
+  "version_number": "3.0.11",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+    "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
+    "size": 341009
+  },
+  "explicit": false,
+  "dependencies": []
+}

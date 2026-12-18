@@ -1,0 +1,18 @@
+{
+  "project_id": "jbECV090",
+  "slug": "emi-trades-reborn",
+  "version_id": "VPRhN8yf",
+  "version_number": "2.0.0+neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/jbECV090/versions/VPRhN8yf/emitrades-reborn-2.0.0%2Bmc1.21.1-neoforge.jar",
+    "filename": "emitrades-reborn-2.0.0+mc1.21.1-neoforge.jar",
+    "sha512": "680b6417a7043b5df2094630b1d779f5c3f15c4af718d73b1188c6544bddbb6afff5e1aa7e9701fd5e65c2e1e52267a8c16fe4681944c31df2092ab31482b716",
+    "sha1": "d9f465b94aaa07e67fdc2b88fdc52081a7f09dc9",
+    "size": 34297
+  },
+  "explicit": true,
+  "dependencies": [
+    "fRiHVvU7"
+  ]
+}

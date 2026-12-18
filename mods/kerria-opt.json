@@ -1,0 +1,16 @@
+{
+  "project_id": "f0ruQTF7",
+  "slug": "kerria-opt",
+  "version_id": "POBg9RhE",
+  "version_number": "1.4.0+1.21.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar",
+    "filename": "Kerria-1.4.0+1.21.1-neoforge.jar",
+    "sha512": "669ee3b80f749506cd9ccc406a5986f8c430b2a3b70c109222c7f827f331ba4d453634ba92d36d2f4c49bf8117e2f679b040e37975e520c51681d5715047eb85",
+    "sha1": "8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065",
+    "size": 185709
+  },
+  "explicit": true,
+  "dependencies": []
+}

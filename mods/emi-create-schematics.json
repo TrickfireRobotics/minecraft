@@ -1,0 +1,19 @@
+{
+  "project_id": "5bgqgixq",
+  "slug": "emi-create-schematics",
+  "version_id": "hGVRaiQ5",
+  "version_number": "1.1.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/5bgqgixq/versions/hGVRaiQ5/emi_create_schematics-1.1.1.jar",
+    "filename": "emi_create_schematics-1.1.1.jar",
+    "sha512": "bc71e6bfbd8ffe5bad9038302dcc155df5fe256011cc1ec5a24d77015ec84ebe46cd29d436ff2227eb94dfc04dc28eba358aa50ab825cff5a5641c9c6969f0f2",
+    "sha1": "369c0955ae3210c7e0e5fdac637cbb9dd25f994b",
+    "size": 228737
+  },
+  "explicit": true,
+  "dependencies": [
+    "fRiHVvU7",
+    "LNytGWDc"
+  ]
+}
