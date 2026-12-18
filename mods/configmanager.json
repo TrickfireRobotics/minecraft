@@ -1,0 +1,17 @@
+{
+  "project_id": "jlNms3Jp",
+  "slug": "configmanager",
+  "version_id": "PoltHx1P",
+  "version_number": "1.0.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/jlNms3Jp/versions/PoltHx1P/ConfigManager-neoforge-1.21.x-1.0.1.jar",
+    "filename": "ConfigManager-neoforge-1.21.x-1.0.1.jar",
+    "sha512": "ea5517b7f5da418a8927dc9c36e7cd4297ecc36f7c93ce930608c9f500270ccb6b647330ff754fc512076933b405b68f31d5d91de5320fe4eb70ceaca181348c",
+    "sha1": "4d9071cbb997b28c81215e16cf70eb430276f5d3",
+    "size": 141558
+  },
+  "explicit": true,
+  "dependencies": [],
+  "pinned": true
+}

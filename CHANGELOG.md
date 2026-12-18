@@ -2,6 +2,10 @@
 
 ## [Current]
 
+- updating the pack no longer wipes your settings (Config Manager)
+- keybinds, video settings, HUD, minimap and REI config are now yours to keep
+- dropped personal leftovers that were shipping with the pack
+
 ## [1.2.0] - 2026-12-18
 
 - fixed REI x create

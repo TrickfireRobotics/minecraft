@@ -1,7 +1,115 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Pulls configs out of a Prism Launcher instance and sorts them into the three
+# buckets the pack ships:
+#
+#   overrides/client/config/modpack_defaults/  player preferences. Config Manager
+#                                             copies these in only when the file
+#                                             is missing, so updating the pack
+#                                             never wipes someone's settings.
+#   overrides/shared/config/                  hard overrides. Rewritten on every
+#                                             install and every server build, so
+#                                             gameplay stays in sync.
+#   overrides/server/config/                  server-only, never shipped to clients.
+#
+# Anything new lands in shared/ unless a CLIENT pattern below claims it, so a
+# freshly added Create addon's -server.toml reaches the server by default.
+
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+DEFAULTS_DEST="$ROOT/overrides/client/config/modpack_defaults"
+SHARED_DEST="$ROOT/overrides/shared/config"
+SERVER_DEST="$ROOT/overrides/server/config"
+
+# never shipped: machine-specific state, per-world leftovers, Config Manager's
+# own scratch files, and the defaults tree itself (it lives in the instance too)
+SKIP=(
+	"modpack_defaults/*"
+	"CONFIG_MANAGER_UPDATE_FLAG"
+	"CONFIG_MANAGER_RESET_FLAG"
+	"sodium-fingerprint.json"
+	"*.bak"
+	"xaeropatreon.txt"
+	"jamlib/*"
+	"fancymenu/user_variables.db"
+	"fancymenu/legacy_checklist.txt"
+	"euphoria_patcher/.data.json"
+	"inventoryprofilesnext/*/*"
+)
+
+# beats SKIP
+KEEP=(
+	"inventoryprofilesnext/integrationHints/*"
+)
+
+SERVER_ONLY=(
+	"chunky/*"
+	"servercore/*"
+)
+
+# player preferences, safe to let people keep their own
+CLIENT=(
+	"*-client.toml"
+	"*-client.json"
+	"*-client.json5"
+	"*/client.json5"
+	"*/client.yaml"
+	"nerb/compat/emi.yaml"
+	"armor-hider.json"
+	"armor-hider-presets.json"
+	"armor_hud.json"
+	"badoptimizations.txt"
+	"BBEConfig.json"
+	"chat_heads.json5"
+	"chatanimation.json"
+	"continuity.json"
+	"DistantHorizons.toml"
+	"dynamic_fps.json"
+	"entityculling.json"
+	"euphoria_patcher/settings.toml"
+	"freecam.json5"
+	"fzzy_config/*"
+	"guideme.toml"
+	"immediatelyfast.json"
+	"inventoryprofilesnext/inventoryprofiles.json"
+	"inventoryprofilesnext/integrationHints/*"
+	"iris.properties"
+	"iris-excluded.json"
+	"jade/*"
+	"kritter.json5"
+	"lambdynlights.toml"
+	"lighty/*"
+	"midnightlib.json"
+	"moreculling.toml"
+	"notenoughcrashes.json"
+	"ok_zoomer/*"
+	"palladium_config.txt"
+	"roughlyenoughitems/*"
+	"sdrp-common.json5"
+	"showyouridentity.json"
+	"skinlayers.json"
+	"sodium-options.json"
+	"sodium-extra-options.json"
+	"sodium-extra.properties"
+	"toadlib_config.txt"
+	"transition.json"
+	"trender.json"
+	"xaero/*"
+	"xaerohud.txt"
+	"yacl.json5"
+)
+
+matches() {
+	local rel="$1"
+	shift
+	local pattern
+	for pattern in "$@"; do
+		# shellcheck disable=SC2053
+		[[ "$rel" == $pattern ]] && return 0
+	done
+	return 1
+}
 
 PRISM_CANDIDATES=(
 	"$HOME/.local/share/PrismLauncher/instances"
@@ -51,19 +159,47 @@ if [[ ! -d "$INSTANCE_MC_DIR/config" ]]; then
 	exit 1
 fi
 
-OPTIONS_DEST="$ROOT/overrides/client/options.txt"
-CONFIG_DEST="$ROOT/overrides/shared/config"
-
 echo ""
 echo "Updating configs from instance: $INSTANCE"
 
-rm -f "$OPTIONS_DEST"
-cp "$INSTANCE_MC_DIR/options.txt" "$OPTIONS_DEST"
-echo "Copied options.txt"
+rm -rf "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
+mkdir -p "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
 
-rm -rf "$CONFIG_DEST"
-cp -r "$INSTANCE_MC_DIR/config" "$CONFIG_DEST"
-echo "Copied config/"
+cp "$INSTANCE_MC_DIR/options.txt" "$DEFAULTS_DEST/options.txt"
+
+N_CLIENT=0
+N_SHARED=0
+N_SERVER=0
+N_SKIP=0
+
+while IFS= read -r -d '' FILE; do
+	REL="${FILE#"$INSTANCE_MC_DIR"/config/}"
+
+	if matches "$REL" "${SKIP[@]}" && ! matches "$REL" "${KEEP[@]}"; then
+		N_SKIP=$((N_SKIP + 1))
+		continue
+	fi
+
+	if matches "$REL" "${SERVER_ONLY[@]}"; then
+		DEST="$SERVER_DEST/$REL"
+		N_SERVER=$((N_SERVER + 1))
+	elif matches "$REL" "${CLIENT[@]}"; then
+		DEST="$DEFAULTS_DEST/config/$REL"
+		N_CLIENT=$((N_CLIENT + 1))
+	else
+		DEST="$SHARED_DEST/$REL"
+		N_SHARED=$((N_SHARED + 1))
+	fi
+
+	mkdir -p "$(dirname "$DEST")"
+	cp "$FILE" "$DEST"
+done < <(find "$INSTANCE_MC_DIR/config" -type f -print0)
 
 echo ""
-echo "Done"
+printf '  %-28s %s\n' "defaults (player keeps)" "$N_CLIENT + options.txt"
+printf '  %-28s %s\n' "shared (hard override)" "$N_SHARED"
+printf '  %-28s %s\n' "server only" "$N_SERVER"
+printf '  %-28s %s\n' "skipped" "$N_SKIP"
+echo ""
+echo "Done. Check 'git status' - anything new in shared/ that is just a player"
+echo "preference should be added to the CLIENT list in this script."

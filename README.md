@@ -41,10 +41,28 @@ azalea server --source TrickfireRobotics/minecraft
 
 | Script                | What it does                                                               |
 | --------------------- | -------------------------------------------------------------------------- |
-| `./update-configs.sh` | Copies `options.txt` and `config/` back out of a Prism instance            |
+| `./update-configs.sh` | Pulls `options.txt` and `config/` back out of a Prism instance             |
 | `./release.sh`        | Bumps the version from the `[Current]` changelog section, tags, and pushes |
 
 Mods are tracked as one `.json` per project under `mods/`, `resourcepacks/`, and `shaderpacks/`. Use `azalea add`, `azalea update`, and `azalea export` rather than editing those by hand.
+
+### Configs
+
+Updating the pack used to overwrite everyone's settings, because every config file was a hard override. [Config Manager](https://modrinth.com/mod/configmanager) now handles the half of them that are personal preference, so configs live in three places:
+
+| Where                                       | Behaviour                                                                         |
+| ------------------------------------------- | --------------------------------------------------------------------------------- |
+| `overrides/client/config/modpack_defaults/` | Copied in only if the file is missing, so your own settings survive a pack update |
+| `overrides/shared/config/`                  | Hard override, rewritten on every install and server build                        |
+| `overrides/server/config/`                  | Server only, never shipped to clients                                             |
+
+Paths inside `modpack_defaults/` are relative to the instance root, so `modpack_defaults/options.txt` becomes `options.txt` and `modpack_defaults/config/jade/jade.json` becomes `config/jade/jade.json`.
+
+Keybinds, video settings, HUD layouts, minimap and REI config are defaults. Create's gameplay configs, worldgen, mixin and compat settings stay hard overrides so nobody can desync from the server. `./update-configs.sh` sorts files into the right bucket and sends anything it does not recognise to `overrides/shared/config/`, so a new Create addon's `-server.toml` reaches the server without being added to a list first.
+
+To push a changed default to people who already have the file, drop an empty `CONFIG_MANAGER_UPDATE_FLAG` into `overrides/client/config/` for that release. Config Manager overwrites the files the pack ships, leaves everything else alone, and deletes the flag. Remember to remove it again afterwards.
+
+The catch is `options.txt`: it holds the enabled resource pack list alongside keybinds and video settings, so adding or removing a resource pack will not take effect for anyone who already has the file. Either say so in the changelog or ship the update flag for that release.
 
 <!-- MODRINTH_REMOVE_END -->
 
@@ -87,7 +105,9 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [cloth-config](https://modrinth.com/project/cloth-config)                                                                                     | mod          | both   | 15.0.166+neoforge              |
 | [comforts](https://modrinth.com/project/comforts)                                                                                             | mod          | both   | 9.0.5+1.21.1                   |
 | [complementary-reimagined](https://modrinth.com/project/complementary-reimagined)                                                             | shader       | client | r5.10.1                        |
+| [configmanager](https://modrinth.com/project/configmanager)                                                                                   | mod          | both   | 1.0.1                          |
 | [connector](https://modrinth.com/project/connector)                                                                                           | mod          | both   | 2.0.0-beta.17+1.21.1           |
+| [constant-music](https://modrinth.com/project/constant-music)                                                                                 | mod          | client | 1.1.5-neoforge+1.21.1          |
 | [continents](https://modrinth.com/project/continents)                                                                                         | mod          | both   | 1.1.14                         |
 | [continuity](https://modrinth.com/project/continuity)                                                                                         | mod          | client | 3.0.0+1.21.neoforge            |
 | [controlling](https://modrinth.com/project/controlling)                                                                                       | mod          | client | 19.0.7                         |
@@ -212,6 +232,8 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [waystones](https://modrinth.com/project/waystones)                                                                                           | mod          | both   | 21.1.48+neoforge-1.21.1        |
 | [what-are-they-up-to](https://modrinth.com/project/what-are-they-up-to)                                                                       | mod          | both   | 1.21.0-1.2.7                   |
 | [xaeros-minimap-world-map-waystones-compatibility-forge](https://modrinth.com/project/xaeros-minimap-world-map-waystones-compatibility-forge) | mod          | both   | 2.1.0                          |
+| [xaeros-minimap](https://modrinth.com/project/xaeros-minimap)                                                                                 | mod          | both   | neoforge-1.21.1-26.6.0         |
+| [xaeros-world-map](https://modrinth.com/project/xaeros-world-map)                                                                             | mod          | both   | neoforge-1.21.1-1.47.0         |
 | [yacl](https://modrinth.com/project/yacl)                                                                                                     | mod          | both   | 3.8.2+1.21.1-neoforge          |
 | [yungs-api](https://modrinth.com/project/yungs-api)                                                                                           | mod          | both   | 1.21.1-NeoForge-5.1.9          |
 | [yungs-better-end-island](https://modrinth.com/project/yungs-better-end-island)                                                               | mod          | server | 1.21.1-NeoForge-3.1.2          |

@@ -1,0 +1,16 @@
+{
+  "project_id": "tvuSEM6E",
+  "slug": "constant-music",
+  "version_id": "nbWLIIb4",
+  "version_number": "1.1.5-neoforge+1.21.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/tvuSEM6E/versions/nbWLIIb4/constantmusic-1.1.5-neoforge%2B1.21.1.jar",
+    "filename": "constantmusic-1.1.5-neoforge+1.21.1.jar",
+    "sha512": "7ed53a7bd5f1eaf81d71bf9c2d041de19e5e48e0bfa3170eea5c8c9dddf26055a362eb786aceedea69dfcc85be71ecf76c571d627a92422d8f97ae77ca6c2106",
+    "sha1": "de484d3df07f904b357b520c10ce2cd0666c1211",
+    "size": 937936
+  },
+  "explicit": true,
+  "dependencies": []
+}
