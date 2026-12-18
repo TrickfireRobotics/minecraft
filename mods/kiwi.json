@@ -1,0 +1,16 @@
+{
+  "project_id": "ufdDoWPd",
+  "slug": "kiwi",
+  "version_id": "YOY80nwg",
+  "version_number": "15.8.9+neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/YOY80nwg/Kiwi-1.21.1-NeoForge-15.8.9.jar",
+    "filename": "Kiwi-1.21.1-NeoForge-15.8.9.jar",
+    "sha512": "b1be3f9721cf58bd72e10c17a616fe2db3d4cac7c32b86830a32fc1fc10815516f2f3e0e3f4e1dfd94ea71bebce485137af9a64777678172bcf88dd24a4ab2f9",
+    "sha1": "493b80073c2effffccf35c9e302bf99db9c84a1c",
+    "size": 1540731
+  },
+  "explicit": false,
+  "dependencies": []
+}

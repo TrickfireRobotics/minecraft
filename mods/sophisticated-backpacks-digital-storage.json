@@ -1,0 +1,16 @@
+{
+  "project_id": "1zywy6TQ",
+  "slug": "sophisticated-backpacks-digital-storage",
+  "version_id": "I5shv0v2",
+  "version_number": "0.10.0+1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/1zywy6TQ/versions/I5shv0v2/sophisticated_backpacks_digital_storages_expansion-0.10.0%2B1.21.1-neoforge.jar",
+    "filename": "sophisticated_backpacks_digital_storages_expansion-0.10.0+1.21.1-neoforge.jar",
+    "sha512": "4ac53d7064c3e20e421ce1ab1efb4e893e24cf3dd7412275f8e0f200730a10df1259d991bc03e67ab4ab1ab0d2255443de97d285dfdb61ce83fd817978fcd5e7",
+    "sha1": "fc60073b206ebe1f43242d72d01a75c23ff767d7",
+    "size": 1443896
+  },
+  "explicit": true,
+  "dependencies": []
+}

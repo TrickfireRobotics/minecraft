@@ -1,0 +1,18 @@
+{
+  "project_id": "4w0EzGRW",
+  "slug": "companion",
+  "version_id": "h972449i",
+  "version_number": "6.3.1+neoforge",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4w0EzGRW/versions/h972449i/Companion-1.21.1-NeoForge-6.3.1.jar",
+    "filename": "Companion-1.21.1-NeoForge-6.3.1.jar",
+    "sha512": "44c48bc8b88f6a918ead8de508e68ce13d27858daaf702d26bd9a4c16fa526b67b6bf1aa944b6f93b12fcb6d9354eea0d430f58395b2e0d12a65cd026663f600",
+    "sha1": "621021777cc24bcd34ba9bfee0b15ec3eb45f3c9",
+    "size": 45499
+  },
+  "explicit": true,
+  "dependencies": [
+    "ufdDoWPd"
+  ]
+}

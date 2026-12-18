@@ -1,0 +1,16 @@
+{
+  "project_id": "YJgkgKMm",
+  "slug": "xaeros-map-server-utils",
+  "version_id": "E7slFfkn",
+  "version_number": "1.1.0+mod",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/YJgkgKMm/versions/E7slFfkn/xaeros-map-server-utils-1.1.0.jar",
+    "filename": "xaeros-map-server-utils-1.1.0.jar",
+    "sha512": "d0619c18ed2032c0bbfba8268dd0284b4a4b858d1573308550cf95c81e774dc088bdf471fd1475db775eaff3fb02fc0d40317819863363d9309f0ca38aa14829",
+    "sha1": "b6f70ed932ac5bde687eb56e3929a89266c9a485",
+    "size": 18846
+  },
+  "explicit": true,
+  "dependencies": []
+}
