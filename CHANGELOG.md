@@ -3,8 +3,9 @@
 ## [Current]
 
 - updating the pack no longer wipes your settings (Config Manager)
-- keybinds, video settings, HUD, minimap and REI config are now yours to keep
+- keybinds, video settings, HUD, minimap and EMI config are now yours to keep
 - dropped personal leftovers that were shipping with the pack
+- cleaned out configs for mods the pack no longer has
 
 ## [1.2.0] - 2026-12-18
 
