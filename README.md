@@ -8,7 +8,7 @@
 
 <!-- GITHUB_TAGS_END -->
 
-The **NeoForge** modpack for the TrickFire Robotics Minecraft server. It is built around **Create** and most of its addon ecosystem, with `cc-tweaked` for anyone who would rather program their machines than build them.
+The **NeoForge** modpack for the TrickFire Robotics Minecraft server. It is built around **Create** and most of its addon ecosystem, with `cc-tweaked` for anyone who would rather program their machines than build them, plus the usual performance and quality-of-life mods so it still runs on a laptop.
 
 This modpack is built and managed by [**Azalea**](https://github.com/matejstastny/azalea), a `CLI` modpack manager tool.
 

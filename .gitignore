@@ -12,3 +12,6 @@ dist/
 
 ### testing ###
 server-temp/
+
+### generated ###
+public/README-modrinth.md
