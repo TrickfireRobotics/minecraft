@@ -2,6 +2,10 @@
 
 ## [Current]
 
+## [1.1.1] - 2026-12-17
+
+- updated configs
+
 ## [1.1.0] - 2026-12-17
 
 - changed worldgen
