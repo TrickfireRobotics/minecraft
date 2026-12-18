@@ -1,0 +1,19 @@
+{
+  "project_id": "7wEDGkiK",
+  "slug": "rei-create-integration-fix",
+  "version_id": "dJvweSUq",
+  "version_number": "1.2.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/7wEDGkiK/versions/dJvweSUq/rejei-1.2.0.jar",
+    "filename": "rejei-1.2.0.jar",
+    "sha512": "9a62f178d793064fa36966bd9254bd4349e7e3a20613c6dc059fc452d7ced98d74ecc249d111f19696b85d96a388dfed64ace71f060320d164990e8155bef0eb",
+    "sha1": "f65b331b52ccb6324b013e34d77e49177a21ce48",
+    "size": 632485
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc",
+    "nfn13YXA"
+  ]
+}

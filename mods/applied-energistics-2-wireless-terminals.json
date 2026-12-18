@@ -1,0 +1,18 @@
+{
+  "project_id": "pNabrMMw",
+  "slug": "applied-energistics-2-wireless-terminals",
+  "version_id": "2qu7ZbnL",
+  "version_number": "19.6.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/2qu7ZbnL/ae2wtlib-19.6.1.jar",
+    "filename": "ae2wtlib-19.6.1.jar",
+    "sha512": "2157e9e2682a750153b8ca6b539a791c4b641884f66296bb82911d46e831069bc3c7bd4028500aa0b792d903068a3aa3184123d8d17e0e40c350be0e224dc7cf",
+    "sha1": "2c6950e74b01478d5f208dc97ab851880cb26f52",
+    "size": 254263
+  },
+  "explicit": true,
+  "dependencies": [
+    "XxWD5pD3"
+  ]
+}

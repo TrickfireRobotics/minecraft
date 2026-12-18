@@ -1,0 +1,18 @@
+{
+  "project_id": "XxWD5pD3",
+  "slug": "ae2",
+  "version_id": "7Ac6mXbf",
+  "version_number": "19.2.20",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+    "filename": "appliedenergistics2-19.2.20.jar",
+    "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
+    "sha1": "6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28",
+    "size": 8242323
+  },
+  "explicit": false,
+  "dependencies": [
+    "Ck4E7v7R"
+  ]
+}

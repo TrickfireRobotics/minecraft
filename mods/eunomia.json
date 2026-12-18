@@ -1,0 +1,16 @@
+{
+  "project_id": "BvzQw4wL",
+  "slug": "eunomia",
+  "version_id": "pWbEGTtT",
+  "version_number": "neo-mc-1.21.0-1-0.3.19",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/BvzQw4wL/versions/pWbEGTtT/eunomia-neoforge-0.3.19%2Bmc-1.21.0-1.jar",
+    "filename": "eunomia-neoforge-0.3.19+mc-1.21.0-1.jar",
+    "sha512": "fe786b4a27a6da5947a2fdb7c138621167397127ba88ce57dd914e81eddb1325a196fd58f44f862da64c54ff0cd4a6c5e1364857555a99127ded848ea7322b39",
+    "sha1": "017f9ba93063a641d1a1f9517ae3622c9a24925b",
+    "size": 336897
+  },
+  "explicit": false,
+  "dependencies": []
+}

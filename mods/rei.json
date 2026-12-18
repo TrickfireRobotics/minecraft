@@ -11,7 +11,7 @@
     "sha1": "58e3de0cd7d559a6caf924c25992382677bc03f9",
     "size": 2384445
   },
-  "explicit": true,
+  "explicit": false,
   "dependencies": [
     "9s6osm5g",
     "lhGA9TYQ"
