@@ -2,6 +2,13 @@
 
 ## [Current]
 
+## [1.2.0] - 2026-12-18
+
+- fixed REI x create
+- added ae2
+- added distant horizonts
+- removed power grid
+
 ## [1.1.1] - 2026-12-17
 
 - updated configs
