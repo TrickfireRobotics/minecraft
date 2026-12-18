@@ -1,0 +1,16 @@
+{
+  "project_id": "oNEBROmI",
+  "slug": "nomorephantoms",
+  "version_id": "nJPv9vVS",
+  "version_number": "1.0.7+mod",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/oNEBROmI/versions/nJPv9vVS/nomorephantoms-1.0.7.jar",
+    "filename": "nomorephantoms-1.0.7.jar",
+    "sha512": "0096f1b91b148f952dbd9c09d1d60c30d994588c679a4b83bb941aa2aa74f75a87de5cac1249cb13c05225940510fc59dad1b149aa81817b3d1da791027330c3",
+    "sha1": "167f99936b0a99833af65c56783a778ab771aeca",
+    "size": 94615
+  },
+  "explicit": true,
+  "dependencies": []
+}

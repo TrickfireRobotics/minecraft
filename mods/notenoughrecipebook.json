@@ -1,0 +1,18 @@
+{
+  "project_id": "bQh7xzFq",
+  "slug": "notenoughrecipebook",
+  "version_id": "xYoXxIVs",
+  "version_number": "0.6.2.1+1.21.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar",
+    "filename": "nerb-neoforge-0.6.2.1+1.21.1.jar",
+    "sha512": "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26",
+    "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8",
+    "size": 50018
+  },
+  "explicit": true,
+  "dependencies": [
+    "RH2KUdKJ"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "AwhZoZsw",
+  "slug": "guys-armor-hud",
+  "version_id": "lmJoTyLR",
+  "version_number": "1.1.1+mc1.21.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/AwhZoZsw/versions/lmJoTyLR/armor_hud-neoforge-1.1.1%2Bmc1.21.1.jar",
+    "filename": "armor_hud-neoforge-1.1.1+mc1.21.1.jar",
+    "sha512": "3729af4e170cf8e7ec86e46a6d095db7ed38819f5349ca872705084909b064009ee67086794abf165dacacbd9db8967137f9a49ac017025efbe62c3073e30686",
+    "sha1": "c5ac25448abaaad8dd89bb0fdf85969b1f411a0c",
+    "size": 33862
+  },
+  "explicit": true,
+  "dependencies": []
+}

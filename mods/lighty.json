@@ -1,0 +1,16 @@
+{
+  "project_id": "yjvKidNM",
+  "slug": "lighty",
+  "version_id": "Ua5CgydL",
+  "version_number": "3.0.0-beta.8+1.21.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/yjvKidNM/versions/Ua5CgydL/lighty-neoforge-3.0.0-beta.8%2B1.21.1.jar",
+    "filename": "lighty-neoforge-3.0.0-beta.8+1.21.1.jar",
+    "sha512": "0d6637b3d37031b0cfca95358be406de1b6dd06c9ff22d62efd139e08d7a524cfa6392a6a94874d1c8416a7e732bc583649ff90b1536fc2bfa0a617d5362233e",
+    "sha1": "4335cc626d264a3eef08e6b7eb19bf579166c244",
+    "size": 79099
+  },
+  "explicit": true,
+  "dependencies": []
+}

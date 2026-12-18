@@ -1,0 +1,16 @@
+{
+  "project_id": "ss02V75k",
+  "slug": "no-enderman-grief",
+  "version_id": "z8aEFN4L",
+  "version_number": "v3.1.0+mc1.20.2-1.21.8+mod",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ss02V75k/versions/z8aEFN4L/no-enderman-grief-v3.1.0%2Bmc1.20.2-1.21.8.jar",
+    "filename": "no-enderman-grief-v3.1.0+mc1.20.2-1.21.8.jar",
+    "sha512": "01b6413e5fe43fb5aa0018f450a9df2a8af1456dcb9edffd3357f9eb7f6aa8723dc2d35ae60d652512636016cda2073f2985003af32497c0f54c5d308fab2a2f",
+    "sha1": "3f562e2e4168a6a240be12c66e4c436c538a4d4c",
+    "size": 90915
+  },
+  "explicit": true,
+  "dependencies": []
+}

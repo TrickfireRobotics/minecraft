@@ -1,0 +1,18 @@
+{
+  "project_id": "RH2KUdKJ",
+  "slug": "shatterbyte-lib",
+  "version_id": "aIleBDMN",
+  "version_number": "0.6.3.3+1.21",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar",
+    "filename": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+    "sha512": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e",
+    "sha1": "13f9804713b57daf4b1f3a519dabd3225c51ef67",
+    "size": 546125
+  },
+  "explicit": false,
+  "dependencies": [
+    "lhGA9TYQ"
+  ]
+}
