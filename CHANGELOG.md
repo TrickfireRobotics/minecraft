@@ -2,6 +2,11 @@
 
 ## [Current]
 
+## [1.1.0] - 2026-12-17
+
+- changed worldgen
+- polished & optimized
+
 ## [1.0.0] - 2026-12-17
 
 - Initial 1.0.0 release
