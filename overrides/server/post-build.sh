@@ -31,3 +31,14 @@ for PATTERN in "${CLIENT_ONLY[@]}"; do
 		rm -f "$JAR" && echo "==> Removed $(basename "$JAR")"
 	done <<<"$MATCHES"
 done
+
+# Zips each datapack source azalea just copied in into world/datapacks/. World
+# datapacks outrank mod datapacks, which is the only way to reliably win against
+# Still Life's overrides of minecraft:oak and minecraft:fancy_oak. Mod load order
+# is dependency-sorted, so a jar in mods/ is not a guarantee.
+# python3 does the zipping because tfserver has no zip or unzip installed.
+
+if [[ -d "$ROOT_DIR/datapacks" ]]; then
+	python3 "$ROOT_DIR/pack-datapacks.py" "$ROOT_DIR/datapacks" "$ROOT_DIR/world/datapacks" ||
+		echo "==> WARNING: datapack packing failed" >&2
+fi

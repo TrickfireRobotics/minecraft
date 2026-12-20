@@ -1,0 +1,23 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "trickfirecraft_oak_fix"
+version = "1.0.0"
+displayName = "TrickFireCraft Oak Fix"
+description = '''
+Restores the vanilla minecraft:oak and minecraft:fancy_oak tree features, which
+Still Life replaces with branching trunks and mangrove-style roots. Natural
+forests keep Still Life's shapes, since its biomes use its own still_life:
+features. Only player-grown saplings are affected.
+'''
+authors = "TrickFire Robotics"
+
+[[dependencies.trickfirecraft_oak_fix]]
+modId = "mr_still_life"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"

@@ -2,6 +2,12 @@
 
 ## [Current]
 
+- oak saplings grow vanilla-shaped again, so Create tree farms stop getting eaten
+- EMI now shows Create machine recipes (mixing, pressing, crushing, sequenced assembly, etc.)
+- removed waystones for @CPrutean 's request
+- added create propulsion
+- fixed ui mods
+
 ## [1.3.0] - 2026-12-18
 
 - updating the pack no longer wipes your settings

@@ -15,3 +15,6 @@ server-temp/
 
 ### generated ###
 public/README-modrinth.md
+
+__pycache__/
+*.pyc

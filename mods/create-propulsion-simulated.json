@@ -1,0 +1,19 @@
+{
+  "project_id": "ApkoHNO9",
+  "slug": "create-propulsion-simulated",
+  "version_id": "wejNGLcX",
+  "version_number": "2.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar",
+    "filename": "createpropulsion-2.1.jar",
+    "sha512": "a5f71c53f3e030084f9e6362ce325524bc5c78e7e8fe8a66783fb4ead9a641f7f14d5b9ef88b70e2ba12b4974e48e0f0cbcfa09df04b717d7162184531e4ed2c",
+    "sha1": "102e89bb34be37f7e856d8f27903bcb67d08dc8e",
+    "size": 2185379
+  },
+  "explicit": true,
+  "dependencies": [
+    "oWaK0Q19",
+    "T9PomCSv"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project_id": "hOky9GRj",
+  "slug": "curios-dark-mode",
+  "version_id": "rNm59gCg",
+  "version_number": "2.1",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/hOky9GRj/versions/rNm59gCg/Curios%20Dark%20Mode%202.1.zip",
+    "filename": "Curios Dark Mode 2.1.zip",
+    "sha512": "b5d54b0e902d2c353f418fc6ba24801709fe6a8bfdd2bce3a3d3b0696a5f5113cd39cb9948ab5c20d00b80a344b5a6fba67c668126a27ee41f064cd4dcf66604",
+    "sha1": "9285b93aae61b78d03ee8006e8d093bfee151a63",
+    "size": 16075
+  },
+  "explicit": true,
+  "dependencies": []
+}
