@@ -1,0 +1,27 @@
+[project]
+name = "dye"
+version = "0.1.0"
+description = "Turn Minecraft GUI textures into dark-theme ones, keeping shading and detail"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pillow>=10.0", "numpy>=1.24"]
+
+[project.scripts]
+dye = "dye.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dye*"]
+
+[tool.ruff]
+line-length = 100
+indent-width = 4
+target-version = "py311"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

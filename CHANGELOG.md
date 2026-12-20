@@ -2,6 +2,8 @@
 
 ## [Current]
 
+- our own dark UI pack, replacing the six separate dark packs we used to ship
+
 ## [1.4.0] - 2026-12-19
 
 - oak saplings grow vanilla-shaped again, so Create tree farms stop getting eaten

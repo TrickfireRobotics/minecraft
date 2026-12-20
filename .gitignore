@@ -9,6 +9,7 @@ Icon?
 
 ### export ###
 dist/
+build/
 
 ### testing ###
 server-temp/
@@ -18,3 +19,12 @@ public/README-modrinth.md
 
 __pycache__/
 *.pyc
+
+### uipack ###
+.uipack/
+uipack/sheets/
+tools/uipack/.venv/
+tools/dye/.venv/
+dye-out/
+dye-preview/
+*.egg-info/

@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:0.5070422535211268
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","continuity:default","continuity:glass_pane_culling_fix","file/Fast Better Grass.zip","file/NewGlowingOres-§6[Border]§r.zip","file/The Pond Panorama.zip","file/Fancy Crops v1.3.zip","file/VanillaTweaks_r472969_MC1.21.x.zip","file/Default-Dark-Mode-1.21.2-2026.12.0.zip","file/Default-Dark-Mode-Expansion-1.19.0+-2026.9.1.zip","file/Default Dark Create 1.20.2-1.21.x.zip","file/AE2-Darkened-1.21.1-V1.0.1.zip","file/emidarkmode.zip","file/Curios Dark Mode 2.1.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","continuity:default","continuity:glass_pane_culling_fix","file/Fast Better Grass.zip","file/NewGlowingOres-§6[Border]§r.zip","file/The Pond Panorama.zip","file/Fancy Crops v1.3.zip","file/VanillaTweaks_r472969_MC1.21.x.zip","file/trickfirecraft-ui-1.21.1.zip"]
 incompatibleResourcePacks:["file/The Pond Panorama.zip"]
 lastServer:
 lang:en_us

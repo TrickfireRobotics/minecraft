@@ -1,0 +1,27 @@
+[project]
+name = "uipack"
+version = "0.1.0"
+description = "Build a UI resourcepack by extracting GUI textures from mod jars"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pillow>=10.0"]
+
+[project.scripts]
+uipack = "uipack.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uipack*"]
+
+[tool.ruff]
+line-length = 100
+indent-width = 4
+target-version = "py311"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

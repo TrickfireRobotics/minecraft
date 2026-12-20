@@ -1,0 +1,4 @@
+# keep texture bytes identical to the jar, uipack hashes them to detect redraws
+dark-textures/** -text
+*.png binary
+*.mcmeta -text

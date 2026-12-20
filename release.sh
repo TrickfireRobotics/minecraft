@@ -79,4 +79,4 @@ git push origin HEAD
 git push origin "$TAG"
 
 echo ""
-echo "Pushed tag $TAG - release CI is now running."
+echo "pushed tag $TAG"

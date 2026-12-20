@@ -1,0 +1,40 @@
+[pack]
+name = "trickfirecraft-ui"
+description = "trickfirecraft UI"
+mc_version = "1.21.1"
+textures = "dark-textures"
+output = "build/resourcepacks"
+
+[sources]
+mod_dirs = ["mods"]
+jar_dirs = []
+cache = ".uipack/jars"
+vanilla = true
+
+[extract]
+include = [
+    "assets/*/textures/gui/**/*.png",
+    "assets/*/textures/guis/**/*.png",
+    "assets/*/textures/custom_gui/**/*.png",
+    "assets/*/textures/screen/**/*.png",
+    "assets/*/textures/screens/**/*.png",
+    "assets/*/textures/hud/**/*.png",
+    "assets/*/textures/container/**/*.png",
+    "assets/*/textures/overlay/**/*.png",
+    "assets/*/textures/widget/**/*.png",
+    "assets/*/textures/slot/**/*.png",
+    "assets/*/textures/slots/**/*.png",
+    "assets/*/textures/jei/**/*.png",
+    "assets/*/textures/wtlib/**/*.png",
+    "assets/*/textures/**/empty_*_slot*.png",
+    "assets/*/textures/**/empty_slot_*.png",
+    "assets/*/textures/**/*_slot_empty.png",
+]
+exclude = [
+    "assets/*/textures/gui/title/**",
+    "assets/*/textures/gui/presets/**",
+    "assets/*/textures/gui/advancements/backgrounds/**",
+    "assets/*/textures/gui/guide/**",
+    "assets/*/textures/gui/book/**",
+    "assets/*/textures/gui/wiki/**",
+]
