@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.4.0] - 2026-12-19
+
 - oak saplings grow vanilla-shaped again, so Create tree farms stop getting eaten
 - EMI now shows Create machine recipes (mixing, pressing, crushing, sequenced assembly, etc.)
 - removed waystones for @CPrutean 's request
