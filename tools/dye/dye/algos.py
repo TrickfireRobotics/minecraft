@@ -1,12 +1,4 @@
-"""The two recolouring algorithms.
-
-Both share one engine: a lightness curve in Oklab pinned so that a chosen
-anchor colour lands exactly on the target. They differ only in which pixels
-they are allowed to touch.
-
-  tint  every pixel, so the whole texture moves onto the target
-  swap  only pixels matching the vanilla palette, everything else untouched
-"""
+"""Resource pack tinter"""
 
 from __future__ import annotations
 
@@ -31,30 +23,21 @@ from .color import (
 @dataclass
 class Settings:
     target: str = "#222431"
-    anchor: str | None = None  # None means detect it from the texture
+    anchor: str | None = None  # none means detect it from the texture
     floor: float = 0.0
     gain: float = 1.0
     shadow: float = 0.7
-    # how much of a colour's own chroma survives; 0 makes everything monochrome
     chroma_keep: float = 0.85
-    # source chroma at which a colour counts as "coloured" rather than "grey"
     chroma_pivot: float = 0.035
-    # how fast chroma drops as a colour darkens; 0 keeps it all
     chroma_falloff: float = 1.0
-    # swap only: how far off a vanilla grey a pixel can be and still match
     tolerance: int = 0
+    # merge colours within this rgb distance before recolouring, to kill dither
+    smooth: float = 0.0
     keep_black: bool = True
     multiply: bool = False
 
 
 def dominant_colour(rgba: np.ndarray, min_share: float = 0.08) -> tuple[int, int, int] | None:
-    """The colour to treat as the background, so tint knows what becomes the target.
-
-    Not simply the most common colour: vanilla's slot grey often beats the panel
-    grey on pixel count, and anchoring on the slot leaves the panel lighter than
-    the target, which is backwards. Among the colours that cover a real share of
-    the texture, the lightest one is the background.
-    """
     opaque = rgba[rgba[..., 3] > 128]
     if opaque.size == 0:
         return None
@@ -66,22 +49,42 @@ def dominant_colour(rgba: np.ndarray, min_share: float = 0.08) -> tuple[int, int
     return max(frequent, key=lightness)
 
 
+def flatten(rgba: np.ndarray, radius: float) -> np.ndarray:
+    if radius <= 0:
+        return rgba
+    out = rgba.copy()
+    vis = rgba[..., 3] > 0
+    if not vis.any():
+        return out
+    rgb = rgba[..., :3][vis]
+    counts = Counter(map(tuple, rgb.tolist()))
+    ordered = [c for c, _ in counts.most_common()]
+    arr = np.array(ordered, dtype=np.float64)
+    root: dict[tuple, tuple] = {}
+    for i, col in enumerate(ordered):
+        if i == 0:
+            root[col] = col
+            continue
+        d = np.linalg.norm(arr[:i] - arr[i], axis=1)
+        j = int(d.argmin())
+        root[col] = root[ordered[j]] if d[j] <= radius else col
+    table = np.array([root[c] for c in ordered], dtype=np.uint8)
+    index = {c: i for i, c in enumerate(ordered)}
+    flat = np.array([index[tuple(p)] for p in rgb.tolist()])
+    out[..., :3][vis] = table[flat]
+    return out
+
+
 def _recolour(lab: np.ndarray, s: Settings, anchor_l: float) -> np.ndarray:
-    """Apply the lightness curve and pull hue toward the target."""
     target_rgb = np.array([parse_hex(s.target)], dtype=np.float64)
     t_lab = rgb_to_oklab(target_rgb)[0]
     t_l, t_a, t_b = float(t_lab[0]), float(t_lab[1]), float(t_lab[2])
 
     new_l = map_lightness(lab[..., 0], anchor_l, t_l, floor=s.floor, gain=s.gain, shadow=s.shadow)
 
-    # weight 0 for a neutral grey, 1 once the source is properly colourful.
-    # Interpolating in a/b rather than in hue angle sidesteps the 360 wrap.
     c = chroma(lab)
     w = np.clip(c / max(s.chroma_pivot, 1e-6), 0.0, 1.0)[..., None]
 
-    # A colour that loses most of its lightness has to lose chroma with it.
-    # Keeping it would turn a mid red into a glowing pure red against the dark
-    # panel, which reads as neon rather than as the same button, darkened.
     falloff = np.clip(new_l / np.maximum(lab[..., 0], 1e-6), 0.0, 1.0) ** s.chroma_falloff
     own = lab[..., 1:3] * s.chroma_keep * falloff[..., None]
 
@@ -93,13 +96,7 @@ def _recolour(lab: np.ndarray, s: Settings, anchor_l: float) -> np.ndarray:
 
 
 def tint(rgba: np.ndarray, s: Settings) -> np.ndarray:
-    """Move the whole texture onto the target, keeping its shading and detail.
-
-    The anchor (by default the texture's own most common colour) becomes the
-    target exactly. Everything lighter stays lighter, everything darker stays
-    darker, and coloured elements keep their hue, so a shaded yellow button
-    comes out a shaded dark yellow rather than a flat blob.
-    """
+    rgba = flatten(rgba, s.smooth)
     out = rgba.copy()
     visible = rgba[..., 3] > 0
     if not visible.any():
@@ -126,12 +123,6 @@ def tint(rgba: np.ndarray, s: Settings) -> np.ndarray:
 
 
 def swap_table(s: Settings) -> dict[tuple[int, int, int], tuple[int, int, int]]:
-    """What each vanilla grey becomes, derived from the target rather than listed.
-
-    The anchor maps onto the target by construction, and every other vanilla
-    grey gets the same curve, so the replacements shade consistently instead of
-    being seventeen separate guesses.
-    """
     anchor_l = lightness(parse_hex(s.anchor or vanilla.ANCHOR))
     names = vanilla.palette(keep_black=s.keep_black)
     if not names:
@@ -146,7 +137,7 @@ def swap_table(s: Settings) -> dict[tuple[int, int, int], tuple[int, int, int]]:
 
 
 def swap(rgba: np.ndarray, s: Settings) -> np.ndarray:
-    """Replace only the vanilla greys, leave every other colour exactly as it is."""
+    rgba = flatten(rgba, s.smooth)
     out = rgba.copy()
     table = swap_table(s)
     if not table:
@@ -178,7 +169,6 @@ ALGORITHMS = {"tint": tint, "swap": swap}
 
 
 def describe_swap(s: Settings) -> list[tuple[str, str, float, str]]:
-    """Rows of (from, to, share, role) for showing the user what swap will do."""
     rows = []
     for src, dst in swap_table(s).items():
         h = to_hex(src)

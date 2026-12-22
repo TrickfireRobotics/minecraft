@@ -61,6 +61,7 @@ def settings_from(args) -> Settings:
         chroma_pivot=args.pivot,
         chroma_falloff=args.falloff,
         tolerance=getattr(args, "tolerance", 0),
+        smooth=args.smooth,
         keep_black=not getattr(args, "recolor_black", False),
         multiply=getattr(args, "multiply", False),
     )
@@ -192,6 +193,12 @@ def _common(p, *, with_anchor=True):
             help="source colour that should land exactly on the target "
             "(tint defaults to the texture's own dominant colour, swap to #c6c6c6)",
         )
+    p.add_argument(
+        "--smooth",
+        type=float,
+        default=0.0,
+        help="merge colours within this rgb distance first, flattening vanilla's dither",
+    )
     p.add_argument("--floor", type=float, default=0.0, help="lightness black maps to")
     p.add_argument("--gain", type=float, default=1.0, help="how far highlights rise")
     p.add_argument(

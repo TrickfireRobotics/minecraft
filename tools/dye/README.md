@@ -91,8 +91,9 @@ itself. HSL would shift the hue and sRGB would muddy it.
 | `--chroma` | `0.85` | how much of a colour's own saturation survives |
 | `--falloff` | `1.0` | how fast colour fades as it darkens, 0 keeps it all |
 | `--pivot` | `0.035` | chroma above which a pixel counts as coloured, not grey |
+| `--smooth` | `0.0` | merge colours closer than this first, flattening vanilla's dither |
 
-Two of these matter more than the rest.
+Three of these matter more than the rest.
 
 **`--shadow`** exists because `#222431` is a dark target. There is not much room
 underneath it, so a straight line would squash `#373737`, `#2c2c2c` and
@@ -104,6 +105,14 @@ its lightness while keeping its saturation reads as a glowing red, not as the
 same button darkened. Results are also gamut-mapped by scaling chroma toward
 grey rather than clipping channels, which is what otherwise turns a dark red
 into pure `#370000`.
+
+**`--smooth`** flattens dithering. Vanilla paints its buttons with a cloud of
+shades a step or two apart, which you never see at full brightness. Darkening
+spreads those steps out until the button looks like sandpaper, and `swap` makes
+it worse by moving only the handful of shades that match the palette exactly and
+leaving their neighbours behind. Merging the cloud into one colour first gives a
+flat surface. Real shading steps sit far further apart and survive. `8` takes
+vanilla's `button.png` from 33 colours down to 4.
 
 ## Seeing what it will do
 
