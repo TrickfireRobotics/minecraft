@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"minVersion": "0.8.5",
+	"package": "com.trickfire.gravecurios.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["GraveStoneBlockMixin"],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}
