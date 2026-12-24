@@ -36,7 +36,10 @@ jobs:
       - name: Install Azalea
         uses: threeal/pipx-install-action@v1.0.0
         with:
-          packages: git+https://github.com/matejstastny/azalea.git
+          packages: git+https://github.com/matejstastny/azalea.git@b9020943cb468d03e210e45efee6843ffe710919
+
+      - name: Install UI pack builder
+        run: pipx install ./tools/uipack
 
       - name: Validate release versions
         id: validate
