@@ -88,6 +88,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [azimuth-api](https://modrinth.com/project/azimuth-api) | mod | both | 1.4.10 |
 | [badoptimizations](https://modrinth.com/project/badoptimizations) | mod | client | 3.0.1 |
 | [badpackets](https://modrinth.com/project/badpackets) | mod | both | neo-0.8.2 |
+| [baguettelib](https://modrinth.com/project/baguettelib) | mod | server | 2.0.9 |
 | [beautify](https://modrinth.com/project/beautify) | mod | both | 2.0.2 |
 | [better-advancements](https://modrinth.com/project/better-advancements) | mod | client | 0.4.3.21 |
 | [better-block-entities](https://modrinth.com/project/better-block-entities) | mod | client | 1.3.4+mc1.21.1 |
@@ -172,6 +173,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [freecam](https://modrinth.com/project/freecam) | mod | client | 1.3.0+mc1.21.1 |
 | [fzzy-config](https://modrinth.com/project/fzzy-config) | mod | both | 0.7.7+fix1+1.21+neoforge |
 | [gravestone-mod](https://modrinth.com/project/gravestone-mod) | mod | both | neoforge-1.21.1-1.0.40 |
+| [gravestone-x-curios-api-compat](https://modrinth.com/project/gravestone-x-curios-api-compat) | mod | server | 4.2.1 |
 | [guideme](https://modrinth.com/project/guideme) | mod | both | 21.1.22 |
 | [guys-armor-hud](https://modrinth.com/project/guys-armor-hud) | mod | client | 1.1.1+mc1.21.1-neoforge |
 | [handcrafted](https://modrinth.com/project/handcrafted) | mod | both | 4.0.3 |
@@ -213,6 +215,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [notenoughrecipebook](https://modrinth.com/project/notenoughrecipebook) | mod | both | 0.6.2.1+1.21.1 |
 | [obe](https://modrinth.com/project/obe) | mod | client | 1.2.16-patch.1 |
 | [ok-zoomer](https://modrinth.com/project/ok-zoomer) | mod | client | 10.0.0-beta.15 |
+| [packet-fixer](https://modrinth.com/project/packet-fixer) | mod | both | 3.3.1 |
 | [particle-core](https://modrinth.com/project/particle-core) | mod | client | 0.3.3+1.21+neoforge |
 | [polymorph](https://modrinth.com/project/polymorph) | mod | both | 1.2.0+1.21.1 |
 | [puzzles-lib](https://modrinth.com/project/puzzles-lib) | mod | both | 21.1.66 |

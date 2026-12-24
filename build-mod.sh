@@ -7,14 +7,13 @@ set -euo pipefail
 #
 # Each entry is <mod>:<overrides dir>, where <mod> is both the directory under
 # custom-mods/ and the jar name. Client-only mods go to client/mods; anything
-# with gameplay logic goes to shared/mods, which is the only mods directory
-# that reaches both the .mrpack and a server built by azalea.
+# the server needs too goes to shared/mods, the only mods directory that
+# reaches both the .mrpack and a server built by azalea.
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 MODS=(
 	"tfc-panorama:client/mods"
-	"tfc-gravecurios:shared/mods"
 )
 
 for ENTRY in "${MODS[@]}"; do

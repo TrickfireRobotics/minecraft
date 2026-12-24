@@ -1,0 +1,20 @@
+{
+  "project_id": "NaiL8bPN",
+  "slug": "gravestone-x-curios-api-compat",
+  "version_id": "Z1PzGMtX",
+  "version_number": "4.2.1",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/NaiL8bPN/versions/Z1PzGMtX/gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+    "filename": "gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+    "sha512": "f28aa5172be644f88c9a2c4ba741a533bced3ca88361c32fc512f4bfea1a545f587e32335f85148b0aa6f064aa830569e36c6cbaacc01a3368a94ba873677ecf",
+    "sha1": "51c52fa60bb9cdcd5af05a501d3edceec5168b0a",
+    "size": 18644
+  },
+  "explicit": true,
+  "dependencies": [
+    "RYtXKJPr",
+    "OfKzpbRU",
+    "vvuO3ImH"
+  ]
+}
