@@ -1,0 +1,16 @@
+{
+  "project_id": "dv7rPmU8",
+  "slug": "fastasyncbackups",
+  "version_id": "9MexhgnS",
+  "version_number": "1.0.0",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/dv7rPmU8/versions/9MexhgnS/worldbackup-3.0.0.jar",
+    "filename": "worldbackup-3.0.0.jar",
+    "sha512": "0caea6d5f0088c7c39121b3132f7cf7ba751ecd39975c56fca33d3096aebb9ee0cbca604f9c0978f204db43742d64f5f6b090750f7007acd551130e724447287",
+    "sha1": "ff9bf8219fb7a5160f2a01009f8c80a82047c844",
+    "size": 16235
+  },
+  "explicit": true,
+  "dependencies": []
+}

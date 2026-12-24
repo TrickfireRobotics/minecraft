@@ -90,6 +90,32 @@ if not loader:
     print("[ERROR] No loader set in azalea.json.")
     failed = True
 
+# -----------------------------
+# Compare the stamped pack version
+# -----------------------------
+
+# tfc-packcheck reads this at runtime to gate joins and to spot pack updates, and
+# release.sh writes it. A stale one locks the wrong people out, so it fails here.
+
+packcheck_path = Path("overrides/shared/config/packcheck.toml")
+
+if not packcheck_path.exists():
+    print(f"[ERROR] {packcheck_path} not found. Run ./release.sh to stamp it.")
+    failed = True
+else:
+    stamped = re.search(
+        r'^\s*version\s*=\s*"([^"]*)"', packcheck_path.read_text(), re.MULTILINE
+    )
+
+    if not stamped:
+        print(f"[ERROR] No version in {packcheck_path}.")
+        failed = True
+    elif stamped.group(1) != tag_version:
+        print("[ERROR] Stamped pack version mismatch!")
+        print(f"   Tag:       {tag_version}")
+        print(f"   packcheck: {stamped.group(1)}")
+        failed = True
+
 if failed:
     sys.exit(1)
 

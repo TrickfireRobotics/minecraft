@@ -44,6 +44,7 @@ azalea server --source TrickfireRobotics/minecraft
 | `./pipx-install-tools.sh` | Installs the tools in `tools/` onto PATH with pipx, editable               |
 | `./update-configs.sh`     | Pulls `options.txt` and `config/` back out of a Prism instance             |
 | `./release.sh`            | Bumps the version from the `[Current]` changelog section, tags, and pushes |
+| `./build-mod.sh`          | Builds the mods in `custom-mods/` and copies the jars into `overrides/`    |
 
 Mods are tracked as one `.json` per project under `mods/`, `resourcepacks/`, and `shaderpacks/`. Use `azalea add`, `azalea update`, and `azalea export` rather than editing those by hand.
 
@@ -64,6 +65,14 @@ Keybinds, video settings, HUD layouts, minimap and REI config are defaults. Crea
 To push a changed default to people who already have the file, drop an empty `CONFIG_MANAGER_UPDATE_FLAG` into `overrides/client/config/` for that release. Config Manager overwrites the files the pack ships, leaves everything else alone, and deletes the flag. Remember to remove it again afterwards.
 
 The catch is `options.txt`: it holds the enabled resource pack list alongside keybinds and video settings, so adding or removing a resource pack will not take effect for anyone who already has the file. Either say so in the changelog or ship the update flag for that release.
+
+### Version check
+
+[`custom-mods/tfc-packcheck`](custom-mods/tfc-packcheck) ships on both sides and keeps versions honest. On launch it checks the GitHub releases for a newer pack and says so over the title screen; on join the server turns away anyone whose pack version does not match its own, with a message in plain English rather than a list of mods.
+
+`X.Y` has to match, the patch is free, so `1.4.0` and `1.4.7` can play together but `1.4.0` and `1.5.0` cannot. Release anything that changes what the server expects of a client as a minor bump, and configs or mod version bumps as a patch.
+
+Both sides read the version out of `overrides/shared/config/packcheck.toml`, which `./release.sh` writes and the release workflow checks against the tag. Nothing to maintain by hand, but do not edit it by hand either.
 
 <!-- MODRINTH_REMOVE_END -->
 

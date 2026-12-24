@@ -1,0 +1,16 @@
+{
+  "project_id": "qQyHxfxd",
+  "slug": "no-chat-reports",
+  "version_id": "ZV8eL55E",
+  "version_number": "NeoForge-1.21.1-v2.9.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+    "filename": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+    "sha512": "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
+    "sha1": "9edfc7861277ff661141304dc8216f83eacdd9af",
+    "size": 306668
+  },
+  "explicit": true,
+  "dependencies": []
+}

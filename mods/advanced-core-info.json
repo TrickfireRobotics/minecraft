@@ -1,0 +1,16 @@
+{
+  "project_id": "BaR4ijFC",
+  "slug": "advanced-core-info",
+  "version_id": "E8YNrktj",
+  "version_number": "1.21.1-1.7.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/E8YNrktj/AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar",
+    "filename": "AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar",
+    "sha512": "4457933671c955c7b19b5cd4f79be740d148e3fd7f1d4496d14715ac82f41b1fed7c9c1950b8ec8a9995ebf65ddfc00360193f2be7f13ecf2431bea57463873d",
+    "sha1": "966367665fea65948bb933fcb44b7df852f52683",
+    "size": 281253
+  },
+  "explicit": false,
+  "dependencies": []
+}

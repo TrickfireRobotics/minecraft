@@ -1,0 +1,16 @@
+{
+  "project_id": "l6YH9Als",
+  "slug": "spark",
+  "version_id": "v5qtqRQi",
+  "version_number": "1.10.124-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+    "filename": "spark-1.10.124-neoforge.jar",
+    "sha512": "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4",
+    "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+    "size": 3642581
+  },
+  "explicit": true,
+  "dependencies": []
+}

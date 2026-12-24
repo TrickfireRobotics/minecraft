@@ -5,6 +5,7 @@
 - our own dark UI pack, replacing the six separate dark packs we used to ship
 - `/panorama` saves a title screen panorama resourcepack from where you stand, shaders and all
 - emptying a grave puts your curios back in their own slots instead of loose in your pack
+- the game now tells you on launch when a newer version of the pack is out, and the server turns you away with an actual explanation if you join on an old one
 
 ## [1.4.0] - 2026-12-19
 

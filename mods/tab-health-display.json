@@ -1,0 +1,16 @@
+{
+  "project_id": "aVRfvOLt",
+  "slug": "tab-health-display",
+  "version_id": "lakW0RhQ",
+  "version_number": "1.0.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/aVRfvOLt/versions/lakW0RhQ/tab_health_display-1.0.0-neoforge-1.21.1.jar",
+    "filename": "tab_health_display-1.0.0-neoforge-1.21.1.jar",
+    "sha512": "0d6cdb8fcc47e23e203010b3407efd1bb2079e6601aec29ba6e7340a99af6bbdaed9bc8c0f88eab595747d526e8e8b53a7a12ad981ea25a84ecd5ad7c014c9b4",
+    "sha1": "343b3d79180330cd5c1fd242f0ee488519084bd6",
+    "size": 10926
+  },
+  "explicit": true,
+  "dependencies": []
+}

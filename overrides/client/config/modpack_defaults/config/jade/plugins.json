@@ -53,12 +53,31 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "jadeaddons.create": {
+    "filter": true,
+    "backtank_capacity": true,
+    "goggles.requires_goggles": true,
+    "goggles": false,
+    "blaze_burner": true,
+    "exact_block": true,
+    "goggles.detailed": false,
+    "placard": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
     "block": true,
     "entity": true,
     "entity_variant": true
+  },
+  "jadeaddons.lootr": {
+    "info": true
+  },
+  "jadeaddons.computercraft": {
+    "computer_id": true
   },
   "supplementaries": {
     "hat_stand": true
@@ -74,11 +93,12 @@
     "block_properties": false,
     "mod_name": true
   },
-  "waystones": {
-    "waystone": true
-  },
   "gravestone": {
     "grave": true
+  },
+  "extendedae": {
+    "jade_chamber": true,
+    "jade_wireless": true
   },
   "balm": {
     "jade": true

@@ -1,0 +1,19 @@
+{
+  "project_id": "btq68HMO",
+  "slug": "create-central-kitchen",
+  "version_id": "qZxkZR8W",
+  "version_number": "2.6.2b",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar",
+    "filename": "create-central-kitchen-2.6.2b.jar",
+    "sha512": "d4d0a383b5288a7272392ae475d67bc947cd019bc627612bd01992f5ecd702bda078fe75302b83c9619eb26a754195e9ef5f2212cb200eef802bb7d49c255358",
+    "sha1": "796355e592455c84c4eee8b7cd998734a9500c0d",
+    "size": 511818
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc",
+    "dzb1a5WV"
+  ]
+}

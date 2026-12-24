@@ -1,0 +1,20 @@
+{
+  "project_id": "qDg9I0Yg",
+  "slug": "sablecat",
+  "version_id": "jiYgB18j",
+  "version_number": "1.0.4",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/qDg9I0Yg/versions/jiYgB18j/sablecat-1.0.4.jar",
+    "filename": "sablecat-1.0.4.jar",
+    "sha512": "b642700997d82fded7215cc494db32e7b5f5f37527fadd4fcbb24e64ddbf8b4043da5472954e8ac83ca5d3b07313198d628140b4ca80294aa14d01d5a7c8b8f9",
+    "sha1": "233084ed016042ce7d451c6b02ab4cd75e8055dd",
+    "size": 218238
+  },
+  "explicit": true,
+  "dependencies": [
+    "oWaK0Q19",
+    "LNytGWDc",
+    "T9PomCSv"
+  ]
+}

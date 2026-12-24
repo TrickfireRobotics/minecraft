@@ -1,0 +1,5 @@
+[remoteBattery]
+	#Fraction of a linked network's energy capacity that Remote Battery never drains (anti-blackout floor).
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	networkReserveRatio = 0.2

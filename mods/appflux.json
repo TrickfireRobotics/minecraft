@@ -1,0 +1,20 @@
+{
+  "project_id": "oMgZ004U",
+  "slug": "appflux",
+  "version_id": "4x40hq9D",
+  "version_number": "1.21-2.1.5-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/oMgZ004U/versions/4x40hq9D/AppliedFlux-1.21-2.1.5-neoforge.jar",
+    "filename": "AppliedFlux-1.21-2.1.5-neoforge.jar",
+    "sha512": "27bb367ad2f6695a485e11bf6e9567a86eb2d817194f5bdb381d1e493c345e0055eefb727308ca28fd27cf170d4303788c22681c349065515841cfe7a8c4b01b",
+    "sha1": "a98eeadf414e6b3f6878324a3fbdee3fa5fcdadf",
+    "size": 345117
+  },
+  "explicit": true,
+  "dependencies": [
+    "XxWD5pD3",
+    "UhW5uCKw",
+    "Ck4E7v7R"
+  ]
+}

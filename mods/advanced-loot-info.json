@@ -1,0 +1,18 @@
+{
+  "project_id": "PEPVViac",
+  "slug": "advanced-loot-info",
+  "version_id": "hb0eBM52",
+  "version_number": "1.21.1-3.0.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/PEPVViac/versions/hb0eBM52/AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar",
+    "filename": "AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar",
+    "sha512": "48355f5924987cd2054055995429048d3c3538d42709214a8ab8e8f5a7b79838cc2d824455c06dce0798e6960b967506e79e7134900c770dad2467f5eef574e7",
+    "sha1": "0c53a77863ca7ac0c4ed2e63ced6de0176380ee8",
+    "size": 863510
+  },
+  "explicit": true,
+  "dependencies": [
+    "BaR4ijFC"
+  ]
+}

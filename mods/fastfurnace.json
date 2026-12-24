@@ -1,0 +1,18 @@
+{
+  "project_id": "9X0318ev",
+  "slug": "fastfurnace",
+  "version_id": "pqj92Yco",
+  "version_number": "1.21.1-9.0.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/9X0318ev/versions/pqj92Yco/FastFurnace-1.21.1-9.0.1.jar",
+    "filename": "FastFurnace-1.21.1-9.0.1.jar",
+    "sha512": "f140b7c12528aed92ac1646737c745ffd5e89e91551b6e174d9e999f9f5e8f95225d993fdb862486e79d6577da8571dabffc58085fbfd86cb74c0fa30abd9f00",
+    "sha1": "cb77b3bc40bb598cfc50773d491c9e1af06d3833",
+    "size": 4622
+  },
+  "explicit": true,
+  "dependencies": [
+    "tCkE8p2N"
+  ]
+}

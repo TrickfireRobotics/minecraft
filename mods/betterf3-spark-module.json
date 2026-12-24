@@ -1,0 +1,20 @@
+{
+  "project_id": "iZX8RqTF",
+  "slug": "betterf3-spark-module",
+  "version_id": "u4bAbvRl",
+  "version_number": "5.0.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/iZX8RqTF/versions/u4bAbvRl/BetterF3-Spark-Module-NeoForge-5.0.0.jar",
+    "filename": "BetterF3-Spark-Module-NeoForge-5.0.0.jar",
+    "sha512": "d5078e2ab3dc67bfd2ce0f96403e4096644f02684194e8cb0bfbc5b899b2a098909fa2752b2a3d37ee583a4ef9bfda274ea66941d29423195938318ab48def2e",
+    "sha1": "19ce996db72eedb0737f892eb204157038ddb559",
+    "size": 130385
+  },
+  "explicit": true,
+  "dependencies": [
+    "8shC1gFX",
+    "9s6osm5g",
+    "l6YH9Als"
+  ]
+}

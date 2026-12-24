@@ -1,0 +1,18 @@
+{
+  "project_id": "jjuIRIVr",
+  "slug": "mega",
+  "version_id": "RPG4EriK",
+  "version_number": "4.11.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/jjuIRIVr/versions/RPG4EriK/megacells-4.11.0.jar",
+    "filename": "megacells-4.11.0.jar",
+    "sha512": "a4d35f68a5103443930b132684bb30e715d7c92c8cb3b7c6b4151e728ae05b1d5d8d39ea33df0826f6cb5ca94dca5948a0b220119d76f5597d1e3cb881bfeca0",
+    "sha1": "ba6fe208a9172df1c68815fac7b0145f8052853b",
+    "size": 1137276
+  },
+  "explicit": true,
+  "dependencies": [
+    "XxWD5pD3"
+  ]
+}
