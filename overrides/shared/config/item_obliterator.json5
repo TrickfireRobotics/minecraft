@@ -1,0 +1,76 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator by ElocinDev
+  // -----------------------------------------------------------
+  //
+  // How to add items?
+  //   - They are json strings, so you need to separate each
+  //     entry with a comma, except the last
+  //   - If you start an entry with !, it will be treated as a regular expression
+  //     Example: "!minecraft:.*_sword" to disable all swords
+  //
+  // -----------------------------------------------------------
+  // Do not touch this
+  "configVersion": 2,
+  // -----------------------------------------------------------
+  // Items here will be unusable completely
+  //    Example: minecraft:diamond
+  //
+  // keep these as exact ids: use_hashmap_optimizations below turns every
+  // lookup into a set lookup, so a ! regex entry is read and then never matched
+  //
+  // AE2's plain tools, which duplicate the vanilla ones. The fluix tools go
+  // with them because they are smithing upgrades of the quartz tools, and the
+  // Fluix Upgrade template exists only to make them. Everything functional
+  // stays: wrenches, cutting knives, charged staff, entropy manipulator,
+  // matter cannon, colour applicator, network tool, memory card
+  "blacklisted_items": [
+    "ae2:certus_quartz_axe",
+    "ae2:certus_quartz_hoe",
+    "ae2:certus_quartz_pickaxe",
+    "ae2:certus_quartz_shovel",
+    "ae2:certus_quartz_sword",
+    "ae2:nether_quartz_axe",
+    "ae2:nether_quartz_hoe",
+    "ae2:nether_quartz_pickaxe",
+    "ae2:nether_quartz_shovel",
+    "ae2:nether_quartz_sword",
+    "ae2:fluix_axe",
+    "ae2:fluix_hoe",
+    "ae2:fluix_pickaxe",
+    "ae2:fluix_shovel",
+    "ae2:fluix_sword",
+    "ae2:fluix_upgrade_smithing_template"
+  ],
+  // -----------------------------------------------------------
+  // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
+  // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
+  //
+  //   Example to disable a regeneration potion: Potion:"minecraft:regeneration"
+  //
+  //   You can also use regular expressions by starting the value with !
+  "blacklisted_nbt": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be right-clicked (Interact)
+  //    Example: minecraft:apple
+  "only_disable_interactions": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be used to attack
+  //    Example: minecraft:diamond_sword
+  "only_disable_attacks": [],
+  // -----------------------------------------------------------
+  // Items here will get their recipes disabled
+  // Keep in mind this already is applied to blacklisted items
+  "only_disable_recipes": [],
+  // -----------------------------------------------------------
+  // If true, the mod will use a hashset to handle the blacklisted items
+  // This is a more optimized approach only if you have a lot of items blacklisted (20 or more is recommended)
+  // If you just have a small amount of items blacklisted, keep this false
+  //
+  // [!] Enabling this will disable all regular expressions
+  // [!] Does not apply to NBT, only item blacklist / interaction / attack
+  //
+  // on, because every entry above is an exact id and this check runs per item
+  // entity joining the level. turn it off if you ever add a ! regex entry
+  "use_hashmap_optimizations": true
+}

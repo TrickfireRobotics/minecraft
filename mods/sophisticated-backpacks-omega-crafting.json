@@ -1,0 +1,18 @@
+{
+  "project_id": "4nCG0xnI",
+  "slug": "sophisticated-backpacks-omega-crafting",
+  "version_id": "bLpAzCT9",
+  "version_number": "1.0.0",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/4nCG0xnI/versions/bLpAzCT9/sophisticatedbackpacksomegacrafting-1.21.1-1.0.0.jar",
+    "filename": "sophisticatedbackpacksomegacrafting-1.21.1-1.0.0.jar",
+    "sha512": "21b6dbe9ffb961664d857e6d466f1428b6425501c5c17cb2364b59a9345983f896212360948d6353f3ce469d3187b14c2af682f094bf2c0c79f24977fb47bb87",
+    "sha1": "0d42a4d54df028e239a92e8c278a9d4b18a75cf9",
+    "size": 56206
+  },
+  "explicit": true,
+  "dependencies": [
+    "TyCTlI4b"
+  ]
+}
