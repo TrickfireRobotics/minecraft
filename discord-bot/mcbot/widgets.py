@@ -42,13 +42,13 @@ def playtime(ledger: Ledger, top: int) -> discord.Embed:
 
     names = [p.name[:NAME_CAP] for p in rows]
     times = [duration(p.active_seconds) for p in rows]
-    rank_width = len(str(len(rows)))
     name_width = max(len(n) for n in names)
     time_width = max(len(t) for t in times)
 
+    # no rank column: discord numbers code block lines itself, and the rows are
+    # already in rank order, so writing one out just prints every place twice
     lines = [
-        f"{str(i + 1).rjust(rank_width)}  {names[i].ljust(name_width)}  {times[i].rjust(time_width)}"
-        for i in range(len(rows))
+        f"{names[i].ljust(name_width)}  {times[i].rjust(time_width)}" for i in range(len(rows))
     ]
 
     return discord.Embed(
