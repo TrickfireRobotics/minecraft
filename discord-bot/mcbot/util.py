@@ -39,5 +39,5 @@ def duration(seconds: int) -> str:
     minutes = rest // 60
 
     if hours:
-        return f"{hours}h {minutes}m"
+        return f"{hours}h {minutes:02d}m"
     return f"{minutes}m"
