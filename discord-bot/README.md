@@ -95,6 +95,9 @@ It is safe to re-run. Pointed at an existing install it offers to keep the
 config and only update the channel and world path, so it doubles as the way to
 move the widgets to another channel.
 
+Once it is up, `services` on the server lists it next to the Minecraft
+server and the runners.
+
 ```
 ./setup-bot.sh --no-service          # config only, run mcbot yourself
 ./setup-bot.sh --config-dir DIR      # default /etc/trickfire-mcbot
@@ -108,15 +111,26 @@ user cannot reach. It calls sudo itself for the few steps that need it.
 
 ### Updating it later
 
-The bot is not part of the modpack release, so `azalea server update` does not
-touch it. To pick up a new version:
+Pushing to `main` deploys it. The `Deploy bot` workflow picks up any change
+under `discord-bot/`, installs the exact commit that was pushed on the server's
+own Actions runner, restarts the service, and fails the run if the bot does not
+come back. There is nothing to do by hand.
+
+It installs the pushed commit rather than `main` on purpose: two pushes in quick
+succession would otherwise race, and the second runner to start could install
+the first one's code.
+
+The modpack release is a separate thing, so `azalea server update` never touches
+the bot and a bot deploy never touches the modpack.
+
+To force it, re-run the workflow from the Actions tab, or on the box:
 
 ```sh
-pipx reinstall mcbot
+pipx install --force "git+https://github.com/TrickfireRobotics/minecraft.git#subdirectory=discord-bot"
 sudo systemctl restart trickfire-mcbot
 ```
 
-Or just run `setup-bot.sh` again and keep the existing config.
+`setup-bot.sh` again works too, and keeps the existing config.
 
 ### Doing it by hand instead
 

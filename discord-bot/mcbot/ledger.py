@@ -58,7 +58,9 @@ def read(path: Path) -> Ledger:
 
     version = raw.get("version")
     if version != SUPPORTED_VERSION:
-        raise LedgerError(f"{path} is format version {version}, this bot speaks {SUPPORTED_VERSION}")
+        raise LedgerError(
+            f"{path} is format version {version}, this bot speaks {SUPPORTED_VERSION}"
+        )
 
     players = [
         Player(

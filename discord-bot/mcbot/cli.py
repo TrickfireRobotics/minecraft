@@ -91,9 +91,7 @@ def main() -> None:
 
     sub = parser.add_subparsers(dest="command", required=True)
 
-    init = sub.add_parser(
-        "init", parents=[common], help=f"write a starter {config.CONFIG_NAME}"
-    )
+    init = sub.add_parser("init", parents=[common], help=f"write a starter {config.CONFIG_NAME}")
     init.add_argument("--force", action="store_true", help="overwrite an existing config")
     init.add_argument(
         "--ledger",

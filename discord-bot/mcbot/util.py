@@ -34,13 +34,10 @@ def die(text: str) -> None:
 
 
 def duration(seconds: int) -> str:
-    """Playtime as people say it: 3d 4h, 12h 30m, 45m."""
-    days, rest = divmod(max(seconds, 0), 86400)
-    hours, rest = divmod(rest, 3600)
+    """Playtime in hours, never rolled up into days: 71h 18m, 47m."""
+    hours, rest = divmod(max(seconds, 0), 3600)
     minutes = rest // 60
 
-    if days:
-        return f"{days}d {hours}h"
     if hours:
         return f"{hours}h {minutes}m"
     return f"{minutes}m"

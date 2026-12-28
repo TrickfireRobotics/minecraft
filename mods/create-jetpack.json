@@ -1,0 +1,19 @@
+{
+  "project_id": "UbFnAd4l",
+  "slug": "create-jetpack",
+  "version_id": "sCwiqLqq",
+  "version_number": "5.2.1",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/UbFnAd4l/versions/sCwiqLqq/create_jetpack-forge-5.2.1.jar",
+    "filename": "create_jetpack-forge-5.2.1.jar",
+    "sha512": "dd9856cf9f84d58174bcdb097f405a107d86d0947ab3d67f090994ed3a4939cc9d52bab0f56f988cd290b1e8f68d534c3e9155e33a1d67983d80923f3b67f4f3",
+    "sha1": "cbd949c62723d805c2ab019def6e6718c50037b8",
+    "size": 495109
+  },
+  "explicit": true,
+  "dependencies": [
+    "ordsPcFz",
+    "LNytGWDc"
+  ]
+}

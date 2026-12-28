@@ -1,0 +1,35 @@
+name: Deploy bot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - discord-bot/**
+      - .github/workflows/deploy-bot.yml
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-bot
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: [self-hosted, tfserver]
+
+    steps:
+      # pinned to the pushed commit, not main, so two quick pushes cannot
+      # install each other's code
+      - name: Install the pushed commit
+        run: |
+          pipx install --force \
+            "git+https://github.com/${{ github.repository }}.git@${{ github.sha }}#subdirectory=discord-bot"
+
+      - name: Restart the service
+        run: sudo systemctl restart trickfire-mcbot
+
+      - name: Check it came back
+        run: |
+          sleep 5
+          systemctl is-active trickfire-mcbot
+          "$HOME/.local/bin/mcbot" check --config /etc/trickfire-mcbot/mcbot.toml

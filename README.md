@@ -78,6 +78,8 @@ It writes `world/data/tfc_playtime.json` with everyone's totals plus who is onli
 
 The bot is not part of the server build, so there is nothing to copy onto the server and `azalea server update` never touches it. `./setup-bot.sh` installs it from GitHub when run somewhere without a checkout, which is the normal case on the server itself. See [`discord-bot/README.md`](discord-bot/README.md) for the whole flow.
 
+After the first install it keeps itself current: a push to `main` that touches `discord-bot/` runs the `Deploy bot` workflow on the server's own Actions runner, which installs that commit and restarts the service.
+
 ### Version check
 
 [`custom-mods/tfc-packcheck`](custom-mods/tfc-packcheck) ships on both sides and keeps versions honest. On launch it checks the GitHub releases for a newer pack and says so over the title screen; on join the server turns away anyone whose pack version does not match its own, with a message in plain English rather than a list of mods.

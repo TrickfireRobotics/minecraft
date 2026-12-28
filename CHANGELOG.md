@@ -2,6 +2,8 @@
 
 ## [Current]
 
+- the Discord playtime board counts in hours instead of days, and both widgets line up in proper columns
+
 ## [1.6.0] - 2026-12-28
 
 - brought back Create Power Grid and added Create Electro Energetics

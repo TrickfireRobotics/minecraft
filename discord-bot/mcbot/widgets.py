@@ -1,8 +1,9 @@
 """The two embeds.
 
-Everything goes in the description rather than in fields: Discord rejects a
-field with an empty name, and the stamp wants to be the last line of whatever
-the widget ended up saying.
+Both tables are ANSI code blocks. Discord renders embed text in a proportional
+font, so a code block is the only way to get columns that line up, and the
+`ansi` variant keeps colour on top of that. The dots read the same way the
+`services` command on the server does, on purpose.
 """
 
 from __future__ import annotations
@@ -12,11 +13,23 @@ import discord
 from .ledger import Ledger, Player
 from .util import duration
 
-PLAYTIME_COLOUR = discord.Colour(0xE8A33D)
-ONLINE_COLOUR = discord.Colour(0x19A24A)
-OFFLINE_COLOUR = discord.Colour(0x5B5B5B)
+PLAYTIME_COLOUR = discord.Colour(0xFAB387)
+ONLINE_COLOUR = discord.Colour(0xA6E3A1)
+OFFLINE_COLOUR = discord.Colour(0x585B70)
 
-RANKS = ["🥇", "🥈", "🥉"]
+RESET = "\u001b[0m"
+BOLD = "\u001b[1m"
+GREY = "\u001b[0;30m"
+GREEN = "\u001b[0;32m"
+GOLD = "\u001b[0;33m"
+
+# minecraft caps names at 16, but a renamed account can still surprise us
+NAME_CAP = 16
+HIGHLIGHT = 3
+
+
+def _block(lines: list[str]) -> str:
+    return "```ansi\n" + "\n".join(lines) + "\n```"
 
 
 def _stamp(ledger: Ledger) -> str:
@@ -28,27 +41,42 @@ def playtime(ledger: Ledger, top: int) -> discord.Embed:
     rows = ledger.top(top)
     minutes = ledger.afk_threshold_seconds // 60
 
-    body = (
-        "Nobody has any playtime on record yet."
-        if not rows
-        else "\n".join(_playtime_row(i, p) for i, p in enumerate(rows))
-    )
+    if not rows:
+        body = "Nobody has any playtime on record yet."
+    else:
+        names = [p.name[:NAME_CAP] for p in rows]
+        times = [duration(p.active_seconds) for p in rows]
+        rank_width = len(str(len(rows)))
+        name_width = max(len(n) for n in names)
+        time_width = max(len(t) for t in times)
+        body = _block(
+            [
+                _playtime_row(i, names[i], times[i], rank_width, name_width, time_width)
+                for i in range(len(rows))
+            ]
+        )
 
     embed = discord.Embed(
         title="Playtime",
         colour=PLAYTIME_COLOUR,
-        description=f"{body}\n\n{_stamp(ledger)}",
+        description=f"{body}\n{_stamp(ledger)}",
     )
-    embed.set_footer(
-        text=f"Time spent playing, not time connected. AFK after {minutes} minutes idle."
-    )
+    embed.set_footer(text=f"Active time only. {minutes} minutes idle stops the clock.")
     return embed
 
 
-def _playtime_row(index: int, player: Player) -> str:
-    rank = RANKS[index] if index < len(RANKS) else f"`{index + 1:>2}.`"
-    name = f"**{player.name}**" if index < len(RANKS) else player.name
-    return f"{rank} {name} — {duration(player.active_seconds)}"
+def _playtime_row(
+    index: int,
+    name: str,
+    time: str,
+    rank_width: int,
+    name_width: int,
+    time_width: int,
+) -> str:
+    rank = str(index + 1).rjust(rank_width)
+    pad = " " * (name_width - len(name))
+    shown = f"{BOLD}{name}{RESET}" if index < HIGHLIGHT else name
+    return f"  {GREY}{rank}{RESET}  {shown}{pad}  {GOLD}{time.rjust(time_width)}{RESET}"
 
 
 def online(ledger: Ledger) -> discord.Embed:
@@ -61,30 +89,34 @@ def online(ledger: Ledger) -> discord.Embed:
         return discord.Embed(
             title="Online",
             colour=OFFLINE_COLOUR,
-            description=f"Nobody is online right now.\n\n{_stamp(ledger)}",
+            description=f"Nobody is online right now.\n{_stamp(ledger)}",
         )
 
-    title = f"Online — {len(here)} playing"
+    summary = f"**{len(here)}** playing"
     if away:
-        title += f", {len(away)} AFK"
+        summary += f"  ·  **{len(away)}** away"
 
-    lines = [f"🟢 **{p.name}**" for p in here]
-    if away:
-        if lines:
-            lines.append("")
-        lines.extend(_afk_row(p) for p in away)
+    name_width = max(len(p.name[:NAME_CAP]) for p in players)
+    lines = [_online_row(p, name_width, ledger.updated_at) for p in here + away]
 
     return discord.Embed(
-        title=title,
-        colour=ONLINE_COLOUR,
-        description="\n".join(lines) + f"\n\n{_stamp(ledger)}",
+        title="Online",
+        colour=ONLINE_COLOUR if here else OFFLINE_COLOUR,
+        description=f"{summary}\n{_block(lines)}\n{_stamp(ledger)}",
     )
 
 
-def _afk_row(player: Player) -> str:
+def _online_row(player: Player, name_width: int, now: int) -> str:
+    name = player.name[:NAME_CAP]
+
+    if not player.afk:
+        return f"  {GREEN}●{RESET}  {name}"
+
+    row = f"  {GREY}●  {name}"
     if player.afk_since:
-        return f"💤 {player.name} — away since <t:{player.afk_since}:R>"
-    return f"💤 {player.name}"
+        row += " " * (name_width - len(name))
+        row += f"  away {duration(max(now - player.afk_since, 0))}"
+    return row + RESET
 
 
 def unavailable(reason: str) -> discord.Embed:
