@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.6.1] - 2026-12-28
+
 - the Discord playtime board counts in hours instead of days, and both widgets line up in proper columns
 - AE2's plain quartz and fluix tools no longer exist, so its tool line stops duplicating the vanilla one. The Fluix Upgrade template goes with them, since it only ever made those. Wrenches, cutting knives, the charged staff, entropy manipulator, matter cannon, colour applicator and network tool are all untouched
 
