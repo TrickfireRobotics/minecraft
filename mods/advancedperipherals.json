@@ -1,15 +1,15 @@
 {
   "project_id": "SOw6jD6x",
   "slug": "advancedperipherals",
-  "version_id": "fxjzpAbL",
-  "version_number": "1.21.1-0.8.2a",
+  "version_id": "u93lRsR3",
+  "version_number": "1.21.1-0.8.3a",
   "side": "both",
   "file": {
-    "url": "https://cdn.modrinth.com/data/SOw6jD6x/versions/fxjzpAbL/AdvancedPeripherals-1.21.1-0.8.2a.jar",
-    "filename": "AdvancedPeripherals-1.21.1-0.8.2a.jar",
-    "sha512": "c25a6ca7ad7f09c3f6bb91cf319e0a2a6701b1b1e9fd2c61e4b9f770d6cc64907f6b7919540432dbdebb6599b8d745e709fb4d9200cf28b02f246c879bce5e8e",
-    "sha1": "94bf731db54b6ca717b1269d2e6a3ff9c17713df",
-    "size": 1681255
+    "url": "https://cdn.modrinth.com/data/SOw6jD6x/versions/u93lRsR3/AdvancedPeripherals-1.21.1-0.8.3a.jar",
+    "filename": "AdvancedPeripherals-1.21.1-0.8.3a.jar",
+    "sha512": "e43492a797006a4a56af2d4b769e655c5653519144ca0d2b35b6c1dd1eb4a6f59c5ecf925eb6a88ce7180ce31f30490703bb85237064c98126fe9fa27a1a36fb",
+    "sha1": "79949ab6207abce0d60dfd8c5974b371e2b37876",
+    "size": 1696704
   },
   "explicit": true,
   "dependencies": [

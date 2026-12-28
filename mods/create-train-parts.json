@@ -1,15 +1,15 @@
 {
   "project_id": "h0bu4oDk",
   "slug": "create-train-parts",
-  "version_id": "KSmAPzBl",
-  "version_number": "0.7.0",
+  "version_id": "NAN106Pt",
+  "version_number": "0.7.1",
   "side": "both",
   "file": {
-    "url": "https://cdn.modrinth.com/data/h0bu4oDk/versions/KSmAPzBl/create_train_parts-0.7.0-1.21.1-6.0.10-281.jar",
-    "filename": "create_train_parts-0.7.0-1.21.1-6.0.10-281.jar",
-    "sha512": "9284b4fbd94af348e390a20cc1723b218535961980440889be91c25986048761a425038e5d6979921152c655e585f77044c9a5d58c32847c0bb2d140420e146d",
-    "sha1": "369292fd77f4078ebc15c0a8f1d2e4a5eac9326b",
-    "size": 1630977
+    "url": "https://cdn.modrinth.com/data/h0bu4oDk/versions/NAN106Pt/create_train_parts-0.7.1-1.21.1-6.0.10-281.jar",
+    "filename": "create_train_parts-0.7.1-1.21.1-6.0.10-281.jar",
+    "sha512": "86b4d33f76aab9007b3aab6ba2a9825ac3e919d4a777bca1bb454c0be0380b73d9c45ffa2a52c12a7cc7aacc4785c202115743da2bd1eee9c0a3c81051d01d50",
+    "sha1": "922525d24dbf5c8ba8010f5e6da1b49573eb5b15",
+    "size": 1737317
   },
   "explicit": true,
   "dependencies": [

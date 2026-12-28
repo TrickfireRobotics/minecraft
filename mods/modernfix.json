@@ -1,15 +1,15 @@
 {
   "project_id": "nmDcB62a",
   "slug": "modernfix",
-  "version_id": "bxqTIGhS",
-  "version_number": "5.28.0+mc1.21.1",
+  "version_id": "sKWZJdbL",
+  "version_number": "5.29.2+mc1.21.1",
   "side": "both",
   "file": {
-    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
-    "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
-    "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
-    "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
-    "size": 643128
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar",
+    "filename": "modernfix-neoforge-5.29.2+mc1.21.1.jar",
+    "sha512": "5772379ce63ce857cde1ae6d3d37cb4630604193a660d7f49e2e1bb9e01d4fe70e3233bf9c091a7aa65a747c55cc58b479748fd068723cfe6336e5ad12bd86f1",
+    "sha1": "c67a981224ddb21df19b08a62e7c30352f1a87da",
+    "size": 633044
   },
   "explicit": true,
   "dependencies": []
