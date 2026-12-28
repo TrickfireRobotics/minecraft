@@ -77,22 +77,22 @@ upgradeSlotCount = 8
 #Number of inventory slots in the backpack
 # Default: 108
 # Range: 1 ~ 144
-inventorySlotCount = 126
+inventorySlotCount = 120
 #Number of upgrade slots in the backpack
 # Default: 5
 # Range: 0 ~ 10
-upgradeSlotCount = 16
+upgradeSlotCount = 9
 
 #Netherite Backpack Settings
 [server.netheriteBackpack]
 #Number of inventory slots in the backpack
 # Default: 120
 # Range: 1 ~ 144
-inventorySlotCount = 174
+inventorySlotCount = 144
 #Number of upgrade slots in the backpack
 # Default: 7
 # Range: 0 ~ 10
-upgradeSlotCount = 32
+upgradeSlotCount = 10
 
 #Compacting Upgrade Settings
 [server.compactingUpgrade]

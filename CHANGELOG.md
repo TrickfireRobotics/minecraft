@@ -2,6 +2,8 @@
 
 ## [Current]
 
+- backpacks hold more the further up the tiers you go, and every tier now fills whole rows instead of ending on a half-empty one. Diamond holds 120 in 10 rows of 12, netherite 144 in 12 rows of 12, and upgrade slots run 1, 2, 4, 8, 9, 10
+
 ## [1.6.3] - 2026-12-28
 
 - the Omega Crafting upgrade loads again on the latest Sophisticated Backpacks and Core, instead of refusing to start because its version check still names the old 3.25 and 1.4 releases
