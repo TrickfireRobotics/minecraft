@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.6.3] - 2026-12-28
+
 - the Omega Crafting upgrade loads again on the latest Sophisticated Backpacks and Core, instead of refusing to start because its version check still names the old 3.25 and 1.4 releases
 
 ## [1.6.2] - 2026-12-28
