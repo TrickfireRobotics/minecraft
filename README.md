@@ -129,6 +129,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [bettertabinfo](https://modrinth.com/project/bettertabinfo)                                                       | mod          | client | 2.3.0+1.21.1-neoforge          |
 | [bookshelf-lib](https://modrinth.com/project/bookshelf-lib)                                                       | mod          | both   | 21.1.81                        |
 | [c2me-neoforge](https://modrinth.com/project/c2me-neoforge)                                                       | mod          | both   | 0.4.0-alpha.0.124+1.21.1       |
+| [caelus](https://modrinth.com/project/caelus)                                                                     | mod          | both   | 7.0.1+1.21.1                   |
 | [cc-tweaked](https://modrinth.com/project/cc-tweaked)                                                             | mod          | both   | 1.123.0                        |
 | [cccbridge](https://modrinth.com/project/cccbridge)                                                               | mod          | both   | 1.7.3                          |
 | [cerulean-advancements](https://modrinth.com/project/cerulean-advancements)                                       | mod          | server | 2.0.0+1.21.1-neoforge          |
@@ -199,6 +200,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [distraction-free-recipes](https://modrinth.com/project/distraction-free-recipes)                                 | mod          | client | 2.0.0+1.21.1-neoforge          |
 | [dragonlib](https://modrinth.com/project/dragonlib)                                                               | mod          | both   | 3.1.2+1.21.1-neoforge          |
 | [dynamic-fps](https://modrinth.com/project/dynamic-fps)                                                           | mod          | client | 3.11.4                         |
+| [elytra-slot](https://modrinth.com/project/elytra-slot)                                                           | mod          | both   | 9.0.2+1.21.1                   |
 | [emi-create-schematics](https://modrinth.com/project/emi-create-schematics)                                       | mod          | client | 1.1.1                          |
 | [emi-enchanting](https://modrinth.com/project/emi-enchanting)                                                     | mod          | client | 0.1.2+1.21+neoforge            |
 | [emi-loot](https://modrinth.com/project/emi-loot)                                                                 | mod          | both   | 0.7.10+1.21+neoforge           |
@@ -235,6 +237,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [interiors](https://modrinth.com/project/interiors)                                                               | mod          | both   | 0.6.1                          |
 | [inventory-profiles-next](https://modrinth.com/project/inventory-profiles-next)                                   | mod          | client | neoforge-1.21.1-2.2.5          |
 | [iris](https://modrinth.com/project/iris)                                                                         | mod          | client | 1.8.14-beta.1+1.21.1-neoforge  |
+| [item-obliterator](https://modrinth.com/project/item-obliterator)                                                 | mod          | both   | 2.3.0                          |
 | [ixeris](https://modrinth.com/project/ixeris)                                                                     | mod          | client | 4.7.1+1.21.1-neoforge          |
 | [jade-addons-forge](https://modrinth.com/project/jade-addons-forge)                                               | mod          | both   | 6.1.2+neoforge                 |
 | [jade](https://modrinth.com/project/jade)                                                                         | mod          | both   | 15.11.0+neoforge               |
@@ -262,6 +265,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [modernfix](https://modrinth.com/project/modernfix)                                                               | mod          | both   | 5.29.2+mc1.21.1                |
 | [moonlight](https://modrinth.com/project/moonlight)                                                               | mod          | both   | 1.21.1-3.9.12                  |
 | [natures-compass](https://modrinth.com/project/natures-compass)                                                   | mod          | both   | 1.21.1-3.4.0-neoforge          |
+| [necronomicon](https://modrinth.com/project/necronomicon)                                                         | mod          | both   | 1.6.0+1.21                     |
 | [netherportalfix](https://modrinth.com/project/netherportalfix)                                                   | mod          | server | 21.1.1+neoforge-1.21.1         |
 | [new-glowing-ores](https://modrinth.com/project/new-glowing-ores)                                                 | resourcepack | client | 2.0-1.21-border                |
 | [no-chat-reports](https://modrinth.com/project/no-chat-reports)                                                   | mod          | both   | NeoForge-1.21.1-v2.9.1         |
@@ -291,10 +295,11 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [shatterbyte-lib](https://modrinth.com/project/shatterbyte-lib)                                                   | mod          | both   | 0.6.3.3+1.21                   |
 | [showyouridentity](https://modrinth.com/project/showyouridentity)                                                 | mod          | both   | 1.21.1-1.1.0-neoforge          |
 | [shulkerboxtooltip](https://modrinth.com/project/shulkerboxtooltip)                                               | mod          | both   | 5.1.9+1.21.1-neoforge          |
+| [simplest-paxels](https://modrinth.com/project/simplest-paxels)                                                   | mod          | both   | 1.0.6                          |
 | [slice-and-dice](https://modrinth.com/project/slice-and-dice)                                                     | mod          | both   | 4.3.4                          |
 | [sodium-extra](https://modrinth.com/project/sodium-extra)                                                         | mod          | client | mc1.21.1-0.9.7+neoforge        |
 | [sodium](https://modrinth.com/project/sodium)                                                                     | mod          | client | mc1.21.1-0.8.15-neoforge       |
-| [sophisticated-backpacks-digital-storage](https://modrinth.com/project/sophisticated-backpacks-digital-storage)   | mod          | both   | 0.10.0+1.21.1                  |
+| [sophisticated-backpacks-omega-crafting](https://modrinth.com/project/sophisticated-backpacks-omega-crafting)     | mod          | both   | 1.0.0                          |
 | [sophisticated-backpacks](https://modrinth.com/project/sophisticated-backpacks)                                   | mod          | both   | 1.21.1-3.26.28.2310            |
 | [sophisticated-core](https://modrinth.com/project/sophisticated-core)                                             | mod          | both   | 1.21.1-1.5.55.2561             |
 | [spark](https://modrinth.com/project/spark)                                                                       | mod          | both   | 1.10.124-neoforge              |
