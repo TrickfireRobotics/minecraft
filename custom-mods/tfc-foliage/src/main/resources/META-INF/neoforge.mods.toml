@@ -1,0 +1,39 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "tfc_foliage"
+version = "${file.jarVersion}"
+displayName = "Foliage"
+authors = "TrickFire Robotics"
+description = '''Adds /foliage, which plants a worldgen mod's own trees and ground cover across a WorldEdit selection, following the surface of hand-built terrain. Presets are generated from Still Life's biome definitions so the species mix and spacing match what the mod generates naturally.'''
+
+[[dependencies.tfc_foliage]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tfc_foliage]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tfc_foliage]]
+modId = "worldedit"
+type = "required"
+versionRange = "[7.3,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tfc_foliage]]
+modId = "mr_still_life"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"

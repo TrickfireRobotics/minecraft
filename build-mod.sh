@@ -15,6 +15,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MODS=(
 	"tfc-panorama:client/mods"
 	"tfc-packcheck:shared/mods"
+	"tfc-foliage:server/mods"
 )
 
 for ENTRY in "${MODS[@]}"; do

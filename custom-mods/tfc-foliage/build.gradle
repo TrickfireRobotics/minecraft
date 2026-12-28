@@ -1,0 +1,78 @@
+plugins {
+	id 'java'
+	id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'com.trickfire'
+version = '1.0.0'
+
+base.archivesName = 'tfc-foliage'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+	maven {
+		name = 'EngineHub'
+		url = 'https://maven.enginehub.org/repo/'
+	}
+}
+
+dependencies {
+	// WorldEdit ships as a mod jar, so this is only here to compile against.
+	// Its transitive deps pin a Guava that fights Minecraft's, and nothing we
+	// call needs them
+	compileOnly('com.sk89q.worldedit:worldedit-core:7.3.8') {
+		transitive = false
+	}
+}
+
+neoForge {
+	version = '21.1.268'
+
+	runs {
+		client {
+			client()
+			gameDirectory = file('run-client')
+		}
+		server {
+			server()
+			gameDirectory = file('run-server')
+		}
+	}
+
+	mods {
+		tfc_foliage {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+dependencies {
+	// the tests exercise the real masks, so they need WorldEdit at runtime too
+	testImplementation('com.sk89q.worldedit:worldedit-core:7.3.8') {
+		transitive = false
+	}
+	testImplementation 'com.google.code.gson:gson:2.10.1'
+	testImplementation platform('org.junit:junit-bom:5.10.2')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+	testLogging {
+		showStandardStreams = true
+		events 'passed', 'failed'
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+	options.compilerArgs << "-Xlint:deprecation"
+}
+
+tasks.jar {
+	manifest {
+		attributes 'Implementation-Version': project.version
+	}
+}
