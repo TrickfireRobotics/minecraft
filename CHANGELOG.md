@@ -2,6 +2,10 @@
 
 ## [Current]
 
+## [1.6.2] - 2026-12-28
+
+- added back sophisticated backpacks cause of bug
+
 ## [1.6.1] - 2026-12-28
 
 - the Discord playtime board counts in hours instead of days, and both widgets line up in proper columns
