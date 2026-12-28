@@ -1,0 +1,18 @@
+{
+  "project_id": "A8WM17FM",
+  "slug": "discordpresence",
+  "version_id": "DYqbzO38",
+  "version_number": "1.6.2+1.21.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/A8WM17FM/versions/DYqbzO38/DiscordPresence-1.6.2%2B1.21.1-neoforge.jar",
+    "filename": "DiscordPresence-1.6.2+1.21.1-neoforge.jar",
+    "sha512": "8717f5e1a17a50256a43b83ae92ba06c081fd72fcc54bf142ad9c53646576a5a27194832825cefadac201ae10cf3e22979154557458a76555e9c90e87c7844cc",
+    "sha1": "d389c03446a5ac847dca5ad595de19a077421ed8",
+    "size": 5863729
+  },
+  "explicit": true,
+  "dependencies": [
+    "ax5T2Swr"
+  ]
+}

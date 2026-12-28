@@ -1,0 +1,18 @@
+{
+  "project_id": "qYJdIoAx",
+  "slug": "create-electro-energetics",
+  "version_id": "BY2BpwBL",
+  "version_number": "1.21.1-1.1.5",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/qYJdIoAx/versions/BY2BpwBL/electroenergetics-1.21.1-1.1.5.jar",
+    "filename": "electroenergetics-1.21.1-1.1.5.jar",
+    "sha512": "26fe4cf86226d1a1c7bfc29c99da4ed98febd2289c40661c2d771ecbbcaf49e08d21c0075fc8d60e9f398cf4e948f3e00f4caa2052e4a29eda408497d59590dd",
+    "sha1": "c43bfa9184a4b056c87aa525e8a3e68724ea64a3",
+    "size": 4774771
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

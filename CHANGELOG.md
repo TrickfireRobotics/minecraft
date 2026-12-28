@@ -2,6 +2,15 @@
 
 ## [Current]
 
+- the server throttles Distant Horizons terrain streaming instead of pushing it at a fixed rate, so players on slower or higher-latency connections stop dropping out with "Timed out" shortly after joining
+- the server now waits 60 seconds instead of 30 before giving up on a quiet connection, so a client that stalls while loading no longer gets dropped straight away
+- seeing what someone has open in their inventory refreshes once every three seconds instead of twice a second, which cuts a large amount of upload traffic from every player in a GUI
+- playtime now counts time you are actually playing: after 15 minutes without input your name greys out in the player list and the clock stops until you move again
+- `/playtime`, `/playtime <name>` and `/playtime top` show active playtime, and `/afk` marks you away without waiting out the timer
+- the server's Discord gets a playtime board and a live online-players list, kept in two messages that update themselves
+- pronouns and pride flags show up next to names in chat again: No Chat Reports was turning every player message into a system message, which strips the sender and takes Show Your Identity and Chat Heads down with it
+- added Better Tab Info, so the player list scrolls and fits in fewer columns now that it has health, pronouns and AFK tags in it
+
 ## [1.5.0] - 2026-12-23
 
 - replaced the six separate dark UI packs with one larger `trickfirecraft-ui` pack; existing installs need to enable it and disable the old dark packs manually

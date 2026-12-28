@@ -1,0 +1,20 @@
+{
+  "project_id": "Nrxm0WXj",
+  "slug": "create-wings-plus",
+  "version_id": "NmJER9Ru",
+  "version_number": "1.4.5",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/Nrxm0WXj/versions/NmJER9Ru/createwingsplus-1.4.5.jar",
+    "filename": "createwingsplus-1.4.5.jar",
+    "sha512": "140e4ac40a4411fce82111ad51c98443764a8ded2f14a8857b3f9e5a733a5b6afebb39983def0b87f72bf5f6bf7c835eed7542d31e68c59d39fc654efab3e7e2",
+    "sha1": "da8d82da7651a49dda7faef7527e5bfdf0421ad7",
+    "size": 169661
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc",
+    "oWaK0Q19",
+    "T9PomCSv"
+  ]
+}

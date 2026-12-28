@@ -45,6 +45,8 @@ azalea server --source TrickfireRobotics/minecraft
 | `./update-configs.sh`     | Pulls `options.txt` and `config/` back out of a Prism instance             |
 | `./release.sh`            | Bumps the version from the `[Current]` changelog section, tags, and pushes |
 | `./build-mod.sh`          | Builds the mods in `custom-mods/` and copies the jars into `overrides/`    |
+| `./setup-bot.sh`          | Installs the Discord playtime widgets, with or without a checkout          |
+| `mcbot run`               | Runs the Discord playtime widgets, see [`discord-bot`](discord-bot)        |
 
 Mods are tracked as one `.json` per project under `mods/`, `resourcepacks/`, and `shaderpacks/`. Use `azalea add`, `azalea update`, and `azalea export` rather than editing those by hand.
 
@@ -62,9 +64,19 @@ Paths inside `modpack_defaults/` are relative to the instance root, so `modpack_
 
 Keybinds, video settings, HUD layouts, minimap and REI config are defaults. Create's gameplay configs, worldgen, mixin and compat settings stay hard overrides so nobody can desync from the server. `./update-configs.sh` sorts files into the right bucket and sends anything it does not recognise to `overrides/shared/config/`, so a new Create addon's `-server.toml` reaches the server without being added to a list first.
 
+A few server configs cannot come from a player's instance at all, because the settings that matter only exist server side. Those are listed in `SERVER_HAND_WRITTEN` in `./update-configs.sh`, which stashes them across the rebuild instead of pulling them from Prism. Edit them by hand in `overrides/server/config/`. `DistantHorizons.toml` is there for its `[server]` and `[common]` sections; the `[client]` half is shipped separately as a player default.
+
 To push a changed default to people who already have the file, drop an empty `CONFIG_MANAGER_UPDATE_FLAG` into `overrides/client/config/` for that release. Config Manager overwrites the files the pack ships, leaves everything else alone, and deletes the flag. Remember to remove it again afterwards.
 
 The catch is `options.txt`: it holds the enabled resource pack list alongside keybinds and video settings, so adding or removing a resource pack will not take effect for anyone who already has the file. Either say so in the changelog or ship the update flag for that release.
+
+### Playtime and AFK
+
+[`custom-mods/tfc-playtime`](custom-mods/tfc-playtime) is a server-only mod that counts how long people actually play rather than how long they are connected. Fifteen minutes without looking around or touching anything and the clock stops, their name greys out in the player list, and `/playtime` reflects it. Nothing else about the name changes, so Show Your Identity keeps drawing pronouns and flags where it always did.
+
+It writes `world/data/tfc_playtime.json` with everyone's totals plus who is online and who is away. That one file is the whole interface: [`discord-bot`](discord-bot) reads it to keep two Discord widgets up to date, and the dashboard reads it for its leaderboard. Neither needs RCON or the Mojang API.
+
+The bot is not part of the server build, so there is nothing to copy onto the server and `azalea server update` never touches it. `./setup-bot.sh` installs it from GitHub when run somewhere without a checkout, which is the normal case on the server itself. See [`discord-bot/README.md`](discord-bot/README.md) for the whole flow.
 
 ### Version check
 
@@ -108,11 +120,11 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [beautify](https://modrinth.com/project/beautify)                                                                 | mod          | both   | 2.0.2                          |
 | [bellsandwhistles](https://modrinth.com/project/bellsandwhistles)                                                 | mod          | both   | v0.4.7-1.21.1                  |
 | [better-advancements](https://modrinth.com/project/better-advancements)                                           | mod          | client | 0.4.3.21                       |
-| [better-block-entities](https://modrinth.com/project/better-block-entities)                                       | mod          | client | 1.3.4+mc1.21.1                 |
 | [better-modlist](https://modrinth.com/project/better-modlist)                                                     | mod          | client | 21.1.5                         |
 | [better-stats](https://modrinth.com/project/better-stats)                                                         | mod          | both   | 3.13.9+neoforge-1.21.1-rev.1   |
 | [betterf3-spark-module](https://modrinth.com/project/betterf3-spark-module)                                       | mod          | both   | 5.0.0                          |
 | [betterf3](https://modrinth.com/project/betterf3)                                                                 | mod          | client | 11.0.3                         |
+| [bettertabinfo](https://modrinth.com/project/bettertabinfo)                                                       | mod          | client | 2.3.0+1.21.1-neoforge          |
 | [bookshelf-lib](https://modrinth.com/project/bookshelf-lib)                                                       | mod          | both   | 21.1.81                        |
 | [c2me-neoforge](https://modrinth.com/project/c2me-neoforge)                                                       | mod          | both   | 0.4.0-alpha.0.124+1.21.1       |
 | [cc-tweaked](https://modrinth.com/project/cc-tweaked)                                                             | mod          | both   | 1.122.0                        |
@@ -136,6 +148,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [copycats-plus-aeronautics-weight](https://modrinth.com/project/copycats-plus-aeronautics-weight)                 | mod          | both   | 1.1.1                          |
 | [copycats](https://modrinth.com/project/copycats)                                                                 | mod          | both   | 3.0.11+mc.1.21.1-neoforge      |
 | [coroutil](https://modrinth.com/project/coroutil)                                                                 | mod          | both   | 1.21.0-1.3.8                   |
+| [craft-config](https://modrinth.com/project/craft-config)                                                         | mod          | client | 1.1.12+1.21.1-neoforge         |
 | [crash-assistant](https://modrinth.com/project/crash-assistant)                                                   | mod          | client | 1.11.12                        |
 | [create-aeronautics-lift-patch](https://modrinth.com/project/create-aeronautics-lift-patch)                       | mod          | both   | 1.1.0                          |
 | [create-aeronautics-transmission-linkage](https://modrinth.com/project/create-aeronautics-transmission-linkage)   | mod          | both   | 0.2.9                          |
@@ -150,6 +163,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [create-design-n-decor](https://modrinth.com/project/create-design-n-decor)                                       | mod          | both   | 2.2b                           |
 | [create-diesel-generators](https://modrinth.com/project/create-diesel-generators)                                 | mod          | both   | 1.21.1-1.3.16                  |
 | [create-dragons-plus](https://modrinth.com/project/create-dragons-plus)                                           | mod          | both   | 1.11.9                         |
+| [create-electro-energetics](https://modrinth.com/project/create-electro-energetics)                               | mod          | both   | 1.21.1-1.1.5                   |
 | [create-encased](https://modrinth.com/project/create-encased)                                                     | mod          | both   | 1.21.1-1.10.1-fix1             |
 | [create-enchantment-industry](https://modrinth.com/project/create-enchantment-industry)                           | mod          | both   | 2.5.4b                         |
 | [create-estrogen](https://modrinth.com/project/create-estrogen)                                                   | mod          | both   | 2.0.0+1.21.1-neoforge          |
@@ -172,11 +186,13 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [create-trimmed](https://modrinth.com/project/create-trimmed)                                                     | mod          | both   | 1.0.1                          |
 | [create-ultimate-factory](https://modrinth.com/project/create-ultimate-factory)                                   | mod          | both   | 2.2.4                          |
 | [create-vibrant-vaults](https://modrinth.com/project/create-vibrant-vaults)                                       | mod          | both   | 0.3.2                          |
+| [create-wings-plus](https://modrinth.com/project/create-wings-plus)                                               | mod          | both   | 1.4.5                          |
 | [create](https://modrinth.com/project/create)                                                                     | mod          | both   | 6.0.10+mc1.21.1                |
 | [createaddition](https://modrinth.com/project/createaddition)                                                     | mod          | both   | neoforge-1.21.1-1.7.2          |
 | [curios](https://modrinth.com/project/curios)                                                                     | mod          | both   | 9.6.1+1.21.1                   |
 | [cut-through](https://modrinth.com/project/cut-through)                                                           | mod          | client | v21.1.0-1.21.1-NeoForge        |
 | [cynosure](https://modrinth.com/project/cynosure)                                                                 | mod          | both   | 1.0.7-neoforge                 |
+| [discordpresence](https://modrinth.com/project/discordpresence)                                                   | mod          | client | 1.6.2+1.21.1-neoforge          |
 | [distanthorizons](https://modrinth.com/project/distanthorizons)                                                   | mod          | both   | 3.4.1-1.21.1                   |
 | [distraction-free-recipes](https://modrinth.com/project/distraction-free-recipes)                                 | mod          | client | 2.0.0+1.21.1-neoforge          |
 | [dragonlib](https://modrinth.com/project/dragonlib)                                                               | mod          | both   | 3.1.0-beta.3+1.21.1-neoforge   |
@@ -251,12 +267,13 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [noisium](https://modrinth.com/project/noisium)                                                                   | mod          | server | 2.3.0+mc1.21-1.21.1            |
 | [nomorephantoms](https://modrinth.com/project/nomorephantoms)                                                     | mod          | both   | 1.0.7+mod                      |
 | [notenoughrecipebook](https://modrinth.com/project/notenoughrecipebook)                                           | mod          | both   | 0.6.2.1+1.21.1                 |
-| [obe](https://modrinth.com/project/obe)                                                                           | mod          | client | 1.2.16-patch.1                 |
+| [obe](https://modrinth.com/project/obe)                                                                           | mod          | client | 2.0.0-beta.8                   |
 | [ok-zoomer](https://modrinth.com/project/ok-zoomer)                                                               | mod          | client | 10.0.0-beta.15                 |
 | [packet-fixer](https://modrinth.com/project/packet-fixer)                                                         | mod          | both   | 3.3.1                          |
 | [particle-core](https://modrinth.com/project/particle-core)                                                       | mod          | client | 0.3.3+1.21+neoforge            |
 | [placebo](https://modrinth.com/project/placebo)                                                                   | mod          | both   | 1.21.1-9.9.4                   |
 | [polymorph](https://modrinth.com/project/polymorph)                                                               | mod          | both   | 1.2.0+1.21.1                   |
+| [power-grid](https://modrinth.com/project/power-grid)                                                             | mod          | both   | 0.6.2                          |
 | [prickle](https://modrinth.com/project/prickle)                                                                   | mod          | both   | 21.1.11                        |
 | [puzzles-lib](https://modrinth.com/project/puzzles-lib)                                                           | mod          | both   | 21.1.66                        |
 | [ramadan-delight](https://modrinth.com/project/ramadan-delight)                                                   | mod          | both   | 1.7                            |
@@ -279,7 +296,6 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [sophisticated-backpacks](https://modrinth.com/project/sophisticated-backpacks)                                   | mod          | both   | 1.21.1-3.26.27.2292            |
 | [sophisticated-core](https://modrinth.com/project/sophisticated-core)                                             | mod          | both   | 1.21.1-1.5.51.2541             |
 | [spark](https://modrinth.com/project/spark)                                                                       | mod          | both   | 1.10.124-neoforge              |
-| [srdp](https://modrinth.com/project/srdp)                                                                         | mod          | client | 88.0.1                         |
 | [still-life](https://modrinth.com/project/still-life)                                                             | mod          | both   | 0.1.1+mod                      |
 | [structure-layout-optimizer](https://modrinth.com/project/structure-layout-optimizer)                             | mod          | server | 1.0.13+1.21.1-neoforge         |
 | [strut-your-stuff](https://modrinth.com/project/strut-your-stuff)                                                 | mod          | both   | 1.3.1                          |
@@ -298,6 +314,7 @@ This is the list of content with links and versions. Most of it comes from `Modr
 | [yungs-better-end-island](https://modrinth.com/project/yungs-better-end-island)                                   | mod          | server | 1.21.1-NeoForge-3.1.2          |
 | [yungs-better-nether-fortresses](https://modrinth.com/project/yungs-better-nether-fortresses)                     | mod          | server | 1.21.1-NeoForge-3.1.5          |
 | [yungs-bridges](https://modrinth.com/project/yungs-bridges)                                                       | mod          | server | 1.21.1-NeoForge-5.1.1          |
+| [zambielib](https://modrinth.com/project/zambielib)                                                               | mod          | both   | 1.3.0+1.21.1-neoforge          |
 | [zannaghs-armor-hider](https://modrinth.com/project/zannaghs-armor-hider)                                         | mod          | both   | neo-mc-1.21.0-1-0.17.0         |
 | [zfastnoise](https://modrinth.com/project/zfastnoise)                                                             | mod          | server | 1.0.13+1.21.1+neoforge         |
 

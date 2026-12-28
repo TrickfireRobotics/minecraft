@@ -1,0 +1,16 @@
+#How long a player can go without looking around or touching anything
+#before their playtime stops accruing.
+[afk]
+	# Default: 15
+	# Range: 1 ~ 1440
+	minutes = 15
+	#Grey out an AFK player's name in the player list and tag it.
+	tabTag = true
+	#Appended after the greyed name. Only shows in the player list.
+	tabTagText = " [AFK]"
+
+#The world/data/tfc_playtime.json file other tools read.
+[export]
+	# Default: 30
+	# Range: 5 ~ 3600
+	intervalSeconds = 30

@@ -1,0 +1,18 @@
+{
+  "project_id": "LS20Llnw",
+  "slug": "bettertabinfo",
+  "version_id": "jgGEQENF",
+  "version_number": "2.3.0+1.21.1-neoforge",
+  "side": "client",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/LS20Llnw/versions/jgGEQENF/better_tab-2.3.0%2B1.21.1-neoforge.jar",
+    "filename": "better_tab-2.3.0+1.21.1-neoforge.jar",
+    "sha512": "f5cc84f9e402d736e72bb40e7e96b7d81051aa4676bd940c7e4da1e4d93fee4fc8cf00e79a2d1573d1c857a3ee88260e7d7d76a5fedc46463102c2564ff406e4",
+    "sha1": "82a119bcae1f182ae68acebffc2a5ede9a15da32",
+    "size": 692710
+  },
+  "explicit": true,
+  "dependencies": [
+    "pqvUbuK1"
+  ]
+}

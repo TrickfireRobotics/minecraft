@@ -58,6 +58,22 @@ SERVER_ONLY=(
 	"servercore/*"
 )
 
+# hand-maintained files under overrides/server/config/ that a client instance
+# cannot be the source of truth for. They are stashed across the rebuild below
+# instead of being pulled from Prism.
+#
+# DistantHorizons.toml is here because only its [server] and [common] sections
+# matter to the server, and a player's instance has no meaningful values for
+# them. The shipped copy throttles LOD streaming so players on slow or
+# high-latency links stop missing keepalives and getting kicked as "Timed out".
+#
+# tfc_playtime-common.toml is here because the mod is server only, so no
+# player's instance ever generates it.
+SERVER_HAND_WRITTEN=(
+	"DistantHorizons.toml"
+	"tfc_playtime-common.toml"
+)
+
 # player preferences, safe to let people keep their own
 CLIENT=(
 	"*-client.toml"
@@ -199,8 +215,27 @@ fi
 echo ""
 echo "Updating configs from instance: $INSTANCE"
 
+STASH="$(mktemp -d)"
+trap 'rm -rf "$STASH"' EXIT
+
+N_HAND=0
+for REL in "${SERVER_HAND_WRITTEN[@]}"; do
+	if [[ -f "$SERVER_DEST/$REL" ]]; then
+		mkdir -p "$(dirname "$STASH/$REL")"
+		cp "$SERVER_DEST/$REL" "$STASH/$REL"
+		N_HAND=$((N_HAND + 1))
+	fi
+done
+
 rm -rf "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
 mkdir -p "$DEFAULTS_DEST" "$SHARED_DEST" "$SERVER_DEST"
+
+for REL in "${SERVER_HAND_WRITTEN[@]}"; do
+	if [[ -f "$STASH/$REL" ]]; then
+		mkdir -p "$(dirname "$SERVER_DEST/$REL")"
+		cp "$STASH/$REL" "$SERVER_DEST/$REL"
+	fi
+done
 
 cp "$INSTANCE_MC_DIR/options.txt" "$DEFAULTS_DEST/options.txt"
 force_options "$DEFAULTS_DEST/options.txt"
@@ -237,6 +272,7 @@ echo ""
 printf '  %-28s %s\n' "defaults (player keeps)" "$N_CLIENT + options.txt"
 printf '  %-28s %s\n' "shared (hard override)" "$N_SHARED"
 printf '  %-28s %s\n' "server only" "$N_SERVER"
+printf '  %-28s %s\n' "server hand-written (kept)" "$N_HAND"
 printf '  %-28s %s\n' "skipped" "$N_SKIP"
 echo ""
 echo "Done. Check 'git status' - anything new in shared/ that is just a player"

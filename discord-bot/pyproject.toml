@@ -1,0 +1,27 @@
+[project]
+name = "mcbot"
+version = "0.1.0"
+description = "Discord widgets for the Minecraft server's playtime and online players"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["discord.py>=2.4"]
+
+[project.scripts]
+mcbot = "mcbot.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcbot*"]
+
+[tool.ruff]
+line-length = 100
+indent-width = 4
+target-version = "py311"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

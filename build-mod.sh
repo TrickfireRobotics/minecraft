@@ -16,6 +16,7 @@ MODS=(
 	"tfc-panorama:client/mods"
 	"tfc-packcheck:shared/mods"
 	"tfc-foliage:server/mods"
+	"tfc-playtime:server/mods"
 )
 
 for ENTRY in "${MODS[@]}"; do
