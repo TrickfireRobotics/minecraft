@@ -77,7 +77,7 @@ upgradeSlotCount = 8
 #Number of inventory slots in the backpack
 # Default: 108
 # Range: 1 ~ 144
-inventorySlotCount = 120
+inventorySlotCount = 132
 #Number of upgrade slots in the backpack
 # Default: 5
 # Range: 0 ~ 10

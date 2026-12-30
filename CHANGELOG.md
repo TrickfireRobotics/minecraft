@@ -2,9 +2,14 @@
 
 ## [Current]
 
+- seeds press into one plant oil again. Diesel Generators, Electro Energetics and Crafts & Additions each turned seeds into their own oil at the same rate, and a press takes whichever of those recipes loaded first, so a farm could start producing an oil that refuses to share a pipe or tank with the one already in the system. Diesel Generators plant oil is now the only one: the other two recipes are gone, their fluids no longer count as plant oil anywhere, and their buckets are out of creative and EMI. Everything that burns or mixes plant oil reads the shared tag, so generators, biodiesel, transformer oil, liquid blaze burners and biomass all work the same, and Create Propulsion thrusters now get an oil they recognise as fuel
+- if you already have Electro Energetics plant oil or Crafts & Additions seed oil sitting in a tank, a mixer turns either one back into Diesel Generators plant oil at no loss, 500mB at a time. Pipe the stuck oil into a basin and pipe the good oil back out
+- sorting and moving items in a backpack with a stack upgrade in it works again. The keys were leaving the backpack untouched, saying "no room", or scattering items into the wrong slots, because Inventory Profiles Next plans both on the assumption that nothing stacks past 64. A backpack holding more than that now sorts itself, and moving to or from it goes through the backpack as well. Backpacks without a stack upgrade behave the way they always did
+- backpack screens no longer carry two sets of the same buttons. The backpack's own sort, sort order and the two transfer arrows are gone in favour of the Inventory Profiles ones that sit on the same screen, and the IPN sort button is back on by default. Sorting a stacked backpack follows your IPN sort order as closely as the backpack can manage, so there is nothing left to set per backpack
+
 ## [1.6.4] - 2026-12-28
 
-- backpacks hold more the further up the tiers you go, and every tier now fills whole rows instead of ending on a half-empty one. Diamond holds 120 in 10 rows of 12, netherite 144 in 12 rows of 12, and upgrade slots run 1, 2, 4, 8, 9, 10
+- backpacks hold more the further up the tiers you go, and every tier now fills whole rows instead of ending on a half-empty one, whatever upgrades you have in. Diamond holds 132, netherite 144, and upgrade slots run 1, 2, 4, 8, 9, 10
 
 ## [1.6.3] - 2026-12-28
 

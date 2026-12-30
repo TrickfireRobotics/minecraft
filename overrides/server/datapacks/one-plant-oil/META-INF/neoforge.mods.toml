@@ -1,0 +1,46 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "trickfirecraft_one_plant_oil"
+version = "1.0.0"
+displayName = "TrickFireCraft One Plant Oil"
+description = '''
+Three mods pressed c:seeds into their own plant oil at 100mB: Create Diesel
+Generators, Create Electro Energetics and Create Crafts & Additions. All three
+fluids sat in the c:plantoil tag, so a press took whichever recipe loaded first
+and the result could not share a pipe or tank with the other two. This pack makes
+createdieselgenerators:plant_oil the only one.
+
+It disables the Electro Energetics and Crafts & Additions compacting recipes,
+drops both of their fluids from c:plantoil, and adds mixing recipes that turn
+either of them back into Diesel Generators plant oil 1:1, so oil already sitting
+in a tank is not stranded.
+
+Nothing downstream breaks, because every consumer reads the tag: Diesel
+Generators' burners and biodiesel, Electro Energetics' transformer oil, and
+Crafts & Additions' liquid blaze burner and biomass mixing. Create Propulsion
+thrusters are the exception and only accept createdieselgenerators:plant_oil by
+id, so standardising on it makes thruster fuel work too.
+
+The two dead fluids stay in the fluid registry, because no datapack can remove a
+registry entry. With no recipe, no tag and their buckets blacklisted in Item
+Obliterator, nothing can produce or use them.
+'''
+authors = "TrickFire Robotics"
+
+[[dependencies.trickfirecraft_one_plant_oil]]
+modId = "electroenergetics"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"
+
+[[dependencies.trickfirecraft_one_plant_oil]]
+modId = "createaddition"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"

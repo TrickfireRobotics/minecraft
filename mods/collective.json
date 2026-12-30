@@ -1,0 +1,16 @@
+{
+  "project_id": "e0M1UDsY",
+  "slug": "collective",
+  "version_id": "dJCXJcx2",
+  "version_number": "1.21.1-9.13-fabric+forge+neo",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJCXJcx2/collective-1.21.1-9.13.jar",
+    "filename": "collective-1.21.1-9.13.jar",
+    "sha512": "4896c752be994d6fd8b37a243fa9c6a16fece3dd5d6cb46d1267ee8a2c2f419c3990e0fef35e6ddc1f1fe26c7acf08a2b6c67ce4873697524f28b49425ab0e21",
+    "sha1": "c78679b3082ab33efa690f452e2a4c67e22e0752",
+    "size": 1844368
+  },
+  "explicit": false,
+  "dependencies": []
+}

@@ -88,6 +88,16 @@ After the first install it keeps itself current: a push to `main` that touches `
 
 Both sides read the version out of `overrides/shared/config/packcheck.toml`, which `./release.sh` writes and the release workflow checks against the tag. Nothing to maintain by hand, but do not edit it by hand either.
 
+### Backpack sorting
+
+[`custom-mods/tfc-sortbridge`](custom-mods/tfc-sortbridge) is a client-only mod that settles an argument between Inventory Profiles Next and Sophisticated Backpacks. IPN plans its sorting and moving on the client and replays the plan as clicks, with one max stack size per item type taken from the item itself, so a stack upgrade that lets a slot hold 128 or 256 breaks the plan: a sort does nothing, says "no room", or scatters items, and a move overfills a slot and then works from a container state that no longer exists.
+
+For a backpack holding more than a vanilla stack per slot, the bridge sends the sort to the backpack's own server-side sorter, and carries out IPN's moves as one shift click per source slot, which the server resolves against the real limits. Which slots and which items a move covers is still IPN's decision, down to the include-hotbar modifier and locked slots. Backpacks without a stack upgrade are untouched and still go through IPN, custom rules and all.
+
+The same mod also clears up the duplicate buttons on those screens. IPN and Sophisticated both draw sort and transfer buttons over a backpack, so the backpack's own come off: sort and sort-by through `sortButtonsPosition = "HIDDEN"` in the shipped `sophisticatedcore-client.toml`, the two transfer buttons from the mod, and only while IPN is actually drawing its move button. IPN's regular sort button is a shipped default again to make up for it; the in-rows and in-columns ones stay off, on the keys only, as they were.
+
+The trade is that a stacked backpack sorts by one of the backpack's four orders rather than by the IPN rule, though a diverted sort does point it at the closest match to whatever IPN is set to. See the [mod's README](custom-mods/tfc-sortbridge/README.md) for the rest of the detail and for what to check after an IPN update.
+
 <!-- MODRINTH_REMOVE_END -->
 
 ## `Contents`

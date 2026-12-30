@@ -24,6 +24,11 @@
   // Fluix Upgrade template exists only to make them. Everything functional
   // stays: wrenches, cutting knives, charged staff, entropy manipulator,
   // matter cannon, colour applicator, network tool, memory card
+  //
+  // the two duplicate plant oil buckets. The one-plant-oil datapack already
+  // kills their compacting recipes and drops the fluids from c:plantoil, this
+  // just takes the buckets out of creative and EMI. The fluids themselves stay
+  // in the registry, nothing here can touch those
   "blacklisted_items": [
     "ae2:certus_quartz_axe",
     "ae2:certus_quartz_hoe",
@@ -40,7 +45,9 @@
     "ae2:fluix_pickaxe",
     "ae2:fluix_shovel",
     "ae2:fluix_sword",
-    "ae2:fluix_upgrade_smithing_template"
+    "ae2:fluix_upgrade_smithing_template",
+    "electroenergetics:plant_oil_bucket",
+    "createaddition:seed_oil_bucket"
   ],
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.

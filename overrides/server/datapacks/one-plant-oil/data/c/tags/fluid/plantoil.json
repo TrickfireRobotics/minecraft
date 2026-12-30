@@ -1,0 +1,9 @@
+{
+  "remove": [
+    { "id": "electroenergetics:plant_oil", "required": false },
+    { "id": "electroenergetics:flowing_plant_oil", "required": false },
+    { "id": "createaddition:seed_oil", "required": false },
+    { "id": "createaddition:flowing_seed_oil", "required": false }
+  ],
+  "values": []
+}

@@ -1,0 +1,18 @@
+{
+  "project_id": "vgI7KTun",
+  "slug": "fire-spread-tweaks",
+  "version_id": "sBj6I6TY",
+  "version_number": "1.21.1-3.0-fabric+forge+neo",
+  "side": "server",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/vgI7KTun/versions/sBj6I6TY/firespreadtweaks-1.21.1-3.0.jar",
+    "filename": "firespreadtweaks-1.21.1-3.0.jar",
+    "sha512": "8c3ac7609cb8019252f3a65d18883047bfdcbeb61a8a6b027527c6726cca4d98d498b81c8d257d23a88b27cfe3729864af027221fb582f5cf99cb898530a8074",
+    "sha1": "7efc47b4d599dda6a776e8c1f3e3ade0d5350294",
+    "size": 43382
+  },
+  "explicit": true,
+  "dependencies": [
+    "e0M1UDsY"
+  ]
+}
