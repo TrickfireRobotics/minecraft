@@ -1,0 +1,10 @@
+{
+  "serverWideSettings": {
+    "configVersion": 2,
+    "enableCombatDetection": false,
+    "forceArmorHiderOff": false,
+    "disableArmorHiderOnInvisibilityGlobally": false,
+    "allowIndividualPlayerConfigurations": true
+  },
+  "playerConfigs": {}
+}

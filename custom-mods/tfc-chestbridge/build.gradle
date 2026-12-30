@@ -1,0 +1,63 @@
+plugins {
+	id 'java'
+	id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'com.trickfire'
+version = '1.0.0'
+
+base.archivesName = 'tfc-chestbridge'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+	mavenCentral()
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
+dependencies {
+	// Both ship with the pack, so both are compile only. The released jars are
+	// in official mappings already, same as NeoForge, so nothing is remapped.
+	//
+	// Keep the versions in step with mods/<slug>.json. They do not have to
+	// match what is installed, but compiling against the same release is how an
+	// Estrogen or Armor Hider change that breaks this mod turns into a build
+	// error instead of a surprise in game.
+	compileOnly 'maven.modrinth:estrogen:6.0.13+1.21.1-neoforge'
+	compileOnly 'maven.modrinth:zannaghs-armor-hider:neo-mc-1.21.0-1-0.17.0'
+	compileOnly 'maven.modrinth:eunomia:neo-mc-1.21.0-1-0.3.19'
+}
+
+neoForge {
+	version = '21.1.268'
+
+	runs {
+		client {
+			client()
+			gameDirectory = file('run-client')
+		}
+	}
+
+	mods {
+		tfc_chestbridge {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+	options.compilerArgs << "-Xlint:deprecation"
+}
+
+tasks.jar {
+	manifest {
+		attributes 'Implementation-Version': project.version
+	}
+}

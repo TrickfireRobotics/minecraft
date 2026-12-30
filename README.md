@@ -98,6 +98,14 @@ The same mod also clears up the duplicate buttons on those screens. IPN and Soph
 
 The trade is that a stacked backpack sorts by one of the backpack's four orders rather than by the IPN rule, though a diverted sort does point it at the closest match to whatever IPN is set to. See the [mod's README](custom-mods/tfc-sortbridge/README.md) for the rest of the detail and for what to check after an IPN update.
 
+### Hidden chestplates
+
+[`custom-mods/tfc-chestbridge`](custom-mods/tfc-chestbridge) is a client-only mod that settles the same kind of argument between Estrogen and Armor Hider. Estrogen's chest feature gets a second chest piece drawn over it in the chestplate's own armor texture, dye colour and trim, so a chestplate reads as worn rather than clipped through. That piece comes from Estrogen's own render layer, which Armor Hider does not know about, so hiding a chestplate left its chest piece as the only part of it still on screen, in whatever colour the chestplate was dyed.
+
+The bridge turns Estrogen's armor gate off for a chestplate Armor Hider is drawing nothing of, so the chest piece and its trim go with the chestplate and the plain feature comes back in their place. Physics follow, since a chestplate you cannot see should not be holding anything still. Every reason Armor Hider has for not hiding something still applies: an excluded chestplate, a player you turned hiding off for, or a combat fade all keep the chest piece exactly as long as they keep the chestplate. Armor Hider ships this for Wildfire's gender mod already; this is the Estrogen half. See the [mod's README](custom-mods/tfc-chestbridge/README.md) for the detail.
+
+Armor Hider's combat detection is a separate thing and lives in config. It is ORed with each player's own setting rather than overridden by it, and the server-wide default is on, so nobody could turn off armor flashing back on a hit from their own settings. `overrides/server/config/armor-hider-server.json` ships it off. That file only seeds a world that has no `armor-hider.json` of its own yet, so an existing world needs `world/armor-hider.json` edited in place, or the "Armor in combat (server)" row flipped in game by an operator.
+
 <!-- MODRINTH_REMOVE_END -->
 
 ## `Contents`
