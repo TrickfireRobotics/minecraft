@@ -1,0 +1,18 @@
+{
+  "project_id": "5ofroZ5W",
+  "slug": "create-compatible-storage",
+  "version_id": "EJPTNOry",
+  "version_number": "2.14.0-mc1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/5ofroZ5W/versions/EJPTNOry/create_compatible_storage-2.14.0-mc1.21.1-neoforge.jar",
+    "filename": "create_compatible_storage-2.14.0-mc1.21.1-neoforge.jar",
+    "sha512": "ac77f62083c577766e22f034462063ab063aa766604479b3f07b2b707bf599782601e75bbc0d2d979c356eb9eb4cc61cb035d4da11fab0dc3cdb630b3137697f",
+    "sha1": "4aa94440483551781f24ddf54bb6fcee963e191c",
+    "size": 167365
+  },
+  "explicit": true,
+  "dependencies": [
+    "LNytGWDc"
+  ]
+}

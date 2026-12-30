@@ -1,0 +1,16 @@
+{
+  "project_id": "gUdYw8o3",
+  "slug": "contraption-lights",
+  "version_id": "QkXfeIGz",
+  "version_number": "1.6.3",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/gUdYw8o3/versions/QkXfeIGz/contraption-lights-neoforge-1.21.1-1.6.3.jar",
+    "filename": "contraption-lights-neoforge-1.21.1-1.6.3.jar",
+    "sha512": "9685f915c74b7669badc8a6ca09adc158d0d592dc973cb173384c05159d1e27f83a983b75028d772e092a1d2295ec9ed4ffbfe1710cc62db49fd4730d390febf",
+    "sha1": "021e765ddafb4dae53b109f4e80404aea4ae1198",
+    "size": 1061109
+  },
+  "explicit": true,
+  "dependencies": []
+}
