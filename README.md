@@ -45,6 +45,7 @@ azalea server --source TrickfireRobotics/minecraft
 | `./update-configs.sh`     | Pulls `options.txt` and `config/` back out of a Prism instance             |
 | `./release.sh`            | Bumps the version from the `[Current]` changelog section, tags, and pushes |
 | `./build-mod.sh`          | Builds the mods in `custom-mods/` and copies the jars into `overrides/`    |
+| `./build-panorama.sh`     | Packs `panorama/` into a resource-only mod jar, run for you at export time |
 | `./setup-bot.sh`          | Installs the Discord playtime widgets, with or without a checkout          |
 | `mcbot run`               | Runs the Discord playtime widgets, see [`discord-bot`](discord-bot)        |
 
@@ -73,7 +74,7 @@ To push a changed default to people who already have the file, drop an empty `CO
 ```json
 "options": {
     "resourcepacks": [
-        { "version": "1.7.0", "enable": ["tfc-panorama.zip"] }
+        { "version": "1.7.1", "disable": ["The Pond Panorama.zip"] }
     ]
 }
 ```
@@ -83,6 +84,14 @@ Azalea compiles that into `config/azalea/options.json` inside the export, and `t
 `position` defaults to `top`, the top of the pack screen, where the pack beats every other one; `bottom` puts it just above vanilla assets where everything beats it. `disable` takes packs back out of the list. Entries stay in `azalea.json` for good rather than being deleted after the release, so somebody updating from three versions back still gets every change they missed, oldest first.
 
 Fresh installs still get their list from `modpack_defaults/options.txt`, which Config Manager copies in before anyone has an `options.txt` at all, so a resource pack that should ship enabled wants adding in both places.
+
+### Title screen panorama
+
+[`custom-mods/tfc-panorama`](custom-mods/tfc-panorama) adds `/panorama`, which captures the six cubemap faces the title screen needs from wherever you are standing, shaders and all, and writes them to `resourcepacks/<name>.zip` so you can turn it on and look at it. See the [mod's README](custom-mods/tfc-panorama/README.md) for how to take a good one.
+
+The one the pack ships lives in [`panorama/`](panorama), exactly as the command wrote it. `./build-panorama.sh` repacks it into a resource-only mod jar at export time, which is the only reason it is a mod rather than the resource pack it started as: a mod's assets are always on and need no entry in `options.txt`, so changing the panorama never has to touch the file that holds everyone's keybinds. Mod assets sit above vanilla and below every resource pack, so anyone who wants a different panorama still just enables one.
+
+To replace it, run `/panorama`, look at it, then copy the zip over `panorama/tfc-panorama.zip`. Nothing else changes, and the jar is built fresh on every export rather than committed.
 
 ### Playtime and AFK
 

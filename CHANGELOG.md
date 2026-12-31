@@ -2,6 +2,8 @@
 
 ## [Current]
 
+- the title screen panorama comes with the pack itself now instead of being a resource pack you had to turn on, so it is there after an update without touching your settings. Turning on a panorama pack of your own still overrides it
+
 ## [1.7.0] - 2026-12-30
 
 - seeds press into one plant oil again. Diesel Generators, Electro Energetics and Crafts & Additions each turned seeds into their own oil at the same rate, and a press takes whichever of those recipes loaded first, so a farm could start producing an oil that refuses to share a pipe or tank with the one already in the system. Diesel Generators plant oil is now the only one: the other two recipes are gone, their fluids no longer count as plant oil anywhere, and their buckets are out of creative and EMI. Everything that burns or mixes plant oil reads the shared tag, so generators, biodiesel, transformer oil, liquid blaze burners and biomass all work the same, and Create Propulsion thrusters now get an oil they recognise as fuel

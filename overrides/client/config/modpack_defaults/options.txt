@@ -48,8 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:0.5070422535211268
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","continuity:default","continuity:glass_pane_culling_fix","file/Fast Better Grass.zip","file/NewGlowingOres-§6[Border]§r.zip","file/The Pond Panorama.zip","file/Fancy Crops v1.3.zip","file/trickfirecraft-ui-1.21.1.zip","file/VanillaTweaks_r472969_MC1.21.x.zip","file/tfc-panorama.zip"]
-incompatibleResourcePacks:["file/The Pond Panorama.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","continuity:default","continuity:glass_pane_culling_fix","file/Fast Better Grass.zip","file/NewGlowingOres-§6[Border]§r.zip","file/Fancy Crops v1.3.zip","file/trickfirecraft-ui-1.21.1.zip","file/VanillaTweaks_r472969_MC1.21.x.zip"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
 chatVisibility:0

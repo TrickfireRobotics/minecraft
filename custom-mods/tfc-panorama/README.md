@@ -53,6 +53,17 @@ rather more at 4096px.
   panorama. That is usually fine, it is only a menu background, but it is worth
   a look before you ship it.
 
+## Shipping one
+
+The pack does not ship the zip. `panorama/tfc-panorama.zip` in the repo root is the
+captured pack exactly as this command wrote it, and `../../build-panorama.sh` repacks it
+into a resource-only mod jar at export time. A mod's assets are always on and need no
+entry in `options.txt`, so swapping the panorama never touches the file that holds
+everyone's keybinds, and a player who wants their own still beats it with a resource pack.
+
+So: run `/panorama`, turn it on, look at it, and when you like one, copy that zip over
+`panorama/tfc-panorama.zip` and commit it.
+
 ## Build
 
 ```sh
