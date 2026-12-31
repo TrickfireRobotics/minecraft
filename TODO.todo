@@ -8,12 +8,12 @@ CONFIGS:
 MODS:
     ✔ jetpacks @done(26-12-28 14:27)
     - webmap
-    - turn off firetick
-    - custom music discs
+    ✔ turn off firetick @done(26-12-30 16:06)
+    ✔ custom music discs @done(26-12-30 16:08)
 
 BALANCE:
     - remove ae upgrades
-    - server armor hider with boobs
+    ✔ server armor hider with boobs @done(26-12-30 16:08)
     ✔ inventory profiles sorting with stacked backpacks @done(26-12-29 21:00)
 
 

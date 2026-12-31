@@ -1,0 +1,20 @@
+{
+  "project_id": "5PsMUIsq",
+  "slug": "vinurl",
+  "version_id": "VPrh5CCo",
+  "version_number": "2.6.0+1.21.1-neoforge",
+  "side": "both",
+  "file": {
+    "url": "https://cdn.modrinth.com/data/5PsMUIsq/versions/VPrh5CCo/vinurl-2.6.0%2Bmc1.21.1.jar",
+    "filename": "vinurl-2.6.0+mc1.21.1.jar",
+    "sha512": "c9b5ea885b51887cd41e261b41399a823c212c7e172c0250c2832da079ef72066bf7e531c616cc4cb2966d3d8b271a381f43d2b9746031cf391f6772a2916020",
+    "sha1": "b004e3b8f6b012bd6345a5f804d4feb3f8d43638",
+    "size": 199780
+  },
+  "explicit": true,
+  "dependencies": [
+    "Aqlf1Shp",
+    "ccKDOlHs",
+    "u58R1TMW"
+  ]
+}
