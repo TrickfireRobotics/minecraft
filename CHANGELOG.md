@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.7.2] - 2026-12-30
+
 - asphalt comes in all sixteen colours now, as a block, a slab and stairs. Put any asphalt in a stonecutter and every colour is in the list, two slabs or one stair per block as usual, and any colour cuts back to plain the same way. No dye needed. They walk as fast as black asphalt, nothing spawns on them either, and they show up on a map in their own colour
 - nothing spawns on asphalt any more, so a runway, an apron or a plaza stays empty at night without a single light on it. Lighting a whole airport is the one fix that was never available, since the lights sit in the surface the planes sit on. Only natural spawning is affected: spawners, spawn eggs, breeding and raids work on asphalt as they always did, and mobs can still walk onto it from the grass next to it
 - middle clicking a block with a full hotbar no longer eats your wrench. Pick block has to put the item somewhere, and vanilla picks the first slot that is not enchanted, which means a wrench, a drill or a plain netherite pickaxe goes before a Protection I leather cap. It now takes whatever is not a tool first, then an unenchanted tool, and leaves enchanted tools and the wrench alone. In creative with a full inventory that item was being destroyed outright, not moved
