@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.7.1] - 2026-12-30
+
 - the title screen panorama comes with the pack itself now instead of being a resource pack you had to turn on, so it is there after an update without touching your settings. Turning on a panorama pack of your own still overrides it
 
 ## [1.7.0] - 2026-12-30
