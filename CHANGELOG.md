@@ -2,6 +2,8 @@
 
 ## [Current]
 
+## [1.7.0] - 2026-12-30
+
 - seeds press into one plant oil again. Diesel Generators, Electro Energetics and Crafts & Additions each turned seeds into their own oil at the same rate, and a press takes whichever of those recipes loaded first, so a farm could start producing an oil that refuses to share a pipe or tank with the one already in the system. Diesel Generators plant oil is now the only one: the other two recipes are gone, their fluids no longer count as plant oil anywhere, and their buckets are out of creative and EMI. Everything that burns or mixes plant oil reads the shared tag, so generators, biodiesel, transformer oil, liquid blaze burners and biomass all work the same, and Create Propulsion thrusters now get an oil they recognise as fuel
 - if you already have Electro Energetics plant oil or Crafts & Additions seed oil sitting in a tank, a mixer turns either one back into Diesel Generators plant oil at no loss, 500mB at a time. Pipe the stuck oil into a basin and pipe the good oil back out
 - sorting and moving items in a backpack with a stack upgrade in it works again. The keys were leaving the backpack untouched, saying "no room", or scattering items into the wrong slots, because Inventory Profiles Next plans both on the assumption that nothing stacks past 64. A backpack holding more than that now sorts itself, and moving to or from it goes through the backpack as well. Backpacks without a stack upgrade behave the way they always did
