@@ -38,6 +38,12 @@ SKIP=(
 	"inventoryprofilesnext/*/*"
 	"resourceful-config-web.json"
 
+	# azalea writes this one into the export itself, and tfc-packcheck writes the
+	# record of which of its changes it has already applied. Shipping either back
+	# out of a dev instance would hand everyone this machine's state
+	"azalea/options.json"
+	"packcheck-applied.json"
+
 	# leftovers from mods the pack dropped. Minecraft never deletes a config when
 	# its mod goes away, so the dev instance keeps handing these back. Delete the
 	# line if the mod ever comes back

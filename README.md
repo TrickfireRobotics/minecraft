@@ -68,7 +68,21 @@ A few server configs cannot come from a player's instance at all, because the se
 
 To push a changed default to people who already have the file, drop an empty `CONFIG_MANAGER_UPDATE_FLAG` into `overrides/client/config/` for that release. Config Manager overwrites the files the pack ships, leaves everything else alone, and deletes the flag. Remember to remove it again afterwards.
 
-The catch is `options.txt`: it holds the enabled resource pack list alongside keybinds and video settings, so adding or removing a resource pack will not take effect for anyone who already has the file. Either say so in the changelog or ship the update flag for that release.
+`options.txt` used to be the hole in that. It holds the enabled resource pack list alongside every keybind and video setting, so turning a resource pack on meant rewriting the whole file and resetting everyone's settings, or asking people to do it by hand. Resource pack changes go in `azalea.json` now, keyed by the release they ship in:
+
+```json
+"options": {
+    "resourcepacks": [
+        { "version": "1.7.0", "enable": ["tfc-panorama.zip"] }
+    ]
+}
+```
+
+Azalea compiles that into `config/azalea/options.json` inside the export, and `tfc-packcheck` applies each entry once, to the list already sitting in the player's `options.txt`, then records the release in `config/packcheck-applied.json`. Nothing else in the file is touched and nobody gets the same change twice, so a pack somebody turned back off stays off.
+
+`position` defaults to `top`, the top of the pack screen, where the pack beats every other one; `bottom` puts it just above vanilla assets where everything beats it. `disable` takes packs back out of the list. Entries stay in `azalea.json` for good rather than being deleted after the release, so somebody updating from three versions back still gets every change they missed, oldest first.
+
+Fresh installs still get their list from `modpack_defaults/options.txt`, which Config Manager copies in before anyone has an `options.txt` at all, so a resource pack that should ship enabled wants adding in both places.
 
 ### Playtime and AFK
 
@@ -87,6 +101,8 @@ After the first install it keeps itself current: a push to `main` that touches `
 `X.Y` has to match, the patch is free, so `1.4.0` and `1.4.7` can play together but `1.4.0` and `1.5.0` cannot. Release anything that changes what the server expects of a client as a minor bump, and configs or mod version bumps as a patch.
 
 Both sides read the version out of `overrides/shared/config/packcheck.toml`, which `./release.sh` writes and the release workflow checks against the tag. Nothing to maintain by hand, but do not edit it by hand either.
+
+The same mod applies the resource pack changes from `azalea.json` described under [Configs](#configs), since it already ships on both sides and already knows which release an instance is on.
 
 ### Backpack sorting
 

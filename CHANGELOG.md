@@ -8,6 +8,7 @@
 - backpack screens no longer carry two sets of the same buttons. The backpack's own sort, sort order and the two transfer arrows are gone in favour of the Inventory Profiles ones that sit on the same screen, and the IPN sort button is back on by default. Sorting a stacked backpack follows your IPN sort order as closely as the backpack can manage, so there is nothing left to set per backpack
 - hiding your chestplate hides all of it. Estrogen draws a second chest piece over its chest feature in the chestplate's own texture, colour and trim, and it had no idea Armor Hider was not drawing the chestplate itself, so a hidden chestplate still showed up as a dyed chest and nothing else. The chest piece now goes with the chestplate and the plain feature comes back in its place, physics and all. A chestplate you excluded from hiding, or someone you turned hiding off for, keeps its chest piece as before
 - armor no longer flashes back every time you take a hit. The server had Armor Hider's combat detection switched on server-wide, which is ORed with your own setting rather than overridden by it, so the toggle in your settings could never turn it off. It is off on the server now, and the toggle is yours again if you want armor in combat
+- the title screen shows a panorama of the server instead of the pond. It turns itself on when you update, without resetting your settings or asking you to find it in the resource pack list, and you can still turn it off there
 
 ## [1.6.4] - 2026-12-28
 
