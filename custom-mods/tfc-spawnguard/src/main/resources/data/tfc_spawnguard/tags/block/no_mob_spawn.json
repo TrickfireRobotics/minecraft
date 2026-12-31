@@ -1,0 +1,7 @@
+{
+	"values": [
+		{ "id": "createdieselgenerators:asphalt_block", "required": false },
+		{ "id": "createdieselgenerators:asphalt_slab", "required": false },
+		{ "id": "createdieselgenerators:asphalt_stairs", "required": false }
+	]
+}

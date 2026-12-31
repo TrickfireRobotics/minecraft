@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "tfc_armorhide"
+version = "${file.jarVersion}"
+displayName = "Armor Hide"
+authors = "TrickFire Robotics"
+description = '''Hides worn armor on the player model, per slot, by each player's own choice. Helmet, chestplate, leggings, boots and elytra, each simply on or off, set from a row in Skin Customization with a live model preview. The server relays everyone's choice so people see each other the way they asked to be seen; anyone without the mod is drawn by your own settings instead. Both sides are optional.'''
+
+[[mixins]]
+config = "mixins.tfc_armorhide.json"
+
+[[dependencies.tfc_armorhide]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tfc_armorhide]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+# Estrogen draws its own chest piece over the chest feature from the equipped
+# chestplate, which has to go when the chestplate is hidden. Optional: without
+# Estrogen the mixin that does it is never added, see AhMixinPlugin.
+[[dependencies.tfc_armorhide]]
+modId = "estrogen"
+type = "optional"
+ordering = "AFTER"
+side = "CLIENT"

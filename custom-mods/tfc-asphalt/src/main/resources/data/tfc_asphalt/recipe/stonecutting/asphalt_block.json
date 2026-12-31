@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": {
+		"tag": "tfc_asphalt:coloured_asphalt_blocks"
+	},
+	"result": {
+		"id": "createdieselgenerators:asphalt_block",
+		"count": 1
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "createdieselgenerators"
+		}
+	]
+}

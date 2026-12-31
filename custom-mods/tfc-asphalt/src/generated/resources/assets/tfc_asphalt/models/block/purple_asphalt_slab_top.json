@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "tfc_asphalt:block/purple_asphalt",
+    "side": "tfc_asphalt:block/purple_asphalt",
+    "top": "tfc_asphalt:block/purple_asphalt"
+  }
+}

@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "tfc_pickguard"
+version = "${file.jarVersion}"
+displayName = "Pick Guard"
+authors = "TrickFire Robotics"
+description = '''Pick block gives up a tool slot last instead of an unenchanted one, so middle clicking a block with a full hotbar takes whatever is not a tool and leaves the wrench, the pickaxe and the drill where they are.'''
+
+[[mixins]]
+config = "mixins.tfc_pickguard.json"
+
+[[dependencies.tfc_pickguard]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tfc_pickguard]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"

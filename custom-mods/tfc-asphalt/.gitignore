@@ -1,0 +1,11 @@
+bin/
+.gradle/
+build/
+logs/
+runs/
+run/
+run-client/
+run-server/
+run-data/
+src/generated/resources/.cache/
+.vscode/

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "tfc_asphalt:asphalt_blocks"
+  },
+  "result": {
+    "count": 1,
+    "id": "tfc_asphalt:red_asphalt_block"
+  }
+}

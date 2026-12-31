@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "createdieselgenerators:asphalt_block",
+      "required": false
+    },
+    "#tfc_asphalt:coloured_asphalt_blocks"
+  ]
+}

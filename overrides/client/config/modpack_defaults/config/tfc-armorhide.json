@@ -1,0 +1,7 @@
+{
+  "helmet": true,
+  "chestplate": false,
+  "leggings": false,
+  "boots": false,
+  "elytra": true
+}

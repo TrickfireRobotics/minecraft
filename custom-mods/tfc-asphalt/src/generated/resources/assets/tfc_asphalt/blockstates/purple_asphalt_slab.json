@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tfc_asphalt:block/purple_asphalt_slab"
+    },
+    "type=double": {
+      "model": "tfc_asphalt:block/purple_asphalt_block"
+    },
+    "type=top": {
+      "model": "tfc_asphalt:block/purple_asphalt_slab_top"
+    }
+  }
+}

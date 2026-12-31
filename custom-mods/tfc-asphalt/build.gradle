@@ -1,0 +1,59 @@
+plugins {
+	id 'java'
+	id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'com.trickfire'
+version = '1.0.0'
+
+base.archivesName = 'tfc-asphalt'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+	mavenCentral()
+}
+
+neoForge {
+	version = '21.1.268'
+
+	runs {
+		client {
+			client()
+			gameDirectory = file('run-client')
+		}
+		server {
+			server()
+			gameDirectory = file('run-server')
+		}
+		data {
+			data()
+			gameDirectory = file('run-data')
+			programArguments = [
+				'--mod', 'tfc_asphalt',
+				'--all',
+				'--output', file('src/generated/resources').absolutePath,
+				'--existing', file('src/main/resources').absolutePath
+			]
+		}
+	}
+
+	mods {
+		tfc_asphalt {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+	options.compilerArgs << "-Xlint:deprecation"
+}
+
+tasks.jar {
+	manifest {
+		attributes 'Implementation-Version': project.version
+	}
+}

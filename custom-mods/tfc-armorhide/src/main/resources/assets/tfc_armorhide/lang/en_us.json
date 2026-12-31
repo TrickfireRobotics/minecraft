@@ -1,0 +1,17 @@
+{
+	"tfc_armorhide.button": "Armor Visibility...",
+	"tfc_armorhide.screen.title": "Armor Visibility",
+	"tfc_armorhide.screen.no_player": "No player to preview",
+	"tfc_armorhide.state.shown": "Shown",
+	"tfc_armorhide.state.hidden": "Hidden",
+	"tfc_armorhide.slot.helmet": "Helmet",
+	"tfc_armorhide.slot.helmet.tooltip": "Whether a worn helmet is drawn on you. Other players see this too, as long as they have the mod.",
+	"tfc_armorhide.slot.chestplate": "Chestplate",
+	"tfc_armorhide.slot.chestplate.tooltip": "Whether a worn chestplate is drawn on you. The elytra is separate, and so is the chest feature Estrogen draws from the chestplate, which goes with it.",
+	"tfc_armorhide.slot.leggings": "Leggings",
+	"tfc_armorhide.slot.leggings.tooltip": "Whether worn leggings are drawn on you.",
+	"tfc_armorhide.slot.boots": "Boots",
+	"tfc_armorhide.slot.boots.tooltip": "Whether worn boots are drawn on you.",
+	"tfc_armorhide.slot.elytra": "Elytra",
+	"tfc_armorhide.slot.elytra.tooltip": "Whether elytra wings are drawn on you. Hiding the chestplate leaves the wings on, and the other way round."
+}

@@ -75,17 +75,9 @@ SERVER_ONLY=(
 #
 # tfc_playtime-common.toml is here because the mod is server only, so no
 # player's instance ever generates it.
-#
-# armor-hider-server.json holds Armor Hider's server-wide settings, which are
-# ORed with everyone's own rather than overridden by them, so the default of
-# enableCombatDetection = true made every player's armor flash back on a hit
-# with no way to turn it off client side. It only seeds a world that has no
-# armor-hider.json yet; an existing world keeps its own copy and has to be
-# edited there.
 SERVER_HAND_WRITTEN=(
 	"DistantHorizons.toml"
 	"tfc_playtime-common.toml"
-	"armor-hider-server.json"
 )
 
 # player preferences, safe to let people keep their own
@@ -96,8 +88,7 @@ CLIENT=(
 	"*/client.json5"
 	"*/client.yaml"
 	"nerb/compat/emi.yaml"
-	"armor-hider.json"
-	"armor-hider-presets.json"
+	"tfc-armorhide.json"
 	"armor_hud.json"
 	"badoptimizations.txt"
 	"BBEConfig.json"

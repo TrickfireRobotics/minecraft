@@ -1,0 +1,44 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/TrickfireRobotics/minecraft/issues"
+
+[[mods]]
+modId = "trickfirecraft_vertical_step_conversion"
+version = "1.0.0"
+displayName = "TrickFireCraft Vertical Step Conversion"
+description = '''
+Create Connected and Create: Copycats+ both add a Copycat Vertical Step, with
+the same name and the same texture. Connected puts its own block into the
+copycats:copycat_vertical_step item tag, which is what Copycats+ reads for the
+shapeless recipe that turns a vertical step back into a plain Copycat Step. Both
+recipes therefore take one Connected vertical step on its own, and the grid
+picks whichever loaded first, so the conversion could come out as another
+vertical step instead of a step.
+
+This disables Connected's upgrade recipe, the one that reads as a vertical step
+into the same vertical step. Every remaining recipe that takes a lone vertical
+step produces create:copycat_step, so the conversion is the same whichever of
+the two blocks is in the grid, and the Copycats+ one still goes back the other
+way through the step.
+
+Nothing is stranded. Connected's vertical step has no recipe of its own while
+Copycats+ is installed, placed ones migrate to the Copycats+ block on a block
+update, and a stray one in a chest still converts: step first, then vertical
+step.
+'''
+authors = "TrickFire Robotics"
+
+[[dependencies.trickfirecraft_vertical_step_conversion]]
+modId = "create_connected"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"
+
+[[dependencies.trickfirecraft_vertical_step_conversion]]
+modId = "copycats"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+versionRange = "[0,)"

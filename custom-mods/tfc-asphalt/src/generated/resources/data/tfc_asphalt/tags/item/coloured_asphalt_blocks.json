@@ -1,0 +1,20 @@
+{
+  "values": [
+    "tfc_asphalt:white_asphalt_block",
+    "tfc_asphalt:orange_asphalt_block",
+    "tfc_asphalt:magenta_asphalt_block",
+    "tfc_asphalt:light_blue_asphalt_block",
+    "tfc_asphalt:yellow_asphalt_block",
+    "tfc_asphalt:lime_asphalt_block",
+    "tfc_asphalt:pink_asphalt_block",
+    "tfc_asphalt:gray_asphalt_block",
+    "tfc_asphalt:light_gray_asphalt_block",
+    "tfc_asphalt:cyan_asphalt_block",
+    "tfc_asphalt:purple_asphalt_block",
+    "tfc_asphalt:blue_asphalt_block",
+    "tfc_asphalt:brown_asphalt_block",
+    "tfc_asphalt:green_asphalt_block",
+    "tfc_asphalt:red_asphalt_block",
+    "tfc_asphalt:black_asphalt_block"
+  ]
+}
